@@ -175,3 +175,22 @@ describe('latestSeasonMatches', () => {
   });
   it('is empty with no fixtures', () => expect(latestSeasonMatches([]).season).toBe(''));
 });
+
+describe('AIFF scores that are not published yet', () => {
+  it('does not turn a blank score into 0-0 in fixtures', () => {
+    const { matches } = parseAiffFixtures({ fixtures: [
+      { match_id: 1, tournament_name: 'League 2026-27', match_date: '2026-11-28', time: '09:10', team1_name: 'A', team2_name: 'B', team1_score: '', team2_score: '', ft: true },
+      { match_id: 2, tournament_name: 'League 2026-27', match_date: '2026-11-27', time: '09:00', team1_name: 'C', team2_name: 'D', team1_score: 0, team2_score: 3, ft: true },
+    ] });
+    expect(matches[0]).toMatchObject({ id: 'aiff-1', status: 'scheduled' });
+    expect(matches[0].homeScore).toBeUndefined();
+    expect(matches[1]).toMatchObject({ status: 'ft', homeScore: 0, awayScore: 3 });
+  });
+  it('is not finished in match detail until both scores are published', () => {
+    const blank = parseAiffMatchDetail({ fixture: { ft: true }, team1_score: '', team2_score: '', events: [] }, new Map());
+    expect(blank.finished).toBe(false);
+    expect(blank.homeScore).toBeUndefined();
+    const done = parseAiffMatchDetail({ fixture: { ft: true }, team1_score: 0, team2_score: 0, events: [] }, new Map());
+    expect(done).toMatchObject({ finished: true, homeScore: 0, awayScore: 0 });
+  });
+});

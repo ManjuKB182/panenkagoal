@@ -20,7 +20,6 @@ const JOBS: Record<string, () => Promise<boolean>> = {
 // League jobs no longer run on a blind timer: the match-day gate (scripts/ingest/gate.mjs) passes --leagues only while a match is in play.
 const SCHEDULES: Record<string, string[]> = {
   '17,47 * * * *': ['videos', 'news'],
-  '5 1 * * *': ['youth'],
   // 00:05 IST: refresh every fixture list (so the gate knows today's kickoffs) and rebuild so "Today" and the ticker move to the new day.
   '35 18 * * *': ['isl', 'aiff-ifl', 'karnataka'],
 };

@@ -4,7 +4,6 @@ name: ingest
 on:
   schedule:
     - cron: '17,47 * * * *' # videos + news, every 30 min
-    - cron: '5 1 * * *'     # AIFF youth leagues, 06:35 IST
     - cron: '35 18 * * *'   # 00:05 IST: refresh every fixture list + rebuild
     # Match-day runs are dispatched by the Cloudflare Worker in workers/match-gate (every 5 min, only while a match is in play).
   workflow_dispatch:

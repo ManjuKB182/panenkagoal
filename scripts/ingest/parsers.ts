@@ -7,6 +7,8 @@ import { to24 } from '../../src/lib/kickoff';
 const xml = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: '@', textNodeName: '#text' });
 const arr = <T>(x: T | T[] | undefined): T[] => (x === undefined ? [] : Array.isArray(x) ? x : [x]);
 const num = (x: unknown) => (x === null || x === undefined || x === '' ? 0 : Number(x));
+/** A score the source has not published yet is undefined, never 0: AIFF sets ft:true before it fills in the score. */
+const score = (x: unknown): number | undefined => (x === null || x === undefined || String(x).trim() === '' || Number.isNaN(Number(x)) ? undefined : Number(x));
 const text = (x: unknown): string => (typeof x === 'object' && x !== null ? String((x as any)['#text'] ?? '') : String(x ?? ''));
 
 // ---------- YouTube RSS ----------
@@ -223,16 +225,21 @@ export function parseAiffFixtures(json: any): { seasonLabel: string; matches: Ma
   const list = all.filter((f: any) => String(f.tournament_name ?? '') === seasonLabel);
   return {
     seasonLabel,
-    matches: list.map((f: any) => ({
-      id: `aiff-${f.match_id}`,
-      kickoff: f.timestamp ? new Date(f.timestamp * 1000).toISOString() : `${f.match_date}T${f.time || '00:00'}:00+05:30`,
-      home: f.team1_name,
-      away: f.team2_name,
-      homeScore: f.ft ? num(f.team1_score) : undefined,
-      awayScore: f.ft ? num(f.team2_score) : undefined,
-      status: f.ft || f.over ? 'ft' : 'scheduled',
-      venue: f.venue || undefined,
-    })),
+    matches: list.map((f: any) => {
+      const homeScore = score(f.team1_score), awayScore = score(f.team2_score);
+      // Finished only when both scores are published; otherwise the match stays "result awaited".
+      const finished = !!(f.ft || f.over) && homeScore !== undefined && awayScore !== undefined;
+      return {
+        id: `aiff-${f.match_id}`,
+        kickoff: f.timestamp ? new Date(f.timestamp * 1000).toISOString() : `${f.match_date}T${f.time || '00:00'}:00+05:30`,
+        home: f.team1_name,
+        away: f.team2_name,
+        homeScore: finished ? homeScore : undefined,
+        awayScore: finished ? awayScore : undefined,
+        status: finished ? 'ft' : 'scheduled',
+        venue: f.venue || undefined,
+      };
+    }),
   };
 }
 
@@ -382,9 +389,10 @@ export function parseAiffMatchDetail(json: any, names: Map<number, string>) {
     if (ev.type !== 1 || ev.goal_type !== 1) continue;
     goals.push({ player: String(ev.player_name ?? '').replace(/\s*\((?:\.|loc)\)\*?|\*/g, '').trim(), team: names.get(ev.team_id) ?? '' });
   }
+  const homeScore = score(json?.team1_score), awayScore = score(json?.team2_score);
   return {
-    homeScore: num(json?.team1_score), awayScore: num(json?.team2_score),
-    finished: !!json?.fixture?.ft, goals,
+    homeScore, awayScore,
+    finished: !!json?.fixture?.ft && homeScore !== undefined && awayScore !== undefined, goals,
   };
 }
 

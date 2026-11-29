@@ -175,7 +175,9 @@ async function fetchLeague(c: Competition, prev: LeagueSnapshot | null): Promise
     for (const m of parseAiffTournamentSchedule(cal, names)) {
       const old = before.get(m.id);
       // Finished matches on earlier days are kept as stored; today's and unseen past matches are fetched for score and scorers.
-      if (old?.status === 'ft' && old.goals && old.kickoff.slice(0, 10) < today) { fixtures.push(old); continue; }
+      // A stored 0-0 with no goals may be the old blank-score bug, so it is fetched again rather than trusted.
+      const suspect0 = old?.homeScore === 0 && old?.awayScore === 0 && !old?.goals?.length;
+      if (old?.status === 'ft' && old.goals && !suspect0 && old.kickoff.slice(0, 10) < today) { fixtures.push(old); continue; }
       if (m.kickoff.slice(0, 10) > today) { fixtures.push(m); continue; }
       // Be gentle: one request at a time, and stop for this run if AIFF pushes back. The next run picks up where this one stopped.
       let detail: ReturnType<typeof parseAiffMatchDetail> | undefined;

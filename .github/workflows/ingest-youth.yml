@@ -1,0 +1,61 @@
+# AIFF youth leagues, once a day at 06:35 IST. Its own workflow: github.event.schedule is not reliable when one workflow has several cron lines,
+# so the 01:05 UTC youth run was being read as the 18:35 UTC job set and never ran.
+name: ingest-youth
+on:
+  schedule:
+    - cron: '5 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write # lets the job commit refreshed snapshots back to main (the durable copy, independent of Neon)
+concurrency:
+  group: ingest
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency: { group: deploy-production, cancel-in-progress: false }
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      YT_API_KEY: ${{ secrets.YT_API_KEY }}
+      # Until the secrets exist the job still fetches (a free health check of every source) but does not deploy.
+      HAS_CF: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      # Create the Neon tables if missing (idempotent), then restore the latest data so this run merges with earlier runs.
+      - run: npm run db:migrate
+      - run: npm run snapshots:pull
+      - id: ingest
+        # A non-empty leagues input (from the Worker) takes precedence over the job choice: only those leagues are fetched.
+        run: npm run ingest -- --job youth
+        continue-on-error: true # a failed source still lets the others deploy; the run is marked below
+      - if: steps.ingest.outputs.changed == 'true'
+        run: npm run build
+      - if: steps.ingest.outputs.changed == 'true' && env.HAS_CF == 'true'
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=panenkagoal --branch=main
+      # data/snapshots in the repo is the source of truth. Neon is only a mirror, so a Neon outage or quota never loses data.
+      # Pushes made with GITHUB_TOKEN do not trigger other workflows, so this does not start a second deploy.
+      # No continue-on-error: a snapshot that fails to reach main must turn the run red, not vanish silently.
+      # --autostash: any tracked file a step touched (e.g. a tooling install) must not block the rebase.
+      - if: steps.ingest.outputs.changed == 'true'
+        run: |
+          git config user.name "panenka-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/snapshots
+          git diff --cached --quiet && exit 0
+          git commit -m "data: refresh snapshots [skip ci]"
+          for i in 1 2 3; do git pull --rebase --autostash -X theirs origin main && git push origin HEAD:main && exit 0; sleep 3; done
+          echo "::error::Snapshot commit could not be pushed to main"
+          exit 1
+      - if: steps.ingest.outcome == 'failure'
+        run: |
+          echo "::error::One or more ingest jobs failed. See the ingest step log."
+          exit 1
