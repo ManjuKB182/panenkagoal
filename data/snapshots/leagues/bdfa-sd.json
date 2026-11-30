@@ -11,6 +11,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Kodagu FC",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_KODAGUFCLOGO2021_1634318445.jpg",
+              "played": 16,
+              "won": 12,
+              "drawn": 2,
+              "lost": 2,
+              "gf": 42,
+              "ga": 21,
+              "gd": 21,
+              "points": 38
+            },
+            {
+              "pos": 2,
               "team": "FC Bengaluru United",
               "logo": "https://aiff.b-cdn.net/logos/sm_12681-logo_small-1795593199.png",
               "played": 14,
@@ -23,7 +36,7 @@
               "points": 37
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "South United FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11949-logo_small-1658233791.jpg",
               "played": 16,
@@ -34,19 +47,6 @@
               "ga": 11,
               "gd": 25,
               "points": 36
-            },
-            {
-              "pos": 3,
-              "team": "Kodagu FC",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_KODAGUFCLOGO2021_1634318445.jpg",
-              "played": 15,
-              "won": 11,
-              "drawn": 2,
-              "lost": 2,
-              "gf": 39,
-              "ga": 19,
-              "gd": 20,
-              "points": 35
             },
             {
               "pos": 4,
@@ -65,17 +65,30 @@
               "pos": 5,
               "team": "Bengaluru Football Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_8021-logo_small-1578937550.png",
-              "played": 14,
+              "played": 15,
               "won": 8,
               "drawn": 5,
-              "lost": 1,
-              "gf": 39,
-              "ga": 10,
-              "gd": 29,
+              "lost": 2,
+              "gf": 41,
+              "ga": 13,
+              "gd": 28,
               "points": 29
             },
             {
               "pos": 6,
+              "team": "Kickstart FC Karnataka",
+              "logo": "https://aiff.b-cdn.net/logos/sm_12772-logo_small-1683175136.png",
+              "played": 16,
+              "won": 8,
+              "drawn": 4,
+              "lost": 4,
+              "gf": 22,
+              "ga": 18,
+              "gd": 4,
+              "points": 28
+            },
+            {
+              "pos": 7,
               "team": "Sporting Club Bengaluru",
               "logo": "https://aiff.b-cdn.net/logos/sm_16032-logo_small-1726592615.png",
               "played": 17,
@@ -88,7 +101,7 @@
               "points": 25
             },
             {
-              "pos": 7,
+              "pos": 8,
               "team": "FC Real Bengaluru",
               "logo": "https://aiff.b-cdn.net/logos/sm_19327-logo_small-1748421286.png",
               "played": 16,
@@ -98,19 +111,6 @@
               "gf": 32,
               "ga": 25,
               "gd": 7,
-              "points": 25
-            },
-            {
-              "pos": 8,
-              "team": "Kickstart FC Karnataka",
-              "logo": "https://aiff.b-cdn.net/logos/sm_12772-logo_small-1683175136.png",
-              "played": 15,
-              "won": 7,
-              "drawn": 4,
-              "lost": 4,
-              "gf": 21,
-              "ga": 18,
-              "gd": 3,
               "points": 25
             },
             {
@@ -180,13 +180,13 @@
               "pos": 14,
               "team": "Roots Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_rootsfootballpng200x200_1659611505.png",
-              "played": 16,
+              "played": 17,
               "won": 5,
               "drawn": 2,
-              "lost": 9,
+              "lost": 10,
               "gf": 19,
-              "ga": 23,
-              "gd": -4,
+              "ga": 24,
+              "gd": -5,
               "points": 17
             },
             {
@@ -3973,18 +3973,50 @@
       "kickoff": "2026-11-28T09:10:00+05:30",
       "home": "Kodagu FC",
       "away": "Bengaluru Football Club",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "HAL SC, Ground",
-      "round": "League"
+      "round": "League",
+      "homeScore": 3,
+      "awayScore": 2,
+      "goals": [
+        {
+          "player": "Surya Ragish",
+          "team": "Bengaluru Football Club"
+        },
+        {
+          "player": "Jithu",
+          "team": "Kodagu FC"
+        },
+        {
+          "player": "Ningthoukhongjam Rishi Singh",
+          "team": "Bengaluru Football Club"
+        },
+        {
+          "player": "Samphrangshai Rani",
+          "team": "Kodagu FC"
+        },
+        {
+          "player": "Nandhakumar A",
+          "team": "Kodagu FC"
+        }
+      ]
     },
     {
       "id": "aiff-76271",
       "kickoff": "2026-11-28T16:00:00+05:30",
       "home": "Kickstart FC Karnataka",
       "away": "Roots Football Club",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "HAL SC, Ground",
-      "round": "League"
+      "round": "League",
+      "homeScore": 1,
+      "awayScore": 0,
+      "goals": [
+        {
+          "player": "Sridarth Nongmeikapam",
+          "team": "Kickstart FC Karnataka"
+        }
+      ]
     },
     {
       "id": "aiff-76280",
@@ -4160,13 +4192,13 @@
   ],
   "scorers": [
     {
-      "player": "Makakmayum Daniyal",
-      "team": "South United FC",
-      "goals": 11
-    },
-    {
       "player": "Jithu",
       "team": "Kodagu FC",
+      "goals": 12
+    },
+    {
+      "player": "Makakmayum Daniyal",
+      "team": "South United FC",
       "goals": 11
     },
     {
@@ -4177,6 +4209,11 @@
     {
       "player": "Viveksheel Hemrom",
       "team": "ASC Football Club",
+      "goals": 8
+    },
+    {
+      "player": "Ningthoukhongjam Rishi Singh",
+      "team": "Bengaluru Football Club",
       "goals": 8
     },
     {
@@ -4192,11 +4229,6 @@
     {
       "player": "Ngairangbam Rakesh Singh",
       "team": "Kickstart FC Karnataka",
-      "goals": 7
-    },
-    {
-      "player": "Ningthoukhongjam Rishi Singh",
-      "team": "Bengaluru Football Club",
       "goals": 7
     },
     {
@@ -4375,6 +4407,11 @@
       "goals": 3
     },
     {
+      "player": "Samphrangshai Rani",
+      "team": "Kodagu FC",
+      "goals": 3
+    },
+    {
       "player": "Chaphamayum Rohen Singh",
       "team": "Bengaluru Football Club",
       "goals": 3
@@ -4445,6 +4482,11 @@
       "goals": 3
     },
     {
+      "player": "Nandhakumar A",
+      "team": "Kodagu FC",
+      "goals": 3
+    },
+    {
       "player": "Syed Ahmed",
       "team": "FC Real Bengaluru",
       "goals": 3
@@ -4505,6 +4547,11 @@
       "goals": 2
     },
     {
+      "player": "Sridarth Nongmeikapam",
+      "team": "Kickstart FC Karnataka",
+      "goals": 2
+    },
+    {
       "player": "Ashik Adhikari",
       "team": "Bengaluru Football Club",
       "goals": 2
@@ -4520,8 +4567,8 @@
       "goals": 2
     },
     {
-      "player": "Samphrangshai Rani",
-      "team": "Kodagu FC",
+      "player": "Surya Ragish",
+      "team": "Bengaluru Football Club",
       "goals": 2
     },
     {
@@ -4622,11 +4669,6 @@
     {
       "player": "Suyash  Thomas  Koshy",
       "team": "Technico Football Foundation",
-      "goals": 2
-    },
-    {
-      "player": "Nandhakumar A",
-      "team": "Kodagu FC",
       "goals": 2
     },
     {
@@ -4735,11 +4777,6 @@
       "goals": 1
     },
     {
-      "player": "Sridarth Nongmeikapam",
-      "team": "Kickstart FC Karnataka",
-      "goals": 1
-    },
-    {
       "player": "Lalrinfela Ralte",
       "team": "Bengaluru Football Club",
       "goals": 1
@@ -4777,11 +4814,6 @@
     {
       "player": "Vijual Kv",
       "team": "MEG & Centre FC",
-      "goals": 1
-    },
-    {
-      "player": "Surya Ragish",
-      "team": "Bengaluru Football Club",
       "goals": 1
     },
     {
@@ -5110,5 +5142,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-11-29T04:36:20.508Z"
+  "updatedAt": "2026-11-30T00:42:45.485Z"
 }
