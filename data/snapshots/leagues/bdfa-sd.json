@@ -3487,31 +3487,6 @@
       "homeScore": 1
     },
     {
-      "id": "aiff-76257",
-      "away": "Bengaluru Football Club",
-      "home": "Sporting Club Bengaluru",
-      "goals": [
-        {
-          "team": "Bengaluru Football Club",
-          "player": "Nee Hang Subba"
-        },
-        {
-          "team": "Bengaluru Football Club",
-          "player": "Ningthoukhongjam Rishi Singh"
-        },
-        {
-          "team": "Bengaluru Football Club",
-          "player": "Ningthoukhongjam Rishi Singh"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-11-17T11:00:00+05:30",
-      "awayScore": 3,
-      "homeScore": 0
-    },
-    {
       "id": "aiff-76258",
       "away": "Bangalore City FC",
       "home": "Stride Sports Football Club",
@@ -3535,6 +3510,31 @@
       "kickoff": "2026-11-17T13:30:00+05:30",
       "awayScore": 1,
       "homeScore": 2
+    },
+    {
+      "id": "aiff-76257",
+      "away": "Bengaluru Football Club",
+      "home": "Sporting Club Bengaluru",
+      "goals": [
+        {
+          "team": "Bengaluru Football Club",
+          "player": "Nee Hang Subba"
+        },
+        {
+          "team": "Bengaluru Football Club",
+          "player": "Ningthoukhongjam Rishi Singh"
+        },
+        {
+          "team": "Bengaluru Football Club",
+          "player": "Ningthoukhongjam Rishi Singh"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-11-17T11:00:00+05:30",
+      "awayScore": 3,
+      "homeScore": 0
     },
     {
       "id": "aiff-76259",
@@ -5229,5 +5229,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-01T09:52:26.122Z"
+  "updatedAt": "2026-12-01T10:02:08.222Z"
 }
