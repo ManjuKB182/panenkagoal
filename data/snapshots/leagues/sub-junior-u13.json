@@ -1,6 +1,5 @@
 {
   "slug": "sub-junior-u13",
-  "seasonLabel": "AIFF Sub-Junior League (U13) 2026-27",
   "season": "2026-27",
   "stages": [
     {
@@ -10,55 +9,55 @@
           "name": "Group A",
           "rows": [
             {
+              "ga": 0,
+              "gd": 0,
+              "gf": 0,
               "pos": 1,
-              "team": "Minerva Academy FC",
+              "won": 0,
               "logo": "https://aiff.b-cdn.net/logos/sm_13797-logo_small-1790845672.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
               "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "team": "Minerva Academy FC",
+              "drawn": 0,
+              "played": 0,
               "points": 0
             },
             {
+              "ga": 0,
+              "gd": 0,
+              "gf": 0,
               "pos": 2,
-              "team": "Sreenidi Deccan Football Club",
+              "won": 0,
               "logo": "https://aiff.b-cdn.net/uploads/sm_SreenidhiDeccanFootballClubLogo_1637303730.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
               "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "team": "Sreenidi Deccan Football Club",
+              "drawn": 0,
+              "played": 0,
               "points": 0
             },
             {
+              "ga": 0,
+              "gd": 0,
+              "gf": 0,
               "pos": 3,
-              "team": "Techtro Lucknow FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_14576-logo_small-1625042708.png",
-              "played": 0,
               "won": 0,
-              "drawn": 0,
+              "logo": "https://aiff.b-cdn.net/logos/sm_14576-logo_small-1625042708.png",
               "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "team": "Techtro Lucknow FC",
+              "drawn": 0,
+              "played": 0,
               "points": 0
             },
             {
-              "pos": 4,
-              "team": "RKM FOOTBALL ACADEMY",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_RKMFA_1675477867.jpeg",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
               "ga": 0,
               "gd": 0,
+              "gf": 0,
+              "pos": 4,
+              "won": 0,
+              "logo": "https://aiff.b-cdn.net/uploads/sm_RKMFA_1675477867.jpeg",
+              "lost": 0,
+              "team": "RKM FOOTBALL ACADEMY",
+              "drawn": 0,
+              "played": 0,
               "points": 0
             }
           ]
@@ -66,7 +65,8 @@
       ]
     }
   ],
-  "fixtures": [],
   "scorers": [],
-  "updatedAt": "2026-10-21T15:34:59.846Z"
+  "fixtures": [],
+  "updatedAt": "2026-10-26T05:53:12.156Z",
+  "seasonLabel": "AIFF Sub-Junior League (U13) 2026-27"
 }
