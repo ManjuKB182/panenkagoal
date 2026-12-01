@@ -11,6 +11,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Kodagu FC",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_KODAGUFCLOGO2021_1634318445.jpg",
+              "played": 17,
+              "won": 13,
+              "drawn": 2,
+              "lost": 2,
+              "gf": 44,
+              "ga": 21,
+              "gd": 23,
+              "points": 41
+            },
+            {
+              "pos": 2,
               "team": "FC Bengaluru United",
               "logo": "https://aiff.b-cdn.net/logos/sm_12681-logo_small-1795593199.png",
               "played": 15,
@@ -21,19 +34,6 @@
               "ga": 9,
               "gd": 43,
               "points": 40
-            },
-            {
-              "pos": 2,
-              "team": "Kodagu FC",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_KODAGUFCLOGO2021_1634318445.jpg",
-              "played": 16,
-              "won": 12,
-              "drawn": 2,
-              "lost": 2,
-              "gf": 42,
-              "ga": 21,
-              "gd": 21,
-              "points": 38
             },
             {
               "pos": 3,
@@ -142,13 +142,13 @@
             {
               "pos": 11,
               "team": "Parikrma FC",
-              "played": 15,
+              "played": 16,
               "won": 6,
               "drawn": 4,
-              "lost": 5,
+              "lost": 6,
               "gf": 23,
-              "ga": 20,
-              "gd": 3,
+              "ga": 22,
+              "gd": 1,
               "points": 22
             },
             {
@@ -4131,9 +4131,21 @@
       "kickoff": "2026-12-01T13:30:00+05:30",
       "home": "Parikrma FC",
       "away": "Kodagu FC",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "Bangalore Football Stadium",
-      "round": "League"
+      "round": "League",
+      "homeScore": 0,
+      "awayScore": 2,
+      "goals": [
+        {
+          "player": "Niketh N",
+          "team": "Kodagu FC"
+        },
+        {
+          "player": "Jithu",
+          "team": "Kodagu FC"
+        }
+      ]
     },
     {
       "id": "aiff-76293",
@@ -4264,9 +4276,9 @@
   ],
   "scorers": [
     {
-      "team": "Kodagu FC",
       "player": "Jithu",
-      "goals": 12
+      "team": "Kodagu FC",
+      "goals": 13
     },
     {
       "team": "South United FC",
@@ -4769,6 +4781,11 @@
       "goals": 2
     },
     {
+      "player": "Niketh N",
+      "team": "Kodagu FC",
+      "goals": 2
+    },
+    {
       "team": "MEG & Centre FC",
       "player": "Gladson M Cheriyan",
       "goals": 2
@@ -5125,11 +5142,6 @@
     },
     {
       "team": "Kodagu FC",
-      "player": "Niketh N",
-      "goals": 1
-    },
-    {
-      "team": "Kodagu FC",
       "player": "Solaimalai R",
       "goals": 1
     },
@@ -5229,5 +5241,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-01T13:12:09.558Z"
+  "updatedAt": "2026-12-01T13:16:28.051Z"
 }

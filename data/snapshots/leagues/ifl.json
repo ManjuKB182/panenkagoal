@@ -50,6 +50,19 @@
             },
             {
               "pos": 4,
+              "team": "Chanmari FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8220-logo_small-1795592923.png",
+              "played": 5,
+              "won": 3,
+              "drawn": 1,
+              "lost": 1,
+              "gf": 11,
+              "ga": 5,
+              "gd": 6,
+              "points": 10
+            },
+            {
+              "pos": 5,
               "team": "Dempo Sports Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_8008-logo_small-1795593147.png",
               "played": 6,
@@ -62,7 +75,7 @@
               "points": 9
             },
             {
-              "pos": 5,
+              "pos": 6,
               "team": "Shillong Lajong FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_8012-logo_small-1795593490.png",
               "played": 6,
@@ -73,19 +86,6 @@
               "ga": 7,
               "gd": 0,
               "points": 8
-            },
-            {
-              "pos": 6,
-              "team": "Chanmari FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_8220-logo_small-1795592923.png",
-              "played": 4,
-              "won": 2,
-              "drawn": 1,
-              "lost": 1,
-              "gf": 8,
-              "ga": 5,
-              "gd": 3,
-              "points": 7
             },
             {
               "pos": 7,
@@ -143,13 +143,13 @@
               "pos": 11,
               "team": "Mohammedan Sporting Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_8020-logo_small-1795593299.png",
-              "played": 4,
+              "played": 5,
               "won": 0,
               "drawn": 0,
-              "lost": 4,
+              "lost": 5,
               "gf": 4,
-              "ga": 13,
-              "gd": -9,
+              "ga": 16,
+              "gd": -12,
               "points": 0
             }
           ]
@@ -263,8 +263,10 @@
       "away": "Samaleswari SC",
       "home": "Real Kashmir FC",
       "venue": "TRC Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-01T10:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-01T10:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 2
     },
     {
       "id": "aiff-75338",
@@ -406,5 +408,5 @@
       "goals": 2
     }
   ],
-  "updatedAt": "2026-12-01T12:52:26.332Z"
+  "updatedAt": "2026-12-01T13:16:06.179Z"
 }
