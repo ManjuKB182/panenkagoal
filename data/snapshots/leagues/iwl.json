@@ -24,6 +24,19 @@
             },
             {
               "pos": 2,
+              "team": "NITA FOOTBALL ACADEMY",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_LOGONFBA_1711611548.jpeg",
+              "played": 3,
+              "won": 3,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 12,
+              "ga": 1,
+              "gd": 11,
+              "points": 9
+            },
+            {
+              "pos": 3,
               "team": "East Bengal FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_EastBengalFClogowebp1_1680264050.png",
               "played": 3,
@@ -34,19 +47,6 @@
               "ga": 0,
               "gd": 4,
               "points": 9
-            },
-            {
-              "pos": 3,
-              "team": "NITA FOOTBALL ACADEMY",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_LOGONFBA_1711611548.jpeg",
-              "played": 2,
-              "won": 2,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 7,
-              "ga": 1,
-              "gd": 6,
-              "points": 6
             },
             {
               "pos": 4,
@@ -104,13 +104,13 @@
               "pos": 8,
               "team": "HOPS Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_0001_1616604252.jpg",
-              "played": 2,
+              "played": 3,
               "won": 0,
               "drawn": 0,
-              "lost": 2,
+              "lost": 3,
               "gf": 1,
-              "ga": 7,
-              "gd": -6,
+              "ga": 12,
+              "gd": -11,
               "points": 0
             }
           ]
@@ -415,5 +415,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-01T15:36:33.563Z"
+  "updatedAt": "2026-12-01T15:41:58.381Z"
 }
