@@ -273,8 +273,10 @@
       "away": "Mohammedan Sporting Club",
       "home": "Chanmari FC",
       "venue": "Rajiv Gandhi Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-01T13:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-01T13:00:00.000Z",
+      "homeScore": 3,
+      "awayScore": 0
     },
     {
       "id": "aiff-75339",
@@ -408,5 +410,5 @@
       "goals": 2
     }
   ],
-  "updatedAt": "2026-12-01T15:22:09.740Z"
+  "updatedAt": "2026-12-01T15:41:11.142Z"
 }
