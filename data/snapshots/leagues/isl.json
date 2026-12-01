@@ -27,6 +27,22 @@
             },
             {
               "pos": 2,
+              "prevPos": 10,
+              "team": "NorthEast United FC",
+              "short": "NEUFC",
+              "logo": "/logos/isl/504.png",
+              "played": 8,
+              "won": 4,
+              "drawn": 3,
+              "lost": 1,
+              "gf": 12,
+              "ga": 4,
+              "gd": 8,
+              "points": 15,
+              "form": "DWLDW"
+            },
+            {
+              "pos": 3,
               "prevPos": 1,
               "team": "Bengaluru FC",
               "short": "BFC",
@@ -40,22 +56,6 @@
               "gd": 6,
               "points": 13,
               "form": "WWDWW"
-            },
-            {
-              "pos": 3,
-              "prevPos": 10,
-              "team": "NorthEast United FC",
-              "short": "NEUFC",
-              "logo": "/logos/isl/504.png",
-              "played": 7,
-              "won": 3,
-              "drawn": 3,
-              "lost": 1,
-              "gf": 9,
-              "ga": 4,
-              "gd": 5,
-              "points": 12,
-              "form": "DDWLD"
             },
             {
               "pos": 4,
@@ -91,22 +91,6 @@
             },
             {
               "pos": 6,
-              "prevPos": 12,
-              "team": "Punjab FC",
-              "short": "PFC",
-              "logo": "/logos/isl/1252.png",
-              "played": 5,
-              "won": 2,
-              "drawn": 2,
-              "lost": 1,
-              "gf": 8,
-              "ga": 7,
-              "gd": 1,
-              "points": 8,
-              "form": "WDWLD"
-            },
-            {
-              "pos": 7,
               "prevPos": 5,
               "team": "FC Goa",
               "short": "FCG",
@@ -122,7 +106,7 @@
               "form": "DWLWL"
             },
             {
-              "pos": 8,
+              "pos": 7,
               "prevPos": 7,
               "team": "Kerala Blasters FC",
               "short": "KBFC",
@@ -136,6 +120,22 @@
               "gd": 0,
               "points": 8,
               "form": "WLDDW"
+            },
+            {
+              "pos": 8,
+              "prevPos": 12,
+              "team": "Punjab FC",
+              "short": "PFC",
+              "logo": "/logos/isl/1252.png",
+              "played": 6,
+              "won": 2,
+              "drawn": 2,
+              "lost": 2,
+              "gf": 8,
+              "ga": 10,
+              "gd": -2,
+              "points": 8,
+              "form": "DWLDL"
             },
             {
               "pos": 9,
@@ -724,7 +724,9 @@
       "away": "Punjab FC",
       "homeShort": "NEUFC",
       "awayShort": "PFC",
-      "status": "scheduled",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "ft",
       "venue": "Indira Gandhi Athletic Stadium, Guwahati",
       "round": "Match 39"
     },
@@ -2104,6 +2106,11 @@
       "goals": 4
     },
     {
+      "player": "Alaeddine Ajaraie",
+      "team": "NorthEast United FC",
+      "goals": 4
+    },
+    {
       "player": "Carlos Manuel dos Santos Fortes",
       "team": "Sporting Club Delhi",
       "goals": 3
@@ -2154,11 +2161,6 @@
       "goals": 2
     },
     {
-      "player": "Alfred Planas Moya",
-      "team": "Punjab FC",
-      "goals": 2
-    },
-    {
       "player": "Bipin Singh Thounaojam",
       "team": "East Bengal FC",
       "goals": 2
@@ -2174,8 +2176,18 @@
       "goals": 2
     },
     {
+      "player": "Alfred Planas Moya",
+      "team": "Punjab FC",
+      "goals": 2
+    },
+    {
       "player": "Muhammed Nemil Valiyattil",
       "team": "FC Goa",
+      "goals": 2
+    },
+    {
+      "player": "Rodrigo Araujo da Silva Filho",
+      "team": "Sporting Club Delhi",
       "goals": 2
     },
     {
@@ -2184,13 +2196,8 @@
       "goals": 2
     },
     {
-      "player": "Alaeddine Ajaraie",
+      "player": "Ethyan Jesus Gonzalez Morales",
       "team": "NorthEast United FC",
-      "goals": 2
-    },
-    {
-      "player": "Rodrigo Araujo da Silva Filho",
-      "team": "Sporting Club Delhi",
       "goals": 2
     },
     {
@@ -2244,11 +2251,6 @@
       "goals": 1
     },
     {
-      "player": "Konsam Sanathoi Singh",
-      "team": "Punjab FC",
-      "goals": 1
-    },
-    {
       "player": "Everton Nascimento de Mendonça",
       "team": "Odisha FC",
       "goals": 1
@@ -2269,11 +2271,6 @@
       "goals": 1
     },
     {
-      "player": "Gurkirat Singh",
-      "team": "Punjab FC",
-      "goals": 1
-    },
-    {
       "player": "Vibin Mohanan",
       "team": "Kerala Blasters FC",
       "goals": 1
@@ -2291,6 +2288,11 @@
     {
       "player": "Momo Yansane",
       "team": "Kerala Blasters FC",
+      "goals": 1
+    },
+    {
+      "player": "Konsam Sanathoi Singh",
+      "team": "Punjab FC",
       "goals": 1
     },
     {
@@ -2324,6 +2326,11 @@
       "goals": 1
     },
     {
+      "player": "Gurkirat Singh",
+      "team": "Punjab FC",
+      "goals": 1
+    },
+    {
       "player": "Muhammed Ajsal",
       "team": "Mumbai City FC",
       "goals": 1
@@ -2354,13 +2361,13 @@
       "goals": 1
     },
     {
-      "player": "Sergio Llamas Pardo",
-      "team": "Mumbai City FC",
+      "player": "Emmanuel Imanishimwe",
+      "team": "Chennaiyin FC",
       "goals": 1
     },
     {
-      "player": "Emmanuel Imanishimwe",
-      "team": "Chennaiyin FC",
+      "player": "Sergio Llamas Pardo",
+      "team": "Mumbai City FC",
       "goals": 1
     },
     {
@@ -2379,11 +2386,6 @@
       "goals": 1
     },
     {
-      "player": "Ethyan Jesus Gonzalez Morales",
-      "team": "NorthEast United FC",
-      "goals": 1
-    },
-    {
       "player": "Mohammed Aimen",
       "team": "Sporting Club Delhi",
       "goals": 1
@@ -2394,5 +2396,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-11-30T00:42:04.189Z"
+  "updatedAt": "2026-12-01T08:42:34.412Z"
 }

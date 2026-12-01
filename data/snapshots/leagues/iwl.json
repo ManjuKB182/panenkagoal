@@ -11,6 +11,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "SETHU, MADURAI",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_WhatsAppImage20250812at105652AM_1754986256.jpeg",
+              "played": 3,
+              "won": 3,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 13,
+              "ga": 2,
+              "gd": 11,
+              "points": 9
+            },
+            {
+              "pos": 2,
               "team": "East Bengal FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_EastBengalFClogowebp1_1680264050.png",
               "played": 3,
@@ -23,7 +36,7 @@
               "points": 9
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "NITA FOOTBALL ACADEMY",
               "logo": "https://aiff.b-cdn.net/uploads/sm_LOGONFBA_1711611548.jpeg",
               "played": 2,
@@ -33,19 +46,6 @@
               "gf": 7,
               "ga": 1,
               "gd": 6,
-              "points": 6
-            },
-            {
-              "pos": 3,
-              "team": "SETHU, MADURAI",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_WhatsAppImage20250812at105652AM_1754986256.jpeg",
-              "played": 2,
-              "won": 2,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 7,
-              "ga": 2,
-              "gd": 5,
               "points": 6
             },
             {
@@ -78,13 +78,13 @@
               "pos": 6,
               "team": "Juba Sangha FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_IMG0350_1660244694.jpg",
-              "played": 3,
+              "played": 4,
               "won": 1,
               "drawn": 0,
-              "lost": 2,
+              "lost": 3,
               "gf": 2,
-              "ga": 13,
-              "gd": -11,
+              "ga": 19,
+              "gd": -17,
               "points": 3
             },
             {
@@ -254,8 +254,10 @@
       "kickoff": "2026-11-30T13:30:00.000Z",
       "home": "Juba Sangha FC",
       "away": "SETHU, MADURAI",
-      "status": "scheduled",
-      "venue": "Kalyani Stadium, West Bengal"
+      "status": "ft",
+      "venue": "Kalyani Stadium, West Bengal",
+      "homeScore": 0,
+      "awayScore": 6
     },
     {
       "id": "aiff-75609",
@@ -376,9 +378,22 @@
       "away": "SETHU, MADURAI",
       "status": "scheduled",
       "venue": "Tata Football Ground, Jamshedpur"
+    },
+    {
+      "id": "aiff-75623",
+      "kickoff": "2026-12-19T13:30:00.000Z",
+      "home": "HOPS Football Club",
+      "away": "Juba Sangha FC",
+      "status": "scheduled",
+      "venue": "Tata Football Ground, Jamshedpur"
     }
   ],
   "scorers": [
+    {
+      "player": "VICTOIRE BIATHOLI MAIMOUNA",
+      "team": "SETHU, MADURAI",
+      "goals": 3
+    },
     {
       "player": "LHINGDEIKIM",
       "team": "BBFS Garhwal United Football Club",
@@ -387,23 +402,18 @@
     {
       "player": "JUANITA AGUADZE",
       "team": "SETHU, MADURAI",
-      "goals": 2
+      "goals": 3
     },
     {
-      "player": "Elizabeth Danso",
-      "team": "BBFS Garhwal United Football Club",
-      "goals": 2
-    },
-    {
-      "player": "Vipanshi",
-      "team": "Juba Sangha FC",
-      "goals": 2
-    },
-    {
-      "player": "VICTOIRE BIATHOLI MAIMOUNA",
+      "player": "Sushmita Jadhav",
       "team": "SETHU, MADURAI",
+      "goals": 3
+    },
+    {
+      "player": "NIDHI",
+      "team": "BBFS Garhwal United Football Club",
       "goals": 2
     }
   ],
-  "updatedAt": "2026-11-28T23:56:22.840Z"
+  "updatedAt": "2026-12-01T08:42:39.352Z"
 }

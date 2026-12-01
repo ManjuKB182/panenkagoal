@@ -11,55 +11,55 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Gokulam Kerala FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11821-logo_small-1795593246.png",
-              "played": 4,
+              "team": "Nagaland United Sports Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_20306-logo_small-1795593358.png",
+              "played": 5,
               "won": 4,
               "drawn": 0,
-              "lost": 0,
-              "gf": 10,
-              "ga": 4,
+              "lost": 1,
+              "gf": 11,
+              "ga": 5,
               "gd": 6,
               "points": 12
             },
             {
               "pos": 2,
-              "team": "Nagaland United Sports Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_20306-logo_small-1795593358.png",
-              "played": 4,
-              "won": 3,
+              "team": "Gokulam Kerala FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11821-logo_small-1795593246.png",
+              "played": 5,
+              "won": 4,
               "drawn": 0,
               "lost": 1,
-              "gf": 8,
-              "ga": 4,
-              "gd": 4,
-              "points": 9
+              "gf": 11,
+              "ga": 6,
+              "gd": 5,
+              "points": 12
             },
             {
               "pos": 3,
-              "team": "Dempo Sports Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_8008-logo_small-1795593147.png",
-              "played": 5,
+              "team": "Sreenidi Deccan Football Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_12959-logo_small-1795593529.png",
+              "played": 6,
               "won": 3,
-              "drawn": 0,
-              "lost": 2,
-              "gf": 7,
+              "drawn": 2,
+              "lost": 1,
+              "gf": 9,
               "ga": 7,
-              "gd": 0,
-              "points": 9
+              "gd": 2,
+              "points": 11
             },
             {
               "pos": 4,
-              "team": "Sreenidi Deccan Football Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_12959-logo_small-1795593529.png",
-              "played": 5,
-              "won": 2,
-              "drawn": 2,
-              "lost": 1,
-              "gf": 7,
-              "ga": 6,
-              "gd": 1,
-              "points": 8
+              "team": "Dempo Sports Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8008-logo_small-1795593147.png",
+              "played": 6,
+              "won": 3,
+              "drawn": 0,
+              "lost": 3,
+              "gf": 8,
+              "ga": 10,
+              "gd": -2,
+              "points": 9
             },
             {
               "pos": 5,
@@ -243,16 +243,20 @@
       "kickoff": "2026-11-30T10:30:00.000Z",
       "home": "Sreenidi Deccan Football Club",
       "away": "Gokulam Kerala FC",
-      "status": "scheduled",
-      "venue": "Deccan Arena"
+      "status": "ft",
+      "venue": "Deccan Arena",
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "id": "aiff-75336",
       "kickoff": "2026-11-30T13:00:00.000Z",
       "home": "Nagaland United Sports Club",
       "away": "Dempo Sports Club",
-      "status": "scheduled",
-      "venue": "Chümoukedima Football Stadium"
+      "status": "ft",
+      "venue": "Chümoukedima Football Stadium",
+      "homeScore": 3,
+      "awayScore": 1
     },
     {
       "id": "aiff-75337",
@@ -357,18 +361,34 @@
       "away": "Shillong Lajong FC",
       "status": "scheduled",
       "venue": "EMS Corporation Stadium"
+    },
+    {
+      "id": "aiff-75351",
+      "kickoff": "2026-12-19T13:00:00.000Z",
+      "home": "Nagaland United Sports Club",
+      "away": "Mohammedan Sporting Club",
+      "status": "scheduled",
+      "venue": "Chümoukedima Football Stadium"
+    },
+    {
+      "id": "aiff-75352",
+      "kickoff": "2026-12-20T10:30:00.000Z",
+      "home": "Real Kashmir FC",
+      "away": "Rajasthan United Football Club",
+      "status": "scheduled",
+      "venue": "TRC Stadium"
     }
   ],
   "scorers": [
     {
-      "player": "CRISLAN HENRIQUE DA SILVA DE SOUSA",
-      "team": "Gokulam Kerala FC",
+      "player": "Zomuansanga",
+      "team": "Nagaland United Sports Club",
       "goals": 6
     },
     {
-      "player": "Zomuansanga",
-      "team": "Nagaland United Sports Club",
-      "goals": 4
+      "player": "CRISLAN HENRIQUE DA SILVA DE SOUSA",
+      "team": "Gokulam Kerala FC",
+      "goals": 6
     },
     {
       "player": "Laximanrao Rane",
@@ -376,15 +396,15 @@
       "goals": 3
     },
     {
-      "player": "Lalthanzuala",
-      "team": "Chanmari FC, Aizawl",
+      "player": "Tremiki Lamurong",
+      "team": "Shillong Lajong FC",
       "goals": 2
     },
     {
-      "player": "Brijesh Giri",
+      "player": "THOMYO L. SHIMRAY",
       "team": "Rajasthan United Football Club",
       "goals": 2
     }
   ],
-  "updatedAt": "2026-11-30T00:42:05.809Z"
+  "updatedAt": "2026-12-01T08:42:35.738Z"
 }
