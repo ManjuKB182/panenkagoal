@@ -37,6 +37,19 @@
             },
             {
               "pos": 3,
+              "team": "MEG & Centre FC",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20261116WA0023_1794843553.jpg",
+              "played": 17,
+              "won": 11,
+              "drawn": 4,
+              "lost": 2,
+              "gf": 42,
+              "ga": 28,
+              "gd": 14,
+              "points": 37
+            },
+            {
+              "pos": 4,
               "team": "South United FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11949-logo_small-1658233791.jpg",
               "played": 16,
@@ -47,19 +60,6 @@
               "ga": 11,
               "gd": 25,
               "points": 36
-            },
-            {
-              "pos": 4,
-              "team": "MEG & Centre FC",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20261116WA0023_1794843553.jpg",
-              "played": 16,
-              "won": 10,
-              "drawn": 4,
-              "lost": 2,
-              "gf": 38,
-              "ga": 26,
-              "gd": 12,
-              "points": 34
             },
             {
               "pos": 5,
@@ -219,13 +219,13 @@
               "pos": 17,
               "team": "Bangalore Dream United",
               "logo": "https://aiff.b-cdn.net/uploads/sm_Transparentpng07_1609815740.png",
-              "played": 17,
+              "played": 18,
               "won": 2,
               "drawn": 3,
-              "lost": 12,
-              "gf": 11,
-              "ga": 41,
-              "gd": -30,
+              "lost": 13,
+              "gf": 13,
+              "ga": 45,
+              "gd": -32,
               "points": 9
             },
             {
@@ -4122,9 +4122,33 @@
       "kickoff": "2026-12-01T16:00:00+05:30",
       "home": "MEG & Centre FC",
       "away": "Bangalore Dream United",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "Bangalore Football Stadium",
-      "round": "League"
+      "round": "League",
+      "homeScore": 4,
+      "awayScore": 2,
+      "goals": [
+        {
+          "player": "Shakti Gurung",
+          "team": "MEG & Centre FC"
+        },
+        {
+          "player": "Sarath Narayanan M",
+          "team": "MEG & Centre FC"
+        },
+        {
+          "player": "Lenminlal  Haokip",
+          "team": "MEG & Centre FC"
+        },
+        {
+          "player": "Tijo Job",
+          "team": "Bangalore Dream United"
+        },
+        {
+          "player": "Tijo Job",
+          "team": "Bangalore Dream United"
+        }
+      ]
     },
     {
       "id": "aiff-76283",
@@ -4341,6 +4365,11 @@
       "goals": 6
     },
     {
+      "player": "Sarath Narayanan M",
+      "team": "MEG & Centre FC",
+      "goals": 6
+    },
+    {
       "team": "FC Bengaluru United",
       "player": "Lijo K",
       "goals": 6
@@ -4366,11 +4395,6 @@
       "goals": 5
     },
     {
-      "team": "MEG & Centre FC",
-      "player": "Sarath Narayanan M",
-      "goals": 5
-    },
-    {
       "team": "Kodagu FC",
       "player": "Lalkrawsmawia",
       "goals": 5
@@ -4388,6 +4412,11 @@
     {
       "team": "FC Bengaluru United",
       "player": "Jakob Vanlalhimpuia",
+      "goals": 4
+    },
+    {
+      "player": "Tijo Job",
+      "team": "Bangalore Dream United",
       "goals": 4
     },
     {
@@ -4468,6 +4497,11 @@
     {
       "team": "HAL Sports Club",
       "player": "Dipankar Hazarika",
+      "goals": 3
+    },
+    {
+      "player": "Lenminlal  Haokip",
+      "team": "MEG & Centre FC",
       "goals": 3
     },
     {
@@ -4586,11 +4620,6 @@
       "goals": 2
     },
     {
-      "team": "Bangalore Dream United",
-      "player": "Tijo Job",
-      "goals": 2
-    },
-    {
       "team": "FC Agniputhra",
       "player": "Stalin Stephan",
       "goals": 2
@@ -4608,11 +4637,6 @@
     {
       "team": "HAL Sports Club",
       "player": "Pramod Kumar Vate",
-      "goals": 2
-    },
-    {
-      "team": "MEG & Centre FC",
-      "player": "Lenminlal  Haokip",
       "goals": 2
     },
     {
@@ -5239,7 +5263,12 @@
       "team": "Kickstart FC Karnataka",
       "player": "Tejas S",
       "goals": 1
+    },
+    {
+      "player": "Shakti Gurung",
+      "team": "MEG & Centre FC",
+      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-01T13:22:10.282Z"
+  "updatedAt": "2026-12-01T13:36:42.979Z"
 }
