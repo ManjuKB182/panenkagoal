@@ -1,5 +1,6 @@
 {
   "slug": "ifl",
+  "seasonLabel": "Indian Football League 2026-27",
   "season": "2026-27",
   "stages": [
     {
@@ -9,178 +10,151 @@
           "name": "",
           "rows": [
             {
+              "pos": 1,
+              "team": "Nagaland United Sports Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_20306-logo_small-1795593358.png",
+              "played": 5,
+              "won": 4,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 11,
               "ga": 5,
               "gd": 6,
-              "gf": 11,
-              "pos": 1,
-              "won": 4,
-              "logo": "https://aiff.b-cdn.net/logos/sm_20306-logo_small-1795593358.png",
-              "lost": 1,
-              "team": "Nagaland United Sports Club",
-              "drawn": 0,
-              "played": 5,
               "points": 12
             },
             {
+              "pos": 2,
+              "team": "Gokulam Kerala FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11821-logo_small-1795593246.png",
+              "played": 5,
+              "won": 4,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 11,
               "ga": 6,
               "gd": 5,
-              "gf": 11,
-              "pos": 2,
-              "won": 4,
-              "logo": "https://aiff.b-cdn.net/logos/sm_11821-logo_small-1795593246.png",
-              "lost": 1,
-              "team": "Gokulam Kerala FC",
-              "drawn": 0,
-              "played": 5,
               "points": 12
             },
             {
+              "pos": 3,
+              "team": "Sreenidi Deccan Football Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_12959-logo_small-1795593529.png",
+              "played": 6,
+              "won": 3,
+              "drawn": 2,
+              "lost": 1,
+              "gf": 9,
               "ga": 7,
               "gd": 2,
-              "gf": 9,
-              "pos": 3,
-              "won": 3,
-              "logo": "https://aiff.b-cdn.net/logos/sm_12959-logo_small-1795593529.png",
-              "lost": 1,
-              "team": "Sreenidi Deccan Football Club",
-              "drawn": 2,
-              "played": 6,
               "points": 11
             },
             {
+              "pos": 4,
+              "team": "Dempo Sports Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8008-logo_small-1795593147.png",
+              "played": 6,
+              "won": 3,
+              "drawn": 0,
+              "lost": 3,
+              "gf": 8,
               "ga": 10,
               "gd": -2,
-              "gf": 8,
-              "pos": 4,
-              "won": 3,
-              "logo": "https://aiff.b-cdn.net/logos/sm_8008-logo_small-1795593147.png",
-              "lost": 3,
-              "team": "Dempo Sports Club",
-              "drawn": 0,
-              "played": 6,
               "points": 9
             },
             {
+              "pos": 5,
+              "team": "Shillong Lajong FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8012-logo_small-1795593490.png",
+              "played": 6,
+              "won": 2,
+              "drawn": 2,
+              "lost": 2,
+              "gf": 7,
               "ga": 7,
               "gd": 0,
-              "gf": 7,
-              "pos": 5,
-              "won": 2,
-              "logo": "https://aiff.b-cdn.net/logos/sm_8012-logo_small-1795593490.png",
-              "lost": 2,
-              "team": "Shillong Lajong FC",
-              "drawn": 2,
-              "played": 6,
               "points": 8
             },
             {
+              "pos": 6,
+              "team": "Chanmari FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8220-logo_small-1795592923.png",
+              "played": 4,
+              "won": 2,
+              "drawn": 1,
+              "lost": 1,
+              "gf": 8,
               "ga": 5,
               "gd": 3,
-              "gf": 8,
-              "pos": 6,
-              "won": 2,
-              "logo": "https://aiff.b-cdn.net/logos/sm_8220-logo_small-1795592923.png",
-              "lost": 1,
-              "team": "Chanmari FC",
-              "drawn": 1,
-              "played": 4,
               "points": 7
             },
             {
+              "pos": 7,
+              "team": "Rajasthan United Football Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_13472-logo_small-1795593406.png",
+              "played": 6,
+              "won": 2,
+              "drawn": 1,
+              "lost": 3,
+              "gf": 8,
               "ga": 7,
               "gd": 1,
-              "gf": 8,
-              "pos": 7,
-              "won": 2,
-              "logo": "https://aiff.b-cdn.net/logos/sm_13472-logo_small-1795593406.png",
-              "lost": 3,
-              "team": "Rajasthan United Football Club",
-              "drawn": 1,
-              "played": 6,
               "points": 7
             },
             {
+              "pos": 8,
+              "team": "FC Bengaluru United",
+              "logo": "https://aiff.b-cdn.net/logos/sm_12681-logo_small-1795593199.png",
+              "played": 5,
+              "won": 1,
+              "drawn": 3,
+              "lost": 1,
+              "gf": 10,
               "ga": 10,
               "gd": 0,
-              "gf": 10,
-              "pos": 8,
-              "won": 1,
-              "logo": "https://aiff.b-cdn.net/logos/sm_12681-logo_small-1795593199.png",
-              "lost": 1,
-              "team": "FC Bengaluru United",
-              "drawn": 3,
-              "played": 5,
               "points": 6
             },
             {
+              "pos": 9,
+              "team": "Real Kashmir FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
+              "played": 4,
+              "won": 1,
+              "drawn": 2,
+              "lost": 1,
+              "gf": 7,
               "ga": 7,
               "gd": 0,
-              "gf": 7,
-              "pos": 9,
-              "won": 1,
-              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
-              "lost": 1,
-              "team": "Real Kashmir FC",
-              "drawn": 2,
-              "played": 4,
               "points": 5
             },
             {
+              "pos": 10,
+              "team": "Samaleswari SC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_16934-logo_small-1795589389.png",
+              "played": 5,
+              "won": 0,
+              "drawn": 1,
+              "lost": 4,
+              "gf": 5,
               "ga": 11,
               "gd": -6,
-              "gf": 5,
-              "pos": 10,
-              "won": 0,
-              "logo": "https://aiff.b-cdn.net/logos/sm_16934-logo_small-1795589389.png",
-              "lost": 4,
-              "team": "Samaleswari SC",
-              "drawn": 1,
-              "played": 5,
               "points": 1
             },
             {
+              "pos": 11,
+              "team": "Mohammedan Sporting Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8020-logo_small-1795593299.png",
+              "played": 4,
+              "won": 0,
+              "drawn": 0,
+              "lost": 4,
+              "gf": 4,
               "ga": 13,
               "gd": -9,
-              "gf": 4,
-              "pos": 11,
-              "won": 0,
-              "logo": "https://aiff.b-cdn.net/logos/sm_8020-logo_small-1795593299.png",
-              "lost": 4,
-              "team": "Mohammedan Sporting Club",
-              "drawn": 0,
-              "played": 4,
               "points": 0
             }
           ]
         }
       ]
-    }
-  ],
-  "scorers": [
-    {
-      "team": "Nagaland United Sports Club",
-      "goals": 6,
-      "player": "Zomuansanga"
-    },
-    {
-      "team": "Gokulam Kerala FC",
-      "goals": 6,
-      "player": "CRISLAN HENRIQUE DA SILVA DE SOUSA"
-    },
-    {
-      "team": "Dempo Sports Club",
-      "goals": 3,
-      "player": "Laximanrao Rane"
-    },
-    {
-      "team": "Chanmari FC, Aizawl",
-      "goals": 2,
-      "player": "Lalthanzuala"
-    },
-    {
-      "team": "Rajasthan United Football Club",
-      "goals": 2,
-      "player": "Brijesh Giri"
     }
   ],
   "fixtures": [
@@ -405,6 +379,32 @@
       "kickoff": "2026-12-20T10:30:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-01T12:16:53.838Z",
-  "seasonLabel": "Indian Football League 2026-27"
+  "scorers": [
+    {
+      "player": "Zomuansanga",
+      "team": "Nagaland United Sports Club",
+      "goals": 6
+    },
+    {
+      "player": "CRISLAN HENRIQUE DA SILVA DE SOUSA",
+      "team": "Gokulam Kerala FC",
+      "goals": 6
+    },
+    {
+      "player": "Laximanrao Rane",
+      "team": "Dempo Sports Club",
+      "goals": 3
+    },
+    {
+      "player": "Lalthanzuala",
+      "team": "Chanmari FC, Aizawl",
+      "goals": 2
+    },
+    {
+      "player": "Brijesh Giri",
+      "team": "Rajasthan United Football Club",
+      "goals": 2
+    }
+  ],
+  "updatedAt": "2026-12-01T12:21:06.018Z"
 }
