@@ -2025,28 +2025,28 @@
     },
     {
       "id": "aiff-74591",
-      "kickoff": "2026-10-14T11:00:00+05:30",
-      "home": "HAL Sports Club",
       "away": "Rebels FC",
-      "status": "ft",
-      "venue": "Bangalore Football Stadium",
-      "round": "League",
-      "homeScore": 2,
-      "awayScore": 2,
+      "home": "HAL Sports Club",
       "goals": [
         {
-          "player": "Mahin Riza R",
-          "team": "Rebels FC"
+          "team": "Rebels FC",
+          "player": "Mahin Riza R"
         },
         {
-          "player": "Vivek Singh",
-          "team": "Rebels FC"
+          "team": "Rebels FC",
+          "player": "Vivek Singh"
         },
         {
-          "player": "Md Arshad",
-          "team": "HAL Sports Club"
+          "team": "HAL Sports Club",
+          "player": "Md Arshad"
         }
-      ]
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-10-14T11:00:00+05:30",
+      "awayScore": 2,
+      "homeScore": 2
     },
     {
       "id": "aiff-74592",
@@ -2624,24 +2624,24 @@
     },
     {
       "id": "aiff-74616",
-      "kickoff": "2026-10-28T13:30:00+05:30",
-      "home": "Parikrma FC",
       "away": "Kickstart FC Karnataka",
-      "status": "ft",
-      "venue": "Bangalore Football Stadium",
-      "round": "League",
-      "homeScore": 2,
-      "awayScore": 2,
+      "home": "Parikrma FC",
       "goals": [
         {
-          "player": "Shankar Sampingiraj",
-          "team": "Parikrma FC"
+          "team": "Parikrma FC",
+          "player": "Shankar Sampingiraj"
         },
         {
-          "player": "Appu Arogya Swamy P",
-          "team": "Parikrma FC"
+          "team": "Parikrma FC",
+          "player": "Appu Arogya Swamy P"
         }
-      ]
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-10-28T13:30:00+05:30",
+      "awayScore": 2,
+      "homeScore": 2
     },
     {
       "id": "aiff-74615",
@@ -3845,24 +3845,24 @@
     },
     {
       "id": "aiff-76275",
-      "kickoff": "2026-11-26T16:00:00+05:30",
-      "home": "Sporting Club Bengaluru",
       "away": "FC Real Bengaluru",
-      "status": "ft",
-      "venue": "Bangalore Football Stadium",
-      "round": "League",
-      "homeScore": 3,
-      "awayScore": 0,
+      "home": "Sporting Club Bengaluru",
       "goals": [
         {
-          "player": "Jomon Jacob",
-          "team": "Sporting Club Bengaluru"
+          "team": "Sporting Club Bengaluru",
+          "player": "Jomon Jacob"
         },
         {
-          "player": "Jomon Jacob",
-          "team": "Sporting Club Bengaluru"
+          "team": "Sporting Club Bengaluru",
+          "player": "Jomon Jacob"
         }
-      ]
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-11-26T16:00:00+05:30",
+      "awayScore": 0,
+      "homeScore": 3
     },
     {
       "id": "aiff-76274",
@@ -4481,12 +4481,16 @@
     },
     {
       "player": "Jomon Jacob",
-      "team": "Sporting Club Bengaluru",
       "goals": 4
     },
     {
       "team": "FC Real Bengaluru",
       "player": "Syed Ahmed",
+      "goals": 4
+    },
+    {
+      "team": "Parikrma FC",
+      "player": "Thangjalen Haokip",
       "goals": 4
     },
     {
@@ -5080,13 +5084,13 @@
       "goals": 1
     },
     {
-      "player": "Mahin Riza R",
       "team": "Rebels FC",
+      "player": "Mahin Riza R",
       "goals": 1
     },
     {
-      "player": "Vivek Singh",
       "team": "Rebels FC",
+      "player": "Vivek Singh",
       "goals": 1
     },
     {
@@ -5265,5 +5269,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-02T05:21:59.666Z"
+  "updatedAt": "2026-12-02T05:23:18.117Z"
 }
