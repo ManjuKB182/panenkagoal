@@ -1787,34 +1787,34 @@
           "rows": [
             {
               "pos": 1,
-              "team": "AIFF FIFA Talent Academy, Odisha",
-              "logo": "https://aiff.b-cdn.net/logos/sm_19686-logo_small-1728900749.png",
-              "played": 0,
-              "won": 0,
+              "team": "East Bengal FC",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_EastBengalFClogowebp1_1680264050.png",
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
+              "gf": 4,
               "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gd": 4,
+              "points": 3
             },
             {
               "pos": 2,
-              "team": "East Bengal FC",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_EastBengalFClogowebp1_1680264050.png",
-              "played": 0,
+              "team": "FAO ACADEMY",
+              "logo": "https://aiff.b-cdn.net/logos/12397-Slogo-1576385888.jpeg",
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 4,
+              "gd": -4,
               "points": 0
             },
             {
               "pos": 3,
-              "team": "FAO ACADEMY",
-              "logo": "https://aiff.b-cdn.net/logos/12397-Slogo-1576385888.jpeg",
+              "team": "AIFF FIFA Talent Academy, Odisha",
+              "logo": "https://aiff.b-cdn.net/logos/sm_19686-logo_small-1728900749.png",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -2075,8 +2075,8 @@
             },
             {
               "pos": 4,
-              "team": "TYDA",
-              "logo": "https://aiff.b-cdn.net/logos/12628-logo-1565619016.png",
+              "team": "IMA FOOTBALL ACADEMY",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_IMAFOOTBALLACADEMYLOGO_1714804075.png",
               "played": 1,
               "won": 0,
               "drawn": 1,
@@ -2088,8 +2088,8 @@
             },
             {
               "pos": 5,
-              "team": "IMA FOOTBALL ACADEMY",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_IMAFOOTBALLACADEMYLOGO_1714804075.png",
+              "team": "TYDA",
+              "logo": "https://aiff.b-cdn.net/logos/12628-logo-1565619016.png",
               "played": 1,
               "won": 0,
               "drawn": 1,
@@ -2674,5 +2674,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-02T06:42:47.869Z"
+  "updatedAt": "2026-12-02T06:46:21.784Z"
 }
