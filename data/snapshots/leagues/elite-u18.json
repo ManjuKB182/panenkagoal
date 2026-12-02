@@ -1870,6 +1870,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "North East United FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11042-logo_small-1576475847.png",
+              "played": 2,
+              "won": 2,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 5,
+              "ga": 1,
+              "gd": 4,
+              "points": 6
+            },
+            {
+              "pos": 2,
               "team": "PEHLUM LAMHIL LAWM",
               "logo": "https://aiff.b-cdn.net/uploads/sm_plllogopng_1793293635.png",
               "played": 2,
@@ -1882,29 +1895,16 @@
               "points": 6
             },
             {
-              "pos": 2,
-              "team": "North East United FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11042-logo_small-1576475847.png",
-              "played": 1,
-              "won": 1,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 4,
-              "ga": 1,
-              "gd": 3,
-              "points": 3
-            },
-            {
               "pos": 3,
               "team": "FOOTBALL 4 CHANGE ACADEMY",
               "logo": "https://aiff.b-cdn.net/logos/sm_12771-logo_small-1628786764.png",
-              "played": 1,
+              "played": 2,
               "won": 1,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 2,
-              "ga": 0,
-              "gd": 2,
+              "ga": 1,
+              "gd": 1,
               "points": 3
             },
             {
@@ -2684,5 +2684,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-02T07:47:36.964Z"
+  "updatedAt": "2026-12-02T08:01:28.491Z"
 }
