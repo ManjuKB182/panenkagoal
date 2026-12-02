@@ -2583,16 +2583,20 @@
       "away": "CLASSIC FOOTBALL ACADEMY",
       "home": "TLT SPORTS ACADEMY",
       "venue": "TLT SPORTS ACADEMY, IMPHAL",
-      "status": "scheduled",
-      "kickoff": "2026-12-02T08:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-02T08:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 4
     },
     {
       "id": "aiff-77833",
       "away": "Mohun Bagan Super Giant",
       "home": "Manbazar Vivekananda Sports Academy",
       "venue": "SALTORA FOOTBALL GROUND ",
-      "status": "scheduled",
-      "kickoff": "2026-12-02T08:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-02T08:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 3
     },
     {
       "id": "aiff-76565",
@@ -2694,5 +2698,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-02T10:52:42.300Z"
+  "updatedAt": "2026-12-02T11:12:45.559Z"
 }
