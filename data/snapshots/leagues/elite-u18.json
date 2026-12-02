@@ -2049,8 +2049,8 @@
             },
             {
               "pos": 2,
-              "team": "ASUFII FA",
-              "logo": "https://aiff.b-cdn.net/logos/sm_16748-logo_small-1698472781.JPG",
+              "team": "TLT SPORTS ACADEMY",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1749804598.jpg",
               "played": 1,
               "won": 0,
               "drawn": 1,
@@ -2062,8 +2062,8 @@
             },
             {
               "pos": 3,
-              "team": "TLT SPORTS ACADEMY",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1749804598.jpg",
+              "team": "ASUFII FA",
+              "logo": "https://aiff.b-cdn.net/logos/sm_16748-logo_small-1698472781.JPG",
               "played": 1,
               "won": 0,
               "drawn": 1,
@@ -2533,8 +2533,8 @@
       "venue": "BFA, Unit-1 Ground, BBSR",
       "status": "ft",
       "kickoff": "2026-12-02T04:30:00.000Z",
-      "homeScore": 0,
-      "awayScore": 4
+      "awayScore": 4,
+      "homeScore": 0
     },
     {
       "id": "aiff-77867",
@@ -2650,11 +2650,11 @@
     },
     {
       "id": "aiff-76381",
-      "kickoff": "2026-12-04T10:30:00.000Z",
-      "home": "FC Goa",
       "away": "Pune Krida Prabhodhini Academy",
+      "home": "FC Goa",
+      "venue": "FC Goa, Monte De Guirim",
       "status": "scheduled",
-      "venue": "FC Goa, Monte De Guirim"
+      "kickoff": "2026-12-04T10:30:00.000Z"
     }
   ],
   "scorers": [
@@ -2664,25 +2664,25 @@
       "goals": 13
     },
     {
-      "player": "Piyush Bhattarai",
-      "team": "The Sports School",
-      "goals": 12
-    },
-    {
       "player": "Aryan Khan Khutheibam",
       "team": "Juba Sangha FC",
       "goals": 12
     },
     {
-      "player": "TAKHELLAMBAM NEWTON MEITEI",
-      "team": "Football Club Mangalore",
-      "goals": 10
+      "player": "Piyush Bhattarai",
+      "team": "The Sports School",
+      "goals": 12
     },
     {
       "player": "SHOURYAJEET PATIL",
       "team": "Pune Krida Prabhodhini Academy",
       "goals": 10
+    },
+    {
+      "player": "TAKHELLAMBAM NEWTON MEITEI",
+      "team": "Football Club Mangalore",
+      "goals": 10
     }
   ],
-  "updatedAt": "2026-12-02T07:11:20.874Z"
+  "updatedAt": "2026-12-02T07:12:42.425Z"
 }

@@ -272,6 +272,19 @@
             },
             {
               "pos": 2,
+              "team": "United Sports Club",
+              "logo": "https://aiff.b-cdn.net/logos/8076-logo-1481010216.png",
+              "played": 4,
+              "won": 2,
+              "drawn": 1,
+              "lost": 1,
+              "gf": 7,
+              "ga": 6,
+              "gd": 1,
+              "points": 7
+            },
+            {
+              "pos": 3,
               "team": "Bidhannagar Municipal Sports Academy",
               "logo": "https://aiff.b-cdn.net/logos/11644-Slogo-1576385866.png",
               "played": 3,
@@ -281,19 +294,6 @@
               "gf": 4,
               "ga": 2,
               "gd": 2,
-              "points": 4
-            },
-            {
-              "pos": 3,
-              "team": "United Sports Club",
-              "logo": "https://aiff.b-cdn.net/logos/8076-logo-1481010216.png",
-              "played": 3,
-              "won": 1,
-              "drawn": 1,
-              "lost": 1,
-              "gf": 4,
-              "ga": 4,
-              "gd": 0,
               "points": 4
             },
             {
@@ -313,13 +313,13 @@
               "pos": 5,
               "team": "Sp One Foundation",
               "logo": "https://aiff.b-cdn.net/logos/sm_19115-logo_small-1757654840.jpg",
-              "played": 3,
+              "played": 4,
               "won": 0,
               "drawn": 3,
-              "lost": 0,
-              "gf": 3,
-              "ga": 3,
-              "gd": 0,
+              "lost": 1,
+              "gf": 5,
+              "ga": 6,
+              "gd": -1,
               "points": 3
             },
             {
@@ -5945,5 +5945,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-02T07:07:53.359Z"
+  "updatedAt": "2026-12-02T07:12:40.522Z"
 }
