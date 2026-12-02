@@ -261,14 +261,14 @@
               "pos": 1,
               "team": "Adamas United Sports Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20240402211655_1712072860.jpg",
-              "played": 3,
+              "played": 4,
               "won": 2,
-              "drawn": 1,
+              "drawn": 2,
               "lost": 0,
-              "gf": 9,
-              "ga": 1,
+              "gf": 10,
+              "ga": 2,
               "gd": 8,
-              "points": 7
+              "points": 8
             },
             {
               "pos": 2,
@@ -287,14 +287,14 @@
               "pos": 3,
               "team": "Bidhannagar Municipal Sports Academy",
               "logo": "https://aiff.b-cdn.net/logos/11644-Slogo-1576385866.png",
-              "played": 3,
+              "played": 4,
               "won": 1,
-              "drawn": 1,
+              "drawn": 2,
               "lost": 1,
-              "gf": 4,
-              "ga": 2,
+              "gf": 5,
+              "ga": 3,
               "gd": 2,
-              "points": 4
+              "points": 5
             },
             {
               "pos": 4,
@@ -4452,18 +4452,42 @@
       "kickoff": "2026-12-02T10:30:00+05:30",
       "home": "Adamas United Sports Academy",
       "away": "Bidhannagar Municipal Sports Academy",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "Barrackpore Stadium",
-      "round": "Regional Qualifiers"
+      "round": "Regional Qualifiers",
+      "homeScore": 1,
+      "awayScore": 1,
+      "goals": [
+        {
+          "player": "Somnath Paramanick",
+          "team": "Adamas United Sports Academy"
+        }
+      ]
     },
     {
       "id": "aiff-77802",
       "kickoff": "2026-12-02T10:30:00+05:30",
       "home": "United Sports Club",
       "away": "Sp One Foundation",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "Bidhannagar MSA Ground",
-      "round": "Regional Qualifiers"
+      "round": "Regional Qualifiers",
+      "homeScore": 3,
+      "awayScore": 2,
+      "goals": [
+        {
+          "player": "Debasish Haldar",
+          "team": "United Sports Club"
+        },
+        {
+          "player": "Roushan Kumar",
+          "team": "United Sports Club"
+        },
+        {
+          "player": "Arit Dutta",
+          "team": "Sp One Foundation"
+        }
+      ]
     },
     {
       "id": "aiff-77803",
@@ -5032,6 +5056,11 @@
     {
       "team": "Bengaluru Football Club",
       "player": "Hrishikesh Charan Manavathi",
+      "goals": 2
+    },
+    {
+      "player": "Debasish Haldar",
+      "team": "United Sports Club",
       "goals": 2
     },
     {
@@ -5695,11 +5724,6 @@
       "goals": 1
     },
     {
-      "team": "United Sports Club",
-      "player": "Debasish Haldar",
-      "goals": 1
-    },
-    {
       "team": "PFC Kerala",
       "player": "Ibrahim A N",
       "goals": 1
@@ -5943,7 +5967,22 @@
       "team": "Mumbai City FC",
       "player": "Eashan Sartape",
       "goals": 1
+    },
+    {
+      "player": "Somnath Paramanick",
+      "team": "Adamas United Sports Academy",
+      "goals": 1
+    },
+    {
+      "player": "Roushan Kumar",
+      "team": "United Sports Club",
+      "goals": 1
+    },
+    {
+      "player": "Arit Dutta",
+      "team": "Sp One Foundation",
+      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-02T07:22:57.011Z"
+  "updatedAt": "2026-12-02T07:31:23.206Z"
 }
