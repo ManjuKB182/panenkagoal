@@ -2036,6 +2036,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "CLASSIC FOOTBALL ACADEMY",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_CFALOGO_1635601830.png",
+              "played": 2,
+              "won": 2,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 9,
+              "ga": 4,
+              "gd": 5,
+              "points": 6
+            },
+            {
+              "pos": 2,
               "team": "TYDA",
               "logo": "https://aiff.b-cdn.net/logos/12628-logo-1565619016.png",
               "played": 2,
@@ -2046,19 +2059,6 @@
               "ga": 1,
               "gd": 1,
               "points": 4
-            },
-            {
-              "pos": 2,
-              "team": "CLASSIC FOOTBALL ACADEMY",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_CFALOGO_1635601830.png",
-              "played": 1,
-              "won": 1,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 4,
-              "ga": 3,
-              "gd": 1,
-              "points": 3
             },
             {
               "pos": 3,
@@ -2090,13 +2090,13 @@
               "pos": 5,
               "team": "TLT SPORTS ACADEMY",
               "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1749804598.jpg",
-              "played": 1,
+              "played": 2,
               "won": 0,
               "drawn": 1,
-              "lost": 0,
-              "gf": 1,
-              "ga": 1,
-              "gd": 0,
+              "lost": 1,
+              "gf": 2,
+              "ga": 6,
+              "gd": -4,
               "points": 1
             },
             {
@@ -2669,6 +2669,62 @@
       "venue": "FC Goa, Monte De Guirim",
       "status": "scheduled",
       "kickoff": "2026-12-04T10:15:00.000Z"
+    },
+    {
+      "id": "aiff-77870",
+      "kickoff": "2026-12-05T06:30:00.000Z",
+      "home": "SADAR HILLS FA",
+      "away": "North East United FC",
+      "status": "scheduled",
+      "venue": "BONGSHAR MINI STADIUM, KAMRUP"
+    },
+    {
+      "id": "aiff-77871",
+      "kickoff": "2026-12-05T08:00:00.000Z",
+      "home": "FOOTBALL 4 CHANGE ACADEMY",
+      "away": "PEHLUM LAMHIL LAWM",
+      "status": "scheduled",
+      "venue": "UMBUDA ARTIFICIAL TURF GROUND, NONGPOH, RI-BHOI DISTRICT, MEGHALAYA"
+    },
+    {
+      "id": "aiff-78214",
+      "kickoff": "2026-12-05T09:30:00.000Z",
+      "home": "Downtown Heroes Football Club",
+      "away": "Minerva Academy FC",
+      "status": "scheduled",
+      "venue": "TRC GROUND, SRINAGAR"
+    },
+    {
+      "id": "aiff-77869",
+      "kickoff": "2026-12-05T13:30:00.000Z",
+      "home": "Lushai Corner FA",
+      "away": "Shillong Lajong FC",
+      "status": "scheduled",
+      "venue": "RAJIV GANDHI FOOTBALL STADIUM, AIZAWL."
+    },
+    {
+      "id": "aiff-75998",
+      "kickoff": "2026-12-06T02:30:00.000Z",
+      "home": "South United FC",
+      "away": "Kickstart FC Karnataka",
+      "status": "scheduled",
+      "venue": "SOUTH UNITED FC, ULSOOR"
+    },
+    {
+      "id": "aiff-76382",
+      "kickoff": "2026-12-06T09:30:00.000Z",
+      "home": "Football Club Mangalore",
+      "away": "Pune Pioneers F.C.",
+      "status": "scheduled",
+      "venue": "Yenepoya Soccer Ground, Mangalore"
+    },
+    {
+      "id": "aiff-76566",
+      "kickoff": "2026-12-06T10:30:00.000Z",
+      "home": "FC Madras",
+      "away": "Thadam FC",
+      "status": "scheduled",
+      "venue": "Scamper Park, FC Madras"
     }
   ],
   "scorers": [
@@ -2688,15 +2744,15 @@
       "goals": 12
     },
     {
-      "player": "TAKHELLAMBAM NEWTON MEITEI",
-      "team": "Football Club Mangalore",
-      "goals": 10
-    },
-    {
       "player": "SHOURYAJEET PATIL",
       "team": "Pune Krida Prabhodhini Academy",
       "goals": 10
+    },
+    {
+      "player": "TAKHELLAMBAM NEWTON MEITEI",
+      "team": "Football Club Mangalore",
+      "goals": 10
     }
   ],
-  "updatedAt": "2026-12-02T13:37:20.688Z"
+  "updatedAt": "2026-12-02T22:39:44.986Z"
 }
