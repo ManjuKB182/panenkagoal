@@ -2049,19 +2049,6 @@
             },
             {
               "pos": 2,
-              "team": "TLT SPORTS ACADEMY",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1749804598.jpg",
-              "played": 1,
-              "won": 0,
-              "drawn": 1,
-              "lost": 0,
-              "gf": 1,
-              "ga": 1,
-              "gd": 0,
-              "points": 1
-            },
-            {
-              "pos": 3,
               "team": "ASUFII FA",
               "logo": "https://aiff.b-cdn.net/logos/sm_16748-logo_small-1698472781.JPG",
               "played": 1,
@@ -2074,9 +2061,22 @@
               "points": 1
             },
             {
+              "pos": 3,
+              "team": "TLT SPORTS ACADEMY",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1749804598.jpg",
+              "played": 1,
+              "won": 0,
+              "drawn": 1,
+              "lost": 0,
+              "gf": 1,
+              "ga": 1,
+              "gd": 0,
+              "points": 1
+            },
+            {
               "pos": 4,
-              "team": "IMA FOOTBALL ACADEMY",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_IMAFOOTBALLACADEMYLOGO_1714804075.png",
+              "team": "TYDA",
+              "logo": "https://aiff.b-cdn.net/logos/12628-logo-1565619016.png",
               "played": 1,
               "won": 0,
               "drawn": 1,
@@ -2088,8 +2088,8 @@
             },
             {
               "pos": 5,
-              "team": "TYDA",
-              "logo": "https://aiff.b-cdn.net/logos/12628-logo-1565619016.png",
+              "team": "IMA FOOTBALL ACADEMY",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_IMAFOOTBALLACADEMYLOGO_1714804075.png",
               "played": 1,
               "won": 0,
               "drawn": 1,
@@ -2654,25 +2654,25 @@
       "goals": 13
     },
     {
-      "player": "Aryan Khan Khutheibam",
-      "team": "Juba Sangha FC",
-      "goals": 12
-    },
-    {
       "player": "Piyush Bhattarai",
       "team": "The Sports School",
       "goals": 12
     },
     {
-      "player": "TAKHELLAMBAM NEWTON MEITEI",
-      "team": "Football Club Mangalore",
-      "goals": 10
+      "player": "Aryan Khan Khutheibam",
+      "team": "Juba Sangha FC",
+      "goals": 12
     },
     {
       "player": "SHOURYAJEET PATIL",
       "team": "Pune Krida Prabhodhini Academy",
       "goals": 10
+    },
+    {
+      "player": "TAKHELLAMBAM NEWTON MEITEI",
+      "team": "Football Club Mangalore",
+      "goals": 10
     }
   ],
-  "updatedAt": "2026-12-02T05:02:11.962Z"
+  "updatedAt": "2026-12-02T05:06:29.896Z"
 }
