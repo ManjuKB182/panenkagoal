@@ -2563,16 +2563,20 @@
       "away": "REGULAR FOOTBALL COACHING CENTER",
       "home": "TYDA",
       "venue": "TYDA FOOTBALL GROUND, BISHNUPUR",
-      "status": "scheduled",
-      "kickoff": "2026-12-02T07:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-02T07:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "id": "aiff-77901",
       "away": "ASUFII FA",
       "home": "IMA FOOTBALL ACADEMY",
       "venue": "AMFA TURF",
-      "status": "scheduled",
-      "kickoff": "2026-12-02T07:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-02T07:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1
     },
     {
       "id": "aiff-77899",
@@ -2690,5 +2694,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-02T10:07:24.062Z"
+  "updatedAt": "2026-12-02T10:12:17.747Z"
 }
