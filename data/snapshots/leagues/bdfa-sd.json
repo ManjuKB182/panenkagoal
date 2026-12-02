@@ -11,6 +11,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "FC Bengaluru United",
+              "logo": "https://aiff.b-cdn.net/logos/sm_12681-logo_small-1795593199.png",
+              "played": 16,
+              "won": 14,
+              "drawn": 1,
+              "lost": 1,
+              "gf": 54,
+              "ga": 9,
+              "gd": 45,
+              "points": 43
+            },
+            {
+              "pos": 2,
               "team": "Kodagu FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_KODAGUFCLOGO2021_1634318445.jpg",
               "played": 17,
@@ -21,19 +34,6 @@
               "ga": 21,
               "gd": 23,
               "points": 41
-            },
-            {
-              "pos": 2,
-              "team": "FC Bengaluru United",
-              "logo": "https://aiff.b-cdn.net/logos/sm_12681-logo_small-1795593199.png",
-              "played": 15,
-              "won": 13,
-              "drawn": 1,
-              "lost": 1,
-              "gf": 52,
-              "ga": 9,
-              "gd": 43,
-              "points": 40
             },
             {
               "pos": 3,
@@ -155,13 +155,13 @@
               "pos": 12,
               "team": "Bangalore City FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_bcfclogo2_1597415004.jpg",
-              "played": 16,
+              "played": 17,
               "won": 5,
               "drawn": 5,
-              "lost": 6,
+              "lost": 7,
               "gf": 15,
-              "ga": 17,
-              "gd": -2,
+              "ga": 19,
+              "gd": -4,
               "points": 20
             },
             {
@@ -5287,5 +5287,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-02T10:46:47.069Z"
+  "updatedAt": "2026-12-02T10:47:57.938Z"
 }
