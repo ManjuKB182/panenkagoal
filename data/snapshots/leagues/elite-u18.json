@@ -2553,8 +2553,10 @@
       "away": "Lushai Corner FA",
       "home": "SADAR HILLS FA",
       "venue": "BONGSHAR MINI STADIUM, KAMRUP",
-      "status": "scheduled",
-      "kickoff": "2026-12-02T06:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-02T06:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 2
     },
     {
       "id": "aiff-77900",
@@ -2688,5 +2690,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-02T09:07:41.338Z"
+  "updatedAt": "2026-12-02T09:11:22.126Z"
 }
