@@ -1800,6 +1800,32 @@
             },
             {
               "pos": 2,
+              "team": "Mohun Bagan Super Giant",
+              "logo": "https://aiff.b-cdn.net/logos/sm_14303-logo_small-1688391074.png",
+              "played": 1,
+              "won": 1,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 3,
+              "ga": 0,
+              "gd": 3,
+              "points": 3
+            },
+            {
+              "pos": 3,
+              "team": "Manbazar Vivekananda Sports Academy",
+              "logo": "https://aiff.b-cdn.net/logos/sm_20987-logo_small-1750697135.png",
+              "played": 1,
+              "won": 0,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 0,
+              "ga": 3,
+              "gd": -3,
+              "points": 0
+            },
+            {
+              "pos": 4,
               "team": "FAO ACADEMY",
               "logo": "https://aiff.b-cdn.net/logos/12397-Slogo-1576385888.jpeg",
               "played": 1,
@@ -1812,35 +1838,9 @@
               "points": 0
             },
             {
-              "pos": 3,
+              "pos": 5,
               "team": "AIFF FIFA Talent Academy, Odisha",
               "logo": "https://aiff.b-cdn.net/logos/sm_19686-logo_small-1728900749.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
-              "pos": 4,
-              "team": "Manbazar Vivekananda Sports Academy",
-              "logo": "https://aiff.b-cdn.net/logos/sm_20987-logo_small-1750697135.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
-              "pos": 5,
-              "team": "Mohun Bagan Super Giant",
-              "logo": "https://aiff.b-cdn.net/logos/sm_14303-logo_small-1688391074.png",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -2674,13 +2674,13 @@
       "goals": 13
     },
     {
-      "player": "Piyush Bhattarai",
-      "team": "The Sports School",
+      "player": "Aryan Khan Khutheibam",
+      "team": "Juba Sangha FC",
       "goals": 12
     },
     {
-      "player": "Aryan Khan Khutheibam",
-      "team": "Juba Sangha FC",
+      "player": "Piyush Bhattarai",
+      "team": "The Sports School",
       "goals": 12
     },
     {
@@ -2694,5 +2694,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-02T10:12:17.747Z"
+  "updatedAt": "2026-12-02T10:41:27.095Z"
 }
