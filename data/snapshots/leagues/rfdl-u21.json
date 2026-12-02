@@ -4494,9 +4494,17 @@
       "kickoff": "2026-12-02T14:30:00+05:30",
       "home": "Maden Football Academy",
       "away": "Peerless Sports Club",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "Bidhannagar MSA Ground",
-      "round": "Regional Qualifiers"
+      "round": "Regional Qualifiers",
+      "homeScore": 0,
+      "awayScore": 1,
+      "goals": [
+        {
+          "player": "Sk Anamul  Haque",
+          "team": "Peerless Sports Club"
+        }
+      ]
     },
     {
       "id": "aiff-76953",
@@ -5982,7 +5990,12 @@
       "player": "Arit Dutta",
       "team": "Sp One Foundation",
       "goals": 1
+    },
+    {
+      "player": "Sk Anamul  Haque",
+      "team": "Peerless Sports Club",
+      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-02T11:27:13.051Z"
+  "updatedAt": "2026-12-02T11:31:24.621Z"
 }
