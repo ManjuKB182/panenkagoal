@@ -2531,8 +2531,10 @@
       "away": "East Bengal FC",
       "home": "FAO ACADEMY",
       "venue": "BFA, Unit-1 Ground, BBSR",
-      "status": "scheduled",
-      "kickoff": "2026-12-02T04:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-02T04:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 4
     },
     {
       "id": "aiff-77867",
@@ -2645,6 +2647,14 @@
       "venue": "Muthoot FA Ground, Thadaparambu ,Mongam,Malappuram",
       "status": "scheduled",
       "kickoff": "2026-12-05T10:30:00.000Z"
+    },
+    {
+      "id": "aiff-76381",
+      "kickoff": "2026-12-04T10:30:00.000Z",
+      "home": "FC Goa",
+      "away": "Pune Krida Prabhodhini Academy",
+      "status": "scheduled",
+      "venue": "FC Goa, Monte De Guirim"
     }
   ],
   "scorers": [
@@ -2674,5 +2684,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-02T07:07:54.609Z"
+  "updatedAt": "2026-12-02T07:11:20.874Z"
 }
