@@ -2036,6 +2036,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "TYDA",
+              "logo": "https://aiff.b-cdn.net/logos/12628-logo-1565619016.png",
+              "played": 2,
+              "won": 1,
+              "drawn": 1,
+              "lost": 0,
+              "gf": 2,
+              "ga": 1,
+              "gd": 1,
+              "points": 4
+            },
+            {
+              "pos": 2,
               "team": "CLASSIC FOOTBALL ACADEMY",
               "logo": "https://aiff.b-cdn.net/uploads/sm_CFALOGO_1635601830.png",
               "played": 1,
@@ -2048,7 +2061,7 @@
               "points": 3
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "TLT SPORTS ACADEMY",
               "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1749804598.jpg",
               "played": 1,
@@ -2061,7 +2074,7 @@
               "points": 1
             },
             {
-              "pos": 3,
+              "pos": 4,
               "team": "ASUFII FA",
               "logo": "https://aiff.b-cdn.net/logos/sm_16748-logo_small-1698472781.JPG",
               "played": 1,
@@ -2074,22 +2087,9 @@
               "points": 1
             },
             {
-              "pos": 4,
+              "pos": 5,
               "team": "IMA FOOTBALL ACADEMY",
               "logo": "https://aiff.b-cdn.net/uploads/sm_IMAFOOTBALLACADEMYLOGO_1714804075.png",
-              "played": 1,
-              "won": 0,
-              "drawn": 1,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 1
-            },
-            {
-              "pos": 5,
-              "team": "TYDA",
-              "logo": "https://aiff.b-cdn.net/logos/12628-logo-1565619016.png",
               "played": 1,
               "won": 0,
               "drawn": 1,
@@ -2103,13 +2103,13 @@
               "pos": 6,
               "team": "REGULAR FOOTBALL COACHING CENTER",
               "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20221002WA0011removebgpreview_1695996910.png",
-              "played": 1,
+              "played": 2,
               "won": 0,
               "drawn": 0,
-              "lost": 1,
-              "gf": 3,
-              "ga": 4,
-              "gd": -1,
+              "lost": 2,
+              "gf": 4,
+              "ga": 6,
+              "gd": -2,
               "points": 0
             }
           ]
@@ -2690,5 +2690,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-02T09:37:23.548Z"
+  "updatedAt": "2026-12-02T09:42:49.914Z"
 }
