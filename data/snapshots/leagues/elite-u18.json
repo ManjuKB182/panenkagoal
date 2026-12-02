@@ -2523,8 +2523,10 @@
       "away": "FOOTBALL 4 CHANGE ACADEMY",
       "home": "North East United FC",
       "venue": "Karara Mini Stadium, Karara",
-      "status": "scheduled",
-      "kickoff": "2026-12-02T05:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-02T05:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 0
     },
     {
       "id": "aiff-77835",
@@ -2541,8 +2543,10 @@
       "away": "PEHLUM LAMHIL LAWM",
       "home": "Shillong Lajong FC",
       "venue": "SSA STADIUM",
-      "status": "scheduled",
-      "kickoff": "2026-12-02T05:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-02T05:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 3
     },
     {
       "id": "aiff-77866",
@@ -2684,5 +2688,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-02T08:07:23.105Z"
+  "updatedAt": "2026-12-02T08:11:20.352Z"
 }
