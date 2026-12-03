@@ -4533,9 +4533,33 @@
       "kickoff": "2026-12-03T11:00:00+05:30",
       "home": "Bengaluru Football Club",
       "away": "HAL Sports Club",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "SUFC Ground",
-      "round": "Regional Qualifiers"
+      "round": "Regional Qualifiers",
+      "homeScore": 4,
+      "awayScore": 1,
+      "goals": [
+        {
+          "player": "Hrishikesh Charan Manavathi",
+          "team": "Bengaluru Football Club"
+        },
+        {
+          "player": "Md Arbash",
+          "team": "Bengaluru Football Club"
+        },
+        {
+          "player": "Md Arbash",
+          "team": "Bengaluru Football Club"
+        },
+        {
+          "player": "Md Arbash",
+          "team": "Bengaluru Football Club"
+        },
+        {
+          "player": "Themngam H R",
+          "team": "HAL Sports Club"
+        }
+      ]
     },
     {
       "id": "aiff-78149",
@@ -4618,6 +4642,11 @@
     {
       "team": "Sports Odisha",
       "player": "Dewasish Ram Marndi",
+      "goals": 5
+    },
+    {
+      "player": "Md Arbash",
+      "team": "Bengaluru Football Club",
       "goals": 5
     },
     {
@@ -4793,6 +4822,11 @@
     {
       "team": "Sporting Clube de Goa",
       "player": "Anish Kholkar",
+      "goals": 3
+    },
+    {
+      "player": "Hrishikesh Charan Manavathi",
+      "team": "Bengaluru Football Club",
       "goals": 3
     },
     {
@@ -5007,11 +5041,6 @@
     },
     {
       "team": "Bengaluru Football Club",
-      "player": "Md Arbash",
-      "goals": 2
-    },
-    {
-      "team": "Bengaluru Football Club",
       "player": "Cyrus Abhilash",
       "goals": 2
     },
@@ -5053,11 +5082,6 @@
     {
       "team": "Sudeva Delhi FC",
       "player": "Mahmad  Sami",
-      "goals": 2
-    },
-    {
-      "team": "Bengaluru Football Club",
-      "player": "Hrishikesh Charan Manavathi",
       "goals": 2
     },
     {
@@ -5989,7 +6013,12 @@
       "player": "Jaydev Sharma",
       "team": "Sreenidhi Sports Academy",
       "goals": 1
+    },
+    {
+      "player": "Themngam H R",
+      "team": "HAL Sports Club",
+      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-03T08:01:25.800Z"
+  "updatedAt": "2026-12-03T08:02:21.816Z"
 }
