@@ -1979,8 +1979,8 @@
             },
             {
               "pos": 3,
-              "team": "Doon City Football Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
+              "team": "Real Kashmir FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -1992,8 +1992,8 @@
             },
             {
               "pos": 4,
-              "team": "Real Kashmir FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
+              "team": "Doon City Football Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -2621,16 +2621,20 @@
       "away": "Premier Sporting Football Academy",
       "home": "Zinc Football Academy",
       "venue": "MOHAN KUMAR MANGALAM, JHAWAR",
-      "status": "scheduled",
-      "kickoff": "2026-12-03T09:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-03T09:30:00.000Z",
+      "homeScore": 6,
+      "awayScore": 1
     },
     {
       "id": "aiff-76036",
       "away": "Stadium Football Club",
       "home": "Gokulam Kerala FC",
       "venue": "KOTAPPADI STADIUM, MALLAPURAM",
-      "status": "scheduled",
-      "kickoff": "2026-12-03T10:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-03T10:00:00.000Z",
+      "homeScore": 4,
+      "awayScore": 2
     },
     {
       "id": "aiff-75938",
@@ -2772,5 +2776,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-03T12:27:49.624Z"
+  "updatedAt": "2026-12-03T12:31:11.736Z"
 }
