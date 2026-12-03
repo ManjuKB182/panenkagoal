@@ -1995,31 +1995,6 @@
       "homeScore": 2
     },
     {
-      "id": "aiff-74591",
-      "away": "Rebels FC",
-      "home": "HAL Sports Club",
-      "goals": [
-        {
-          "team": "Rebels FC",
-          "player": "Mahin Riza R"
-        },
-        {
-          "team": "Rebels FC",
-          "player": "Vivek Singh"
-        },
-        {
-          "team": "HAL Sports Club",
-          "player": "Md Arshad"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-10-14T11:00:00+05:30",
-      "awayScore": 2,
-      "homeScore": 2
-    },
-    {
       "id": "aiff-74593",
       "away": "Sporting Club Bengaluru",
       "home": "Bangalore Dream United",
@@ -2047,6 +2022,31 @@
       "kickoff": "2026-10-14T16:00:00+05:30",
       "awayScore": 4,
       "homeScore": 0
+    },
+    {
+      "id": "aiff-74591",
+      "away": "Rebels FC",
+      "home": "HAL Sports Club",
+      "goals": [
+        {
+          "team": "Rebels FC",
+          "player": "Mahin Riza R"
+        },
+        {
+          "team": "Rebels FC",
+          "player": "Vivek Singh"
+        },
+        {
+          "team": "HAL Sports Club",
+          "player": "Md Arshad"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-10-14T11:00:00+05:30",
+      "awayScore": 2,
+      "homeScore": 2
     },
     {
       "id": "aiff-74592",
@@ -5115,6 +5115,11 @@
       "goals": 1
     },
     {
+      "team": "Sporting Club Bengaluru",
+      "player": "Aadarsh Narayanapuram",
+      "goals": 1
+    },
+    {
       "team": "Rebels FC",
       "player": "Mahin Riza R",
       "goals": 1
@@ -5122,11 +5127,6 @@
     {
       "team": "Rebels FC",
       "player": "Vivek Singh",
-      "goals": 1
-    },
-    {
-      "team": "Sporting Club Bengaluru",
-      "player": "Aadarsh Narayanapuram",
       "goals": 1
     },
     {
@@ -5330,5 +5330,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-03T12:57:33.243Z"
+  "updatedAt": "2026-12-03T13:06:34.540Z"
 }
