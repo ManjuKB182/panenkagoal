@@ -1372,6 +1372,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Zinc Football Academy",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_ZFALogo_1659445434.png",
+              "played": 4,
+              "won": 3,
+              "drawn": 1,
+              "lost": 0,
+              "gf": 13,
+              "ga": 3,
+              "gd": 10,
+              "points": 10
+            },
+            {
+              "pos": 2,
               "team": "Juba Sangha FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_IMG0350_1660244694.jpg",
               "played": 4,
@@ -1382,19 +1395,6 @@
               "ga": 2,
               "gd": 10,
               "points": 10
-            },
-            {
-              "pos": 2,
-              "team": "Zinc Football Academy",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_ZFALogo_1659445434.png",
-              "played": 3,
-              "won": 2,
-              "drawn": 1,
-              "lost": 0,
-              "gf": 7,
-              "ga": 2,
-              "gd": 5,
-              "points": 7
             },
             {
               "pos": 3,
@@ -1426,13 +1426,13 @@
               "pos": 5,
               "team": "Premier Sporting Football Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_footballacadmey1_1642750650.png",
-              "played": 1,
+              "played": 2,
               "won": 0,
               "drawn": 0,
-              "lost": 1,
-              "gf": 1,
-              "ga": 2,
-              "gd": -1,
+              "lost": 2,
+              "gf": 2,
+              "ga": 8,
+              "gd": -6,
               "points": 0
             },
             {
@@ -2756,13 +2756,13 @@
       "goals": 13
     },
     {
-      "player": "Piyush Bhattarai",
-      "team": "The Sports School",
+      "player": "Aryan Khan Khutheibam",
+      "team": "Juba Sangha FC",
       "goals": 12
     },
     {
-      "player": "Aryan Khan Khutheibam",
-      "team": "Juba Sangha FC",
+      "player": "Piyush Bhattarai",
+      "team": "The Sports School",
       "goals": 12
     },
     {
@@ -2776,5 +2776,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-03T12:32:24.281Z"
+  "updatedAt": "2026-12-03T12:36:12.430Z"
 }
