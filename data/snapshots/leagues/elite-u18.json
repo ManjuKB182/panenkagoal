@@ -1953,6 +1953,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Minerva Academy FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_13797-logo_small-1790845672.png",
+              "played": 1,
+              "won": 1,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 3,
+              "ga": 0,
+              "gd": 3,
+              "points": 3
+            },
+            {
+              "pos": 2,
               "team": "Sri Dashmesh Martial Sports Academy",
               "logo": "https://aiff.b-cdn.net/logos/9502-Slogo-1576385738.jpg",
               "played": 1,
@@ -1965,7 +1978,7 @@
               "points": 3
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "Doon City Football Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
               "played": 1,
@@ -1978,7 +1991,20 @@
               "points": 0
             },
             {
-              "pos": 3,
+              "pos": 4,
+              "team": "Real Kashmir FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
+              "played": 1,
+              "won": 0,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 0,
+              "ga": 3,
+              "gd": -3,
+              "points": 0
+            },
+            {
+              "pos": 5,
               "team": "Downtown Heroes Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
               "played": 0,
@@ -1991,35 +2017,9 @@
               "points": 0
             },
             {
-              "pos": 4,
-              "team": "Minerva Academy FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_13797-logo_small-1790845672.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
-              "pos": 5,
+              "pos": 6,
               "team": "Punjab FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11135-logo_small-1757679563.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
-              "pos": 6,
-              "team": "Real Kashmir FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -2770,5 +2770,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-03T11:27:55.045Z"
+  "updatedAt": "2026-12-03T11:52:54.897Z"
 }
