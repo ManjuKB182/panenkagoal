@@ -1441,32 +1441,32 @@
     },
     {
       "id": "aiff-76452",
-      "kickoff": "2026-11-10T13:30:00+05:30",
-      "home": "Regular Football Coaching Center",
       "away": "Imphal Youth Football Club",
-      "status": "ft",
-      "venue": "SAI Ground",
-      "round": "Regional Qualifiers",
-      "homeScore": 3,
-      "awayScore": 2,
+      "home": "Regular Football Coaching Center",
       "goals": [
         {
-          "player": "Thoiba Konthoujam",
-          "team": "Regular Football Coaching Center"
+          "team": "Regular Football Coaching Center",
+          "player": "Thoiba Konthoujam"
         },
         {
-          "player": "Khutleibam Sultan",
-          "team": "Imphal Youth Football Club"
+          "team": "Imphal Youth Football Club",
+          "player": "Khutleibam Sultan"
         },
         {
-          "player": "Sharungbam Sanathoi Singh",
-          "team": "Regular Football Coaching Center"
+          "team": "Regular Football Coaching Center",
+          "player": "Sharungbam Sanathoi Singh"
         },
         {
-          "player": "Ngashepam Khonish Meitei",
-          "team": "Imphal Youth Football Club"
+          "team": "Imphal Youth Football Club",
+          "player": "Ngashepam Khonish Meitei"
         }
-      ]
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "SAI Ground",
+      "status": "ft",
+      "kickoff": "2026-11-10T13:30:00+05:30",
+      "awayScore": 2,
+      "homeScore": 3
     },
     {
       "id": "aiff-76646",
@@ -4137,28 +4137,28 @@
     },
     {
       "id": "aiff-77799",
-      "kickoff": "2026-11-29T10:30:00+05:30",
-      "home": "Bidhannagar Municipal Sports Academy",
       "away": "Maden Football Academy",
-      "status": "ft",
-      "venue": "Bidhannagar MSA Ground",
-      "round": "Regional Qualifiers",
-      "homeScore": 3,
-      "awayScore": 0,
+      "home": "Bidhannagar Municipal Sports Academy",
       "goals": [
         {
-          "player": "Suraj Marjit",
-          "team": "Bidhannagar Municipal Sports Academy"
+          "team": "Bidhannagar Municipal Sports Academy",
+          "player": "Suraj Marjit"
         },
         {
-          "player": "Suraj Marjit",
-          "team": "Bidhannagar Municipal Sports Academy"
+          "team": "Bidhannagar Municipal Sports Academy",
+          "player": "Suraj Marjit"
         },
         {
-          "player": "Gourab Rajbanshi",
-          "team": "Bidhannagar Municipal Sports Academy"
+          "team": "Bidhannagar Municipal Sports Academy",
+          "player": "Gourab Rajbanshi"
         }
-      ]
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Bidhannagar MSA Ground",
+      "status": "ft",
+      "kickoff": "2026-11-29T10:30:00+05:30",
+      "awayScore": 0,
+      "homeScore": 3
     },
     {
       "id": "aiff-76487",
@@ -5248,13 +5248,13 @@
       "goals": 1
     },
     {
-      "player": "Sharungbam Sanathoi Singh",
       "team": "Regular Football Coaching Center",
+      "player": "Sharungbam Sanathoi Singh",
       "goals": 1
     },
     {
-      "player": "Ngashepam Khonish Meitei",
       "team": "Imphal Youth Football Club",
+      "player": "Ngashepam Khonish Meitei",
       "goals": 1
     },
     {
@@ -5978,5 +5978,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-03T02:21:27.926Z"
+  "updatedAt": "2026-12-03T02:22:20.747Z"
 }
