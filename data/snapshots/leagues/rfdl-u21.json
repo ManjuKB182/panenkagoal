@@ -604,6 +604,19 @@
             },
             {
               "pos": 2,
+              "team": "FC Madras",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11396-logo_small-1732536353.png",
+              "played": 5,
+              "won": 3,
+              "drawn": 1,
+              "lost": 1,
+              "gf": 11,
+              "ga": 7,
+              "gd": 4,
+              "points": 10
+            },
+            {
+              "pos": 3,
               "team": "South United FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11949-logo_small-1658233791.jpg",
               "played": 5,
@@ -616,7 +629,7 @@
               "points": 7
             },
             {
-              "pos": 3,
+              "pos": 4,
               "team": "Sreenidhi Sports Academy",
               "played": 5,
               "won": 2,
@@ -628,29 +641,16 @@
               "points": 7
             },
             {
-              "pos": 4,
-              "team": "FC Madras",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11396-logo_small-1732536353.png",
-              "played": 4,
-              "won": 2,
-              "drawn": 1,
-              "lost": 1,
-              "gf": 7,
-              "ga": 7,
-              "gd": 0,
-              "points": 7
-            },
-            {
               "pos": 5,
               "team": "Roots Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_rootsfootballpng200x200_1659611505.png",
-              "played": 4,
+              "played": 5,
               "won": 1,
               "drawn": 0,
-              "lost": 3,
+              "lost": 4,
               "gf": 4,
-              "ga": 12,
-              "gd": -8,
+              "ga": 16,
+              "gd": -12,
               "points": 3
             },
             {
@@ -6020,5 +6020,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-03T10:47:45.803Z"
+  "updatedAt": "2026-12-03T10:52:08.764Z"
 }
