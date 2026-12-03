@@ -4524,9 +4524,29 @@
       "kickoff": "2026-12-03T14:00:00+05:30",
       "home": "Roots Football Club",
       "away": "FC Madras",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "SUFC Ground",
-      "round": "Regional Qualifiers"
+      "round": "Regional Qualifiers",
+      "homeScore": 0,
+      "awayScore": 4,
+      "goals": [
+        {
+          "player": "Vivinraj S V",
+          "team": "FC Madras"
+        },
+        {
+          "player": "Tongbram Luxmikanta Singh",
+          "team": "FC Madras"
+        },
+        {
+          "player": "Laishram Suraj Singh",
+          "team": "FC Madras"
+        },
+        {
+          "player": "Thangjam Digbijoy Singh",
+          "team": "FC Madras"
+        }
+      ]
     },
     {
       "id": "aiff-76954",
@@ -4825,6 +4845,11 @@
       "goals": 3
     },
     {
+      "player": "Tongbram Luxmikanta Singh",
+      "team": "FC Madras",
+      "goals": 3
+    },
+    {
       "player": "Hrishikesh Charan Manavathi",
       "team": "Bengaluru Football Club",
       "goals": 3
@@ -5075,11 +5100,6 @@
       "goals": 2
     },
     {
-      "team": "FC Madras",
-      "player": "Tongbram Luxmikanta Singh",
-      "goals": 2
-    },
-    {
       "team": "Sudeva Delhi FC",
       "player": "Mahmad  Sami",
       "goals": 2
@@ -5147,6 +5167,11 @@
     {
       "team": "Blg- The Diamond Rock F.C.",
       "player": "Narayan Mahato",
+      "goals": 2
+    },
+    {
+      "player": "Thangjam Digbijoy Singh",
+      "team": "FC Madras",
       "goals": 2
     },
     {
@@ -5846,11 +5871,6 @@
     },
     {
       "team": "FC Madras",
-      "player": "Thangjam Digbijoy Singh",
-      "goals": 1
-    },
-    {
-      "team": "FC Madras",
       "player": "Mugilan.  K.l",
       "goals": 1
     },
@@ -6015,10 +6035,20 @@
       "goals": 1
     },
     {
+      "player": "Vivinraj S V",
+      "team": "FC Madras",
+      "goals": 1
+    },
+    {
+      "player": "Laishram Suraj Singh",
+      "team": "FC Madras",
+      "goals": 1
+    },
+    {
       "player": "Themngam H R",
       "team": "HAL Sports Club",
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-03T10:57:49.215Z"
+  "updatedAt": "2026-12-03T11:01:22.299Z"
 }
