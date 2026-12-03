@@ -1289,6 +1289,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Community Football Club India ",
+              "logo": "https://aiff.b-cdn.net/logos/12356-Slogo-1576385887.png",
+              "played": 5,
+              "won": 4,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 10,
+              "ga": 2,
+              "gd": 8,
+              "points": 12
+            },
+            {
+              "pos": 2,
               "team": "Reliance Foundation Young Champs",
               "logo": "https://aiff.b-cdn.net/logos/sm_11472-logo_small-1602054182.jpg",
               "played": 3,
@@ -1301,29 +1314,16 @@
               "points": 9
             },
             {
-              "pos": 2,
-              "team": "Community Football Club India ",
-              "logo": "https://aiff.b-cdn.net/logos/12356-Slogo-1576385887.png",
-              "played": 4,
-              "won": 3,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 8,
-              "ga": 1,
-              "gd": 7,
-              "points": 9
-            },
-            {
               "pos": 3,
               "team": "MUM - Dsouza Football Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_DFALogoNew012Copy_1750333655.png",
-              "played": 4,
+              "played": 5,
               "won": 3,
               "drawn": 0,
-              "lost": 1,
-              "gf": 8,
-              "ga": 7,
-              "gd": 1,
+              "lost": 2,
+              "gf": 9,
+              "ga": 9,
+              "gd": 0,
               "points": 9
             },
             {
@@ -1979,8 +1979,8 @@
             },
             {
               "pos": 3,
-              "team": "Real Kashmir FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
+              "team": "Doon City Football Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -1992,8 +1992,8 @@
             },
             {
               "pos": 4,
-              "team": "Doon City Football Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
+              "team": "Real Kashmir FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -2778,5 +2778,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-03T14:11:12.129Z"
+  "updatedAt": "2026-12-03T14:11:57.582Z"
 }
