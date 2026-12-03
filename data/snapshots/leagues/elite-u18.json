@@ -2611,8 +2611,10 @@
       "away": "Minerva Academy FC",
       "home": "Real Kashmir FC",
       "venue": "TRC GROUND, SRINAGAR",
-      "status": "scheduled",
-      "kickoff": "2026-12-03T09:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-03T09:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 3
     },
     {
       "id": "aiff-75952",
@@ -2770,5 +2772,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-03T11:57:23.510Z"
+  "updatedAt": "2026-12-03T12:01:33.919Z"
 }
