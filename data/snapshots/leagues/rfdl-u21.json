@@ -4525,9 +4525,17 @@
       "kickoff": "2026-12-03T08:00:00+05:30",
       "home": "Sreenidhi Sports Academy",
       "away": "South United FC",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "SUFC Ground",
-      "round": "Regional Qualifiers"
+      "round": "Regional Qualifiers",
+      "homeScore": 1,
+      "awayScore": 0,
+      "goals": [
+        {
+          "player": "",
+          "team": "Sreenidhi Sports Academy"
+        }
+      ]
     },
     {
       "id": "aiff-78149",
@@ -5976,7 +5984,12 @@
       "team": "Peerless Sports Club",
       "player": "Sk Anamul  Haque",
       "goals": 1
+    },
+    {
+      "player": "",
+      "team": "Sreenidhi Sports Academy",
+      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-03T04:52:28.470Z"
+  "updatedAt": "2026-12-03T05:01:21.479Z"
 }
