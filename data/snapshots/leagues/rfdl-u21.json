@@ -606,17 +606,29 @@
               "pos": 2,
               "team": "South United FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11949-logo_small-1658233791.jpg",
-              "played": 4,
+              "played": 5,
               "won": 2,
               "drawn": 1,
-              "lost": 1,
+              "lost": 2,
               "gf": 12,
-              "ga": 5,
-              "gd": 7,
+              "ga": 6,
+              "gd": 6,
               "points": 7
             },
             {
               "pos": 3,
+              "team": "Sreenidhi Sports Academy",
+              "played": 5,
+              "won": 2,
+              "drawn": 1,
+              "lost": 2,
+              "gf": 4,
+              "ga": 3,
+              "gd": 1,
+              "points": 7
+            },
+            {
+              "pos": 4,
               "team": "FC Madras",
               "logo": "https://aiff.b-cdn.net/logos/sm_11396-logo_small-1732536353.png",
               "played": 4,
@@ -627,18 +639,6 @@
               "ga": 7,
               "gd": 0,
               "points": 7
-            },
-            {
-              "pos": 4,
-              "team": "Sreenidhi Sports Academy",
-              "played": 4,
-              "won": 1,
-              "drawn": 1,
-              "lost": 2,
-              "gf": 3,
-              "ga": 3,
-              "gd": 0,
-              "points": 4
             },
             {
               "pos": 5,
@@ -4514,7 +4514,7 @@
       "awayScore": 0,
       "goals": [
         {
-          "player": "",
+          "player": "Jaydev Sharma",
           "team": "Sreenidhi Sports Academy"
         }
       ]
@@ -5986,10 +5986,10 @@
       "goals": 1
     },
     {
-      "player": "",
+      "player": "Jaydev Sharma",
       "team": "Sreenidhi Sports Academy",
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-03T05:12:08.434Z"
+  "updatedAt": "2026-12-03T05:21:31.197Z"
 }
