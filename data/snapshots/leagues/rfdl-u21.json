@@ -3568,35 +3568,6 @@
       "homeScore": 2
     },
     {
-      "id": "aiff-76934",
-      "away": "Sirukalathur Galatipet Football Club",
-      "home": "Vels Football Club",
-      "goals": [
-        {
-          "team": "Vels Football Club",
-          "player": "Amal Shinaj"
-        },
-        {
-          "team": "Vels Football Club",
-          "player": "J Thamizhk Kanal"
-        },
-        {
-          "team": "Vels Football Club",
-          "player": "Amal Shinaj"
-        },
-        {
-          "team": "Sirukalathur Galatipet Football Club",
-          "player": "Madhan Kumar J"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "Bhubaneswar FA",
-      "status": "ft",
-      "kickoff": "2026-11-24T15:00:00+05:30",
-      "awayScore": 1,
-      "homeScore": 3
-    },
-    {
       "id": "aiff-75811",
       "away": "Mumbai Ultras FC",
       "home": "Reliance Foundation Young Champs",
@@ -3652,6 +3623,35 @@
       "kickoff": "2026-11-24T11:00:00+05:30",
       "awayScore": 0,
       "homeScore": 11
+    },
+    {
+      "id": "aiff-76934",
+      "away": "Sirukalathur Galatipet Football Club",
+      "home": "Vels Football Club",
+      "goals": [
+        {
+          "team": "Vels Football Club",
+          "player": "Amal Shinaj"
+        },
+        {
+          "team": "Vels Football Club",
+          "player": "J Thamizhk Kanal"
+        },
+        {
+          "team": "Vels Football Club",
+          "player": "Amal Shinaj"
+        },
+        {
+          "team": "Sirukalathur Galatipet Football Club",
+          "player": "Madhan Kumar J"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Bhubaneswar FA",
+      "status": "ft",
+      "kickoff": "2026-11-24T15:00:00+05:30",
+      "awayScore": 1,
+      "homeScore": 3
     },
     {
       "id": "aiff-76473",
@@ -5108,13 +5108,13 @@
       "goals": 2
     },
     {
-      "team": "Vels Football Club",
-      "player": "Amal Shinaj",
+      "team": "Reliance Foundation Young Champs",
+      "player": "Mohammed  Farhan",
       "goals": 2
     },
     {
-      "team": "Reliance Foundation Young Champs",
-      "player": "Mohammed  Farhan",
+      "team": "Vels Football Club",
+      "player": "Amal Shinaj",
       "goals": 2
     },
     {
@@ -5778,11 +5778,6 @@
       "goals": 1
     },
     {
-      "team": "Vels Football Club",
-      "player": "J Thamizhk Kanal",
-      "goals": 1
-    },
-    {
       "team": "Reliance Foundation Young Champs",
       "player": "Uthkarsh Bora",
       "goals": 1
@@ -5795,6 +5790,11 @@
     {
       "team": "Reliance Foundation Young Champs",
       "player": "Shawn Appolinario Fernandes",
+      "goals": 1
+    },
+    {
+      "team": "Vels Football Club",
+      "player": "J Thamizhk Kanal",
       "goals": 1
     },
     {
@@ -5978,5 +5978,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-03T04:01:52.376Z"
+  "updatedAt": "2026-12-03T04:16:25.100Z"
 }
