@@ -4173,70 +4173,70 @@
     },
     {
       "id": "aiff-76293",
-      "kickoff": "2026-12-02T11:00:00+05:30",
-      "home": "Bangalore City FC",
       "away": "FC Bengaluru United",
-      "status": "ft",
-      "venue": "Bangalore Football Stadium",
-      "round": "League",
-      "homeScore": 0,
-      "awayScore": 2,
+      "home": "Bangalore City FC",
       "goals": [
         {
-          "player": "Lalramdinsanga Ralte",
-          "team": "FC Bengaluru United"
+          "team": "FC Bengaluru United",
+          "player": "Lalramdinsanga Ralte"
         },
         {
-          "player": "Arjun  Gouda M",
-          "team": "FC Bengaluru United"
+          "team": "FC Bengaluru United",
+          "player": "Arjun  Gouda M"
         }
-      ]
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-12-02T11:00:00+05:30",
+      "awayScore": 2,
+      "homeScore": 0
     },
     {
       "id": "aiff-76262",
-      "kickoff": "2026-12-02T13:30:00+05:30",
-      "home": "HAL Sports Club",
       "away": "FC Real Bengaluru",
-      "status": "ft",
-      "venue": "Bangalore Football Stadium",
-      "round": "League",
-      "homeScore": 2,
-      "awayScore": 3,
+      "home": "HAL Sports Club",
       "goals": [
         {
-          "player": "Ashish Kumar L",
-          "team": "HAL Sports Club"
+          "team": "HAL Sports Club",
+          "player": "Ashish Kumar L"
         },
         {
-          "player": "Syed Ahmed",
-          "team": "FC Real Bengaluru"
+          "team": "FC Real Bengaluru",
+          "player": "Syed Ahmed"
         },
         {
-          "player": "Nabhi Anand Shrimal (oci)",
-          "team": "FC Real Bengaluru"
+          "team": "FC Real Bengaluru",
+          "player": "Nabhi Anand Shrimal (oci)"
         },
         {
-          "player": "Kishorekumar S",
-          "team": "HAL Sports Club"
+          "team": "HAL Sports Club",
+          "player": "Kishorekumar S"
         }
-      ]
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-12-02T13:30:00+05:30",
+      "awayScore": 3,
+      "homeScore": 2
     },
     {
       "id": "aiff-76289",
-      "kickoff": "2026-12-02T13:30:00+05:30",
-      "home": "Kickstart FC Karnataka",
       "away": "ASC Football Club",
-      "status": "ft",
-      "venue": "Bangalore Football Stadium",
-      "round": "League",
-      "homeScore": 0,
-      "awayScore": 1,
+      "home": "Kickstart FC Karnataka",
       "goals": [
         {
-          "player": "Karan Basumatary",
-          "team": "ASC Football Club"
+          "team": "ASC Football Club",
+          "player": "Karan Basumatary"
         }
-      ]
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-12-02T13:30:00+05:30",
+      "awayScore": 1,
+      "homeScore": 0
     },
     {
       "id": "aiff-76286",
@@ -4450,8 +4450,8 @@
       "goals": 5
     },
     {
-      "player": "Syed Ahmed",
       "team": "FC Real Bengaluru",
+      "player": "Syed Ahmed",
       "goals": 5
     },
     {
@@ -4685,8 +4685,8 @@
       "goals": 2
     },
     {
-      "player": "Ashish Kumar L",
       "team": "HAL Sports Club",
+      "player": "Ashish Kumar L",
       "goals": 2
     },
     {
@@ -5305,30 +5305,30 @@
       "goals": 1
     },
     {
+      "team": "FC Bengaluru United",
       "player": "Lalramdinsanga Ralte",
-      "team": "FC Bengaluru United",
       "goals": 1
     },
     {
+      "team": "FC Bengaluru United",
       "player": "Arjun  Gouda M",
-      "team": "FC Bengaluru United",
       "goals": 1
     },
     {
-      "player": "Nabhi Anand Shrimal (oci)",
       "team": "FC Real Bengaluru",
+      "player": "Nabhi Anand Shrimal (oci)",
       "goals": 1
     },
     {
-      "player": "Kishorekumar S",
       "team": "HAL Sports Club",
+      "player": "Kishorekumar S",
       "goals": 1
     },
     {
-      "player": "Karan Basumatary",
       "team": "ASC Football Club",
+      "player": "Karan Basumatary",
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-03T09:16:49.102Z"
+  "updatedAt": "2026-12-03T09:18:02.667Z"
 }
