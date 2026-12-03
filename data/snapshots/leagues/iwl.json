@@ -13,17 +13,30 @@
               "pos": 1,
               "team": "SETHU, MADURAI",
               "logo": "https://aiff.b-cdn.net/uploads/sm_WhatsAppImage20250812at105652AM_1754986256.jpeg",
-              "played": 3,
+              "played": 4,
               "won": 3,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 0,
               "gf": 13,
               "ga": 2,
               "gd": 11,
-              "points": 9
+              "points": 10
             },
             {
               "pos": 2,
+              "team": "East Bengal FC",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_EastBengalFClogowebp1_1680264050.png",
+              "played": 4,
+              "won": 3,
+              "drawn": 1,
+              "lost": 0,
+              "gf": 4,
+              "ga": 0,
+              "gd": 4,
+              "points": 10
+            },
+            {
+              "pos": 3,
               "team": "NITA FOOTBALL ACADEMY",
               "logo": "https://aiff.b-cdn.net/uploads/sm_LOGONFBA_1711611548.jpeg",
               "played": 3,
@@ -33,19 +46,6 @@
               "gf": 12,
               "ga": 1,
               "gd": 11,
-              "points": 9
-            },
-            {
-              "pos": 3,
-              "team": "East Bengal FC",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_EastBengalFClogowebp1_1680264050.png",
-              "played": 3,
-              "won": 3,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 4,
-              "ga": 0,
-              "gd": 4,
               "points": 9
             },
             {
@@ -425,5 +425,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-03T15:22:13.181Z"
+  "updatedAt": "2026-12-03T15:56:13.521Z"
 }
