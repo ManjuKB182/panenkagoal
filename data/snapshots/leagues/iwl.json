@@ -266,8 +266,8 @@
       "venue": "Kalyani Stadium, West Bengal",
       "status": "ft",
       "kickoff": "2026-12-01T13:30:00.000Z",
-      "homeScore": 0,
-      "awayScore": 5
+      "awayScore": 5,
+      "homeScore": 0
     },
     {
       "id": "aiff-75610",
@@ -391,11 +391,11 @@
     },
     {
       "id": "aiff-75624",
-      "kickoff": "2026-12-21T13:30:00.000Z",
-      "home": "BBFS Garhwal United Football Club",
       "away": "NITA FOOTBALL ACADEMY",
+      "home": "BBFS Garhwal United Football Club",
+      "venue": "Tata Football Ground, Jamshedpur",
       "status": "scheduled",
-      "venue": "Tata Football Ground, Jamshedpur"
+      "kickoff": "2026-12-21T13:30:00.000Z"
     }
   ],
   "scorers": [
@@ -425,5 +425,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-03T13:26:09.630Z"
+  "updatedAt": "2026-12-03T13:27:27.735Z"
 }
