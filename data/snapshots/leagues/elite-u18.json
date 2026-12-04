@@ -1953,19 +1953,6 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Sri Dashmesh Martial Sports Academy",
-              "logo": "https://aiff.b-cdn.net/logos/9502-Slogo-1576385738.jpg",
-              "played": 1,
-              "won": 1,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 3,
-              "ga": 0,
-              "gd": 3,
-              "points": 3
-            },
-            {
-              "pos": 2,
               "team": "Minerva Academy FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_13797-logo_small-1790845672.png",
               "played": 1,
@@ -1978,9 +1965,22 @@
               "points": 3
             },
             {
+              "pos": 2,
+              "team": "Sri Dashmesh Martial Sports Academy",
+              "logo": "https://aiff.b-cdn.net/logos/9502-Slogo-1576385738.jpg",
+              "played": 1,
+              "won": 1,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 3,
+              "ga": 0,
+              "gd": 3,
+              "points": 3
+            },
+            {
               "pos": 3,
-              "team": "Doon City Football Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
+              "team": "Real Kashmir FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -1992,8 +1992,8 @@
             },
             {
               "pos": 4,
-              "team": "Real Kashmir FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
+              "team": "Doon City Football Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -2810,5 +2810,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-04T10:46:25.859Z"
+  "updatedAt": "2026-12-04T10:47:41.710Z"
 }
