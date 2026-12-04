@@ -1966,19 +1966,32 @@
             },
             {
               "pos": 2,
-              "team": "Sri Dashmesh Martial Sports Academy",
-              "logo": "https://aiff.b-cdn.net/logos/9502-Slogo-1576385738.jpg",
+              "team": "Punjab FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11135-logo_small-1757679563.png",
               "played": 1,
               "won": 1,
               "drawn": 0,
               "lost": 0,
               "gf": 3,
-              "ga": 0,
-              "gd": 3,
+              "ga": 1,
+              "gd": 2,
               "points": 3
             },
             {
               "pos": 3,
+              "team": "Sri Dashmesh Martial Sports Academy",
+              "logo": "https://aiff.b-cdn.net/logos/9502-Slogo-1576385738.jpg",
+              "played": 2,
+              "won": 1,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 4,
+              "ga": 3,
+              "gd": 1,
+              "points": 3
+            },
+            {
+              "pos": 4,
               "team": "Doon City Football Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
               "played": 1,
@@ -1991,7 +2004,7 @@
               "points": 0
             },
             {
-              "pos": 4,
+              "pos": 5,
               "team": "Real Kashmir FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 1,
@@ -2004,22 +2017,9 @@
               "points": 0
             },
             {
-              "pos": 5,
+              "pos": 6,
               "team": "Downtown Heroes Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
-              "pos": 6,
-              "team": "Punjab FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11135-logo_small-1757679563.png",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -2812,5 +2812,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-04T11:57:32.116Z"
+  "updatedAt": "2026-12-04T12:01:25.200Z"
 }
