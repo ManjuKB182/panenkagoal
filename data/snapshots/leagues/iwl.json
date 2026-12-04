@@ -11,6 +11,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "NITA FOOTBALL ACADEMY",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_LOGONFBA_1711611548.jpeg",
+              "played": 4,
+              "won": 3,
+              "drawn": 1,
+              "lost": 0,
+              "gf": 13,
+              "ga": 2,
+              "gd": 11,
+              "points": 10
+            },
+            {
+              "pos": 2,
               "team": "SETHU, MADURAI",
               "logo": "https://aiff.b-cdn.net/uploads/sm_WhatsAppImage20250812at105652AM_1754986256.jpeg",
               "played": 4,
@@ -23,7 +36,7 @@
               "points": 10
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "East Bengal FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_EastBengalFClogowebp1_1680264050.png",
               "played": 4,
@@ -36,20 +49,20 @@
               "points": 10
             },
             {
-              "pos": 3,
-              "team": "NITA FOOTBALL ACADEMY",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_LOGONFBA_1711611548.jpeg",
-              "played": 3,
-              "won": 3,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 12,
-              "ga": 1,
-              "gd": 11,
-              "points": 9
+              "pos": 4,
+              "team": "Gokulam Kerala FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11821-logo_small-1795593246.png",
+              "played": 4,
+              "won": 1,
+              "drawn": 2,
+              "lost": 1,
+              "gf": 5,
+              "ga": 4,
+              "gd": 1,
+              "points": 5
             },
             {
-              "pos": 4,
+              "pos": 5,
               "team": "BBFS Garhwal United Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20240329WA0003_1711692243.jpg",
               "played": 4,
@@ -59,19 +72,6 @@
               "gf": 10,
               "ga": 5,
               "gd": 5,
-              "points": 4
-            },
-            {
-              "pos": 5,
-              "team": "Gokulam Kerala FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11821-logo_small-1795593246.png",
-              "played": 3,
-              "won": 1,
-              "drawn": 1,
-              "lost": 1,
-              "gf": 4,
-              "ga": 3,
-              "gd": 1,
               "points": 4
             },
             {
@@ -435,5 +435,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-04T11:12:41.707Z"
+  "updatedAt": "2026-12-04T11:36:06.590Z"
 }
