@@ -2677,8 +2677,10 @@
       "away": "Pune Krida Prabhodhini Academy",
       "home": "FC Goa",
       "venue": "FC Goa, Monte De Guirim",
-      "status": "scheduled",
-      "kickoff": "2026-12-04T10:15:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-04T10:15:00.000Z",
+      "homeScore": 0,
+      "awayScore": 1
     },
     {
       "id": "aiff-77870",
@@ -2812,5 +2814,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-04T12:42:58.316Z"
+  "updatedAt": "2026-12-04T12:51:26.311Z"
 }
