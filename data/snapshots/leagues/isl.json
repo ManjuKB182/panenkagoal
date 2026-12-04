@@ -750,7 +750,9 @@
       "away": "Punjab FC",
       "homeShort": "EBFC",
       "awayShort": "PFC",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
       "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
       "round": "Match 41"
     },
@@ -2398,5 +2400,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-04T13:32:28.821Z"
+  "updatedAt": "2026-12-04T14:01:10.490Z"
 }
