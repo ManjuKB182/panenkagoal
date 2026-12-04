@@ -59,6 +59,22 @@
             },
             {
               "pos": 4,
+              "prevPos": 12,
+              "team": "Punjab FC",
+              "short": "PFC",
+              "logo": "/logos/isl/1252.png",
+              "played": 6,
+              "won": 2,
+              "drawn": 2,
+              "lost": 2,
+              "gf": 9,
+              "ga": 10,
+              "gd": -2,
+              "points": 8,
+              "form": "WLDLW"
+            },
+            {
+              "pos": 5,
               "prevPos": 13,
               "team": "Sporting Club Delhi",
               "short": "SCD",
@@ -74,7 +90,7 @@
               "form": "DWWDD"
             },
             {
-              "pos": 5,
+              "pos": 6,
               "prevPos": 2,
               "team": "Chennaiyin FC",
               "short": "CFC",
@@ -90,7 +106,7 @@
               "form": "LDWDW"
             },
             {
-              "pos": 6,
+              "pos": 7,
               "prevPos": 5,
               "team": "FC Goa",
               "short": "FCG",
@@ -106,7 +122,7 @@
               "form": "DWLWL"
             },
             {
-              "pos": 7,
+              "pos": 8,
               "prevPos": 7,
               "team": "Kerala Blasters FC",
               "short": "KBFC",
@@ -122,22 +138,6 @@
               "form": "WLDDW"
             },
             {
-              "pos": 8,
-              "prevPos": 12,
-              "team": "Punjab FC",
-              "short": "PFC",
-              "logo": "/logos/isl/1252.png",
-              "played": 6,
-              "won": 2,
-              "drawn": 2,
-              "lost": 2,
-              "gf": 8,
-              "ga": 10,
-              "gd": -2,
-              "points": 8,
-              "form": "DWLDL"
-            },
-            {
               "pos": 9,
               "prevPos": 4,
               "team": "East Bengal FC",
@@ -148,10 +148,10 @@
               "drawn": 1,
               "lost": 2,
               "gf": 14,
-              "ga": 9,
+              "ga": 10,
               "gd": 5,
               "points": 7,
-              "form": "WWLDL"
+              "form": "WLDLL"
             },
             {
               "pos": 10,
@@ -2400,5 +2400,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-04T15:56:07.105Z"
+  "updatedAt": "2026-12-04T15:56:57.543Z"
 }
