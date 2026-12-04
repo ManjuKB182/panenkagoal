@@ -772,6 +772,19 @@
             },
             {
               "pos": 2,
+              "team": "SESA Football Academy",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_SFANewLogo_1658138240.png",
+              "played": 2,
+              "won": 1,
+              "drawn": 1,
+              "lost": 0,
+              "gf": 2,
+              "ga": 1,
+              "gd": 1,
+              "points": 4
+            },
+            {
+              "pos": 3,
               "team": "Mumbai City FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_MCFC01_1691062308.png",
               "played": 1,
@@ -782,19 +795,6 @@
               "ga": 0,
               "gd": 3,
               "points": 3
-            },
-            {
-              "pos": 3,
-              "team": "SESA Football Academy",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_SFANewLogo_1658138240.png",
-              "played": 1,
-              "won": 0,
-              "drawn": 1,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 1
             },
             {
               "pos": 4,
@@ -826,13 +826,13 @@
               "pos": 6,
               "team": "FC Goa",
               "logo": "https://aiff.b-cdn.net/logos/11041-logo-1516860996.png",
-              "played": 1,
+              "played": 2,
               "won": 0,
               "drawn": 0,
-              "lost": 1,
-              "gf": 0,
-              "ga": 5,
-              "gd": -5,
+              "lost": 2,
+              "gf": 1,
+              "ga": 7,
+              "gd": -6,
               "points": 0
             }
           ]
@@ -6085,5 +6085,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-04T12:46:28.918Z"
+  "updatedAt": "2026-12-04T12:47:56.272Z"
 }
