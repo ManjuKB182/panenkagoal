@@ -2090,18 +2090,18 @@
   ],
   "scorers": [
     {
-      "player": "Ake Arnaud Loba",
-      "team": "East Bengal FC",
-      "goals": 4
-    },
-    {
       "player": "Borja Martinez Giner",
       "team": "Bengaluru FC",
-      "goals": 4
+      "goals": 6
     },
     {
       "player": "Raphael Eric Messi Bouli",
       "team": "Punjab FC",
+      "goals": 5
+    },
+    {
+      "player": "Ake Arnaud Loba",
+      "team": "East Bengal FC",
       "goals": 4
     },
     {
@@ -2165,12 +2165,22 @@
       "goals": 2
     },
     {
+      "player": "Everton Nascimento de Mendonça",
+      "team": "Odisha FC",
+      "goals": 2
+    },
+    {
+      "player": "Francisco Feuillassier Abalo",
+      "team": "FC Goa",
+      "goals": 2
+    },
+    {
       "player": "Bipin Singh Thounaojam",
       "team": "East Bengal FC",
       "goals": 2
     },
     {
-      "player": "Francisco Feuillassier Abalo",
+      "player": "Muhammed Nemil Valiyattil",
       "team": "FC Goa",
       "goals": 2
     },
@@ -2182,11 +2192,6 @@
     {
       "player": "Alfred Planas Moya",
       "team": "Punjab FC",
-      "goals": 2
-    },
-    {
-      "player": "Muhammed Nemil Valiyattil",
-      "team": "FC Goa",
       "goals": 2
     },
     {
@@ -2210,11 +2215,6 @@
       "goals": 1
     },
     {
-      "player": "Vinith Venkatesh",
-      "team": "Bengaluru FC",
-      "goals": 1
-    },
-    {
       "player": "Miguel Figueira Damasceno",
       "team": "Mohun Bagan Super Giant",
       "goals": 1
@@ -2230,8 +2230,8 @@
       "goals": 1
     },
     {
-      "player": "Lukasz Zwolinski",
-      "team": "East Bengal FC",
+      "player": "Vinith Venkatesh",
+      "team": "Bengaluru FC",
       "goals": 1
     },
     {
@@ -2245,22 +2245,42 @@
       "goals": 1
     },
     {
-      "player": "Mihailo Perovic",
-      "team": "Bengaluru FC",
-      "goals": 1
-    },
-    {
       "player": "Trijoy Savio Dias",
       "team": "Churchill Brothers SC",
       "goals": 1
     },
     {
-      "player": "Everton Nascimento de Mendonça",
-      "team": "Odisha FC",
+      "player": "Lukasz Zwolinski",
+      "team": "East Bengal FC",
+      "goals": 1
+    },
+    {
+      "player": "Mihailo Perovic",
+      "team": "Bengaluru FC",
       "goals": 1
     },
     {
       "player": "Andre Jay Green",
+      "team": "Kerala Blasters FC",
+      "goals": 1
+    },
+    {
+      "player": "Vibin Mohanan",
+      "team": "Kerala Blasters FC",
+      "goals": 1
+    },
+    {
+      "player": "Momo Yansane",
+      "team": "Kerala Blasters FC",
+      "goals": 1
+    },
+    {
+      "player": "Gaurav Bora",
+      "team": "Churchill Brothers SC",
+      "goals": 1
+    },
+    {
+      "player": "Nebojsa Kosovic",
       "team": "Kerala Blasters FC",
       "goals": 1
     },
@@ -2270,13 +2290,23 @@
       "goals": 1
     },
     {
+      "player": "Ramon de Andrade Souza",
+      "team": "Chennaiyin FC",
+      "goals": 1
+    },
+    {
       "player": "Moirangthem Thoiba Singh",
       "team": "Odisha FC",
       "goals": 1
     },
     {
-      "player": "Vibin Mohanan",
+      "player": "Freddy Lallawmawma",
       "team": "Kerala Blasters FC",
+      "goals": 1
+    },
+    {
+      "player": "Muhammed Ajsal",
+      "team": "Mumbai City FC",
       "goals": 1
     },
     {
@@ -2290,53 +2320,8 @@
       "goals": 1
     },
     {
-      "player": "Momo Yansane",
-      "team": "Kerala Blasters FC",
-      "goals": 1
-    },
-    {
       "player": "Konsam Sanathoi Singh",
       "team": "Punjab FC",
-      "goals": 1
-    },
-    {
-      "player": "Gaurav Bora",
-      "team": "Churchill Brothers SC",
-      "goals": 1
-    },
-    {
-      "player": "Soham Varshneya",
-      "team": "Bengaluru FC",
-      "goals": 1
-    },
-    {
-      "player": "Nebojsa Kosovic",
-      "team": "Kerala Blasters FC",
-      "goals": 1
-    },
-    {
-      "player": "Ramon de Andrade Souza",
-      "team": "Chennaiyin FC",
-      "goals": 1
-    },
-    {
-      "player": "Menno Robert Maria Koch",
-      "team": "Bengaluru FC",
-      "goals": 1
-    },
-    {
-      "player": "Freddy Lallawmawma",
-      "team": "Kerala Blasters FC",
-      "goals": 1
-    },
-    {
-      "player": "Gurkirat Singh",
-      "team": "Punjab FC",
-      "goals": 1
-    },
-    {
-      "player": "Muhammed Ajsal",
-      "team": "Mumbai City FC",
       "goals": 1
     },
     {
@@ -2347,6 +2332,11 @@
     {
       "player": "Huidrom Thoi Singh",
       "team": "Inter Kashi",
+      "goals": 1
+    },
+    {
+      "player": "Soham Varshneya",
+      "team": "Bengaluru FC",
       "goals": 1
     },
     {
@@ -2370,8 +2360,18 @@
       "goals": 1
     },
     {
+      "player": "Menno Robert Maria Koch",
+      "team": "Bengaluru FC",
+      "goals": 1
+    },
+    {
       "player": "Sergio Llamas Pardo",
       "team": "Mumbai City FC",
+      "goals": 1
+    },
+    {
+      "player": "Gurkirat Singh",
+      "team": "Punjab FC",
       "goals": 1
     },
     {
@@ -2400,5 +2400,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-04T16:02:05.015Z"
+  "updatedAt": "2026-12-04T16:26:11.978Z"
 }
