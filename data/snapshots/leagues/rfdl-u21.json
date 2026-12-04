@@ -4595,9 +4595,25 @@
       "kickoff": "2026-12-04T15:45:00+05:30",
       "home": "SESA Football Academy",
       "away": "FC Goa",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "Dhuler Football Stadium",
-      "round": "Zonal Group Stage"
+      "round": "Zonal Group Stage",
+      "homeScore": 2,
+      "awayScore": 1,
+      "goals": [
+        {
+          "player": "Lalmuanpuia",
+          "team": "FC Goa"
+        },
+        {
+          "player": "Kreepal Dhargalkar",
+          "team": "SESA Football Academy"
+        },
+        {
+          "player": "Likson Rebelo",
+          "team": "SESA Football Academy"
+        }
+      ]
     },
     {
       "id": "aiff-77806",
@@ -4719,6 +4735,11 @@
       "goals": 4
     },
     {
+      "player": "Likson Rebelo",
+      "team": "SESA Football Academy",
+      "goals": 4
+    },
+    {
       "team": "Kerala Blasters Football Club",
       "player": "Joel Lalramengmawia",
       "goals": 4
@@ -4776,11 +4797,6 @@
     {
       "team": "Asufii Fa",
       "player": "Alvish Keidongbam Singh",
-      "goals": 3
-    },
-    {
-      "team": "SESA Football Academy",
-      "player": "Likson Rebelo",
       "goals": 3
     },
     {
@@ -6057,7 +6073,17 @@
       "team": "Sreenidhi Sports Academy",
       "player": "Jaydev Sharma",
       "goals": 1
+    },
+    {
+      "player": "Lalmuanpuia",
+      "team": "FC Goa",
+      "goals": 1
+    },
+    {
+      "player": "Kreepal Dhargalkar",
+      "team": "SESA Football Academy",
+      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-04T12:42:56.220Z"
+  "updatedAt": "2026-12-04T12:46:28.918Z"
 }
