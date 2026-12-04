@@ -260,18 +260,6 @@
   ],
   "fixtures": [
     {
-      "id": "aiff-73412",
-      "kickoff": "2026-09-10T11:00:00+05:30",
-      "home": "Kickstart FC Karnataka",
-      "away": "Stride Sports Football Club",
-      "status": "ft",
-      "venue": "Bangalore Football Stadium",
-      "round": "League",
-      "homeScore": 0,
-      "awayScore": 0,
-      "goals": []
-    },
-    {
       "id": "aiff-73414",
       "away": "Roots Football Club",
       "home": "FC Bengaluru United",
@@ -322,37 +310,16 @@
       "homeScore": 4
     },
     {
-      "id": "aiff-73491",
-      "away": "United Stars Football Club",
-      "home": "FC Agniputhra",
-      "goals": [
-        {
-          "team": "FC Agniputhra",
-          "player": "Stalin Stephan"
-        },
-        {
-          "team": "FC Agniputhra",
-          "player": "Bansiewdor Mylliemngap"
-        },
-        {
-          "team": "United Stars Football Club",
-          "player": "Magesh S"
-        },
-        {
-          "team": "FC Agniputhra",
-          "player": "Felix Varghese"
-        },
-        {
-          "team": "FC Agniputhra",
-          "player": "Felix Varghese"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
+      "id": "aiff-73412",
+      "kickoff": "2026-09-10T11:00:00+05:30",
+      "home": "Kickstart FC Karnataka",
+      "away": "Stride Sports Football Club",
       "status": "ft",
-      "kickoff": "2026-09-11T13:30:00+05:30",
-      "awayScore": 1,
-      "homeScore": 4
+      "venue": "Bangalore Football Stadium",
+      "round": "League",
+      "homeScore": 0,
+      "awayScore": 0,
+      "goals": []
     },
     {
       "id": "aiff-73490",
@@ -405,44 +372,36 @@
       "homeScore": 3
     },
     {
-      "id": "aiff-73493",
-      "away": "HAL Sports Club",
-      "home": "MEG & Centre FC",
+      "id": "aiff-73491",
+      "away": "United Stars Football Club",
+      "home": "FC Agniputhra",
       "goals": [
         {
-          "team": "HAL Sports Club",
-          "player": "Pramod Kumar Vate"
+          "team": "FC Agniputhra",
+          "player": "Stalin Stephan"
         },
         {
-          "team": "MEG & Centre FC",
-          "player": "Shobhit Chhetri"
+          "team": "FC Agniputhra",
+          "player": "Bansiewdor Mylliemngap"
         },
         {
-          "team": "HAL Sports Club",
-          "player": "Dipankar Hazarika"
+          "team": "United Stars Football Club",
+          "player": "Magesh S"
         },
         {
-          "team": "HAL Sports Club",
-          "player": "Pramod Kumar Vate"
+          "team": "FC Agniputhra",
+          "player": "Felix Varghese"
         },
         {
-          "team": "MEG & Centre FC",
-          "player": "Lenminlal  Haokip"
-        },
-        {
-          "team": "MEG & Centre FC",
-          "player": "Lenminlal  Haokip"
-        },
-        {
-          "team": "MEG & Centre FC",
-          "player": "Ajay Alex Antona Y"
+          "team": "FC Agniputhra",
+          "player": "Felix Varghese"
         }
       ],
       "round": "League",
       "venue": "Bangalore Football Stadium",
       "status": "ft",
-      "kickoff": "2026-09-12T11:00:00+05:30",
-      "awayScore": 3,
+      "kickoff": "2026-09-11T13:30:00+05:30",
+      "awayScore": 1,
       "homeScore": 4
     },
     {
@@ -488,6 +447,68 @@
       "homeScore": 0
     },
     {
+      "id": "aiff-73493",
+      "away": "HAL Sports Club",
+      "home": "MEG & Centre FC",
+      "goals": [
+        {
+          "team": "HAL Sports Club",
+          "player": "Pramod Kumar Vate"
+        },
+        {
+          "team": "MEG & Centre FC",
+          "player": "Shobhit Chhetri"
+        },
+        {
+          "team": "HAL Sports Club",
+          "player": "Dipankar Hazarika"
+        },
+        {
+          "team": "HAL Sports Club",
+          "player": "Pramod Kumar Vate"
+        },
+        {
+          "team": "MEG & Centre FC",
+          "player": "Lenminlal  Haokip"
+        },
+        {
+          "team": "MEG & Centre FC",
+          "player": "Lenminlal  Haokip"
+        },
+        {
+          "team": "MEG & Centre FC",
+          "player": "Ajay Alex Antona Y"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-09-12T11:00:00+05:30",
+      "awayScore": 3,
+      "homeScore": 4
+    },
+    {
+      "id": "aiff-73496",
+      "away": "FC Real Bengaluru",
+      "home": "South United FC",
+      "goals": [
+        {
+          "team": "South United FC",
+          "player": "Ringsangmi Lw"
+        },
+        {
+          "team": "South United FC",
+          "player": "Mustafa Shaikh"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-09-15T13:30:00+05:30",
+      "awayScore": 1,
+      "homeScore": 2
+    },
+    {
       "id": "aiff-73497",
       "away": "Kickstart FC Karnataka",
       "home": "FC Bengaluru United",
@@ -525,25 +546,21 @@
       "goals": []
     },
     {
-      "id": "aiff-73496",
-      "away": "FC Real Bengaluru",
-      "home": "South United FC",
+      "id": "aiff-73538",
+      "away": "Roots Football Club",
+      "home": "Bangalore Dream United",
       "goals": [
         {
-          "team": "South United FC",
-          "player": "Ringsangmi Lw"
-        },
-        {
-          "team": "South United FC",
-          "player": "Mustafa Shaikh"
+          "team": "Bangalore Dream United",
+          "player": "Londup Lepcha"
         }
       ],
       "round": "League",
       "venue": "Bangalore Football Stadium",
       "status": "ft",
-      "kickoff": "2026-09-15T13:30:00+05:30",
-      "awayScore": 1,
-      "homeScore": 2
+      "kickoff": "2026-09-16T11:00:00+05:30",
+      "awayScore": 0,
+      "homeScore": 1
     },
     {
       "id": "aiff-73499",
@@ -610,23 +627,6 @@
       "kickoff": "2026-09-16T13:30:00+05:30",
       "awayScore": 1,
       "homeScore": 2
-    },
-    {
-      "id": "aiff-73538",
-      "away": "Roots Football Club",
-      "home": "Bangalore Dream United",
-      "goals": [
-        {
-          "team": "Bangalore Dream United",
-          "player": "Londup Lepcha"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-09-16T11:00:00+05:30",
-      "awayScore": 0,
-      "homeScore": 1
     },
     {
       "id": "aiff-73502",
@@ -699,6 +699,39 @@
       "homeScore": 1
     },
     {
+      "id": "aiff-73503",
+      "away": "FC Bengaluru United",
+      "home": "Stride Sports Football Club",
+      "goals": [
+        {
+          "team": "FC Bengaluru United",
+          "player": "Ribhav Sardesai"
+        },
+        {
+          "team": "FC Bengaluru United",
+          "player": "Harmanpreet Singh"
+        },
+        {
+          "team": "FC Bengaluru United",
+          "player": "B S Mrinal Muthanna"
+        },
+        {
+          "team": "FC Bengaluru United",
+          "player": "Harmanpreet Singh"
+        },
+        {
+          "team": "FC Bengaluru United",
+          "player": "Jojo Zaihmingthanga"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-09-18T11:00:00+05:30",
+      "awayScore": 5,
+      "homeScore": 0
+    },
+    {
       "id": "aiff-73505",
       "away": "Bangalore Dream United",
       "home": "Kickstart FC Karnataka",
@@ -745,37 +778,29 @@
       "homeScore": 0
     },
     {
-      "id": "aiff-73503",
-      "away": "FC Bengaluru United",
-      "home": "Stride Sports Football Club",
+      "id": "aiff-73507",
+      "away": "HAL Sports Club",
+      "home": "Roots Football Club",
       "goals": [
         {
-          "team": "FC Bengaluru United",
-          "player": "Ribhav Sardesai"
+          "team": "Roots Football Club",
+          "player": "Madhialagan"
         },
         {
-          "team": "FC Bengaluru United",
-          "player": "Harmanpreet Singh"
+          "team": "Roots Football Club",
+          "player": "Rajendran A"
         },
         {
-          "team": "FC Bengaluru United",
-          "player": "B S Mrinal Muthanna"
-        },
-        {
-          "team": "FC Bengaluru United",
-          "player": "Harmanpreet Singh"
-        },
-        {
-          "team": "FC Bengaluru United",
-          "player": "Jojo Zaihmingthanga"
+          "team": "Roots Football Club",
+          "player": "Heiwanbha Dkhar"
         }
       ],
       "round": "League",
       "venue": "Bangalore Football Stadium",
       "status": "ft",
-      "kickoff": "2026-09-18T11:00:00+05:30",
-      "awayScore": 5,
-      "homeScore": 0
+      "kickoff": "2026-09-21T13:30:00+05:30",
+      "awayScore": 0,
+      "homeScore": 3
     },
     {
       "id": "aiff-73508",
@@ -811,29 +836,29 @@
       "goals": []
     },
     {
-      "id": "aiff-73507",
-      "away": "HAL Sports Club",
-      "home": "Roots Football Club",
+      "id": "aiff-73539",
+      "away": "Sporting Club Bengaluru",
+      "home": "MEG & Centre FC",
       "goals": [
         {
-          "team": "Roots Football Club",
-          "player": "Madhialagan"
+          "team": "MEG & Centre FC",
+          "player": "Sarath Narayanan M"
         },
         {
-          "team": "Roots Football Club",
-          "player": "Rajendran A"
+          "team": "Sporting Club Bengaluru",
+          "player": "Joseph Labrinawma Sailo"
         },
         {
-          "team": "Roots Football Club",
-          "player": "Heiwanbha Dkhar"
+          "team": "MEG & Centre FC",
+          "player": "Vijual Kv"
         }
       ],
       "round": "League",
       "venue": "Bangalore Football Stadium",
       "status": "ft",
-      "kickoff": "2026-09-21T13:30:00+05:30",
-      "awayScore": 0,
-      "homeScore": 3
+      "kickoff": "2026-09-22T16:00:00+05:30",
+      "awayScore": 1,
+      "homeScore": 2
     },
     {
       "id": "aiff-73509",
@@ -890,56 +915,6 @@
       "homeScore": 3
     },
     {
-      "id": "aiff-73539",
-      "away": "Sporting Club Bengaluru",
-      "home": "MEG & Centre FC",
-      "goals": [
-        {
-          "team": "MEG & Centre FC",
-          "player": "Sarath Narayanan M"
-        },
-        {
-          "team": "Sporting Club Bengaluru",
-          "player": "Joseph Labrinawma Sailo"
-        },
-        {
-          "team": "MEG & Centre FC",
-          "player": "Vijual Kv"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-09-22T16:00:00+05:30",
-      "awayScore": 1,
-      "homeScore": 2
-    },
-    {
-      "id": "aiff-73513",
-      "away": "FC Agniputhra",
-      "home": "Bengaluru Football Club",
-      "goals": [
-        {
-          "team": "Bengaluru Football Club",
-          "player": "Chaphamayum Rohen Singh"
-        },
-        {
-          "team": "Bengaluru Football Club",
-          "player": "Surya Ragish"
-        },
-        {
-          "team": "Bengaluru Football Club",
-          "player": "S Chinmay"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-09-23T16:00:00+05:30",
-      "awayScore": 0,
-      "homeScore": 3
-    },
-    {
       "id": "aiff-73511",
       "away": "FC Real Bengaluru",
       "home": "Parikrma FC",
@@ -990,33 +965,29 @@
       "homeScore": 1
     },
     {
-      "id": "aiff-73514",
-      "away": "Kickstart FC Karnataka",
-      "home": "HAL Sports Club",
+      "id": "aiff-73513",
+      "away": "FC Agniputhra",
+      "home": "Bengaluru Football Club",
       "goals": [
         {
-          "team": "HAL Sports Club",
-          "player": "Dipankar Hazarika"
+          "team": "Bengaluru Football Club",
+          "player": "Chaphamayum Rohen Singh"
         },
         {
-          "team": "Kickstart FC Karnataka",
-          "player": "Saivin Ericson E"
+          "team": "Bengaluru Football Club",
+          "player": "Surya Ragish"
         },
         {
-          "team": "HAL Sports Club",
-          "player": "Dipankar Hazarika"
-        },
-        {
-          "team": "Kickstart FC Karnataka",
-          "player": "Nongmeikapam Sanathoi Meitei"
+          "team": "Bengaluru Football Club",
+          "player": "S Chinmay"
         }
       ],
       "round": "League",
       "venue": "Bangalore Football Stadium",
       "status": "ft",
-      "kickoff": "2026-09-24T11:00:00+05:30",
-      "awayScore": 3,
-      "homeScore": 2
+      "kickoff": "2026-09-23T16:00:00+05:30",
+      "awayScore": 0,
+      "homeScore": 3
     },
     {
       "id": "aiff-73515",
@@ -1064,6 +1035,35 @@
       "goals": []
     },
     {
+      "id": "aiff-73514",
+      "away": "Kickstart FC Karnataka",
+      "home": "HAL Sports Club",
+      "goals": [
+        {
+          "team": "HAL Sports Club",
+          "player": "Dipankar Hazarika"
+        },
+        {
+          "team": "Kickstart FC Karnataka",
+          "player": "Saivin Ericson E"
+        },
+        {
+          "team": "HAL Sports Club",
+          "player": "Dipankar Hazarika"
+        },
+        {
+          "team": "Kickstart FC Karnataka",
+          "player": "Nongmeikapam Sanathoi Meitei"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-09-24T11:00:00+05:30",
+      "awayScore": 3,
+      "homeScore": 2
+    },
+    {
       "id": "aiff-73517",
       "away": "Technico Football Foundation",
       "home": "Sporting Club Bengaluru",
@@ -1104,27 +1104,6 @@
       "kickoff": "2026-09-25T11:00:00+05:30",
       "awayScore": 2,
       "homeScore": 0
-    },
-    {
-      "id": "aiff-73521",
-      "away": "HAL Sports Club",
-      "home": "Stride Sports Football Club",
-      "goals": [
-        {
-          "team": "Stride Sports Football Club",
-          "player": "Lt Lowly"
-        },
-        {
-          "team": "HAL Sports Club",
-          "player": "Lenboigin Haokip"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-09-28T16:00:00+05:30",
-      "awayScore": 1,
-      "homeScore": 1
     },
     {
       "id": "aiff-73519",
@@ -1175,6 +1154,27 @@
       "kickoff": "2026-09-25T11:00:00+05:30",
       "awayScore": 2,
       "homeScore": 0
+    },
+    {
+      "id": "aiff-73521",
+      "away": "HAL Sports Club",
+      "home": "Stride Sports Football Club",
+      "goals": [
+        {
+          "team": "Stride Sports Football Club",
+          "player": "Lt Lowly"
+        },
+        {
+          "team": "HAL Sports Club",
+          "player": "Lenboigin Haokip"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-09-28T16:00:00+05:30",
+      "awayScore": 1,
+      "homeScore": 1
     },
     {
       "id": "aiff-73522",
@@ -1331,6 +1331,27 @@
       "homeScore": 1
     },
     {
+      "id": "aiff-73529",
+      "away": "FC Bengaluru United",
+      "home": "HAL Sports Club",
+      "goals": [
+        {
+          "team": "HAL Sports Club",
+          "player": "Johnstar M Marak"
+        },
+        {
+          "team": "FC Bengaluru United",
+          "player": "Harmanpreet Singh"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-10-01T13:30:00+05:30",
+      "awayScore": 2,
+      "homeScore": 1
+    },
+    {
       "id": "aiff-73528",
       "away": "FC Agniputhra",
       "home": "FC Real Bengaluru",
@@ -1375,64 +1396,6 @@
       "kickoff": "2026-10-01T16:00:00+05:30",
       "awayScore": 0,
       "homeScore": 1
-    },
-    {
-      "id": "aiff-73529",
-      "away": "FC Bengaluru United",
-      "home": "HAL Sports Club",
-      "goals": [
-        {
-          "team": "HAL Sports Club",
-          "player": "Johnstar M Marak"
-        },
-        {
-          "team": "FC Bengaluru United",
-          "player": "Harmanpreet Singh"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-10-01T13:30:00+05:30",
-      "awayScore": 2,
-      "homeScore": 1
-    },
-    {
-      "id": "aiff-73531",
-      "away": "Stride Sports Football Club",
-      "home": "Rebels FC",
-      "goals": [
-        {
-          "team": "Stride Sports Football Club",
-          "player": "Yohann Thomas Jacob"
-        },
-        {
-          "team": "Stride Sports Football Club",
-          "player": "Leonardo Christy L"
-        },
-        {
-          "team": "Stride Sports Football Club",
-          "player": "Lt Lowly"
-        },
-        {
-          "team": "Rebels FC",
-          "player": "R S Jlcis"
-        },
-        {
-          "team": "Stride Sports Football Club",
-          "player": "Lt Lowly"
-        },
-        {
-          "team": "Rebels FC",
-          "player": "Robert Thongkap"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-10-02T11:00:00+05:30",
-      "awayScore": 4,
-      "homeScore": 2
     },
     {
       "id": "aiff-73533",
@@ -1483,6 +1446,43 @@
       "kickoff": "2026-10-02T13:30:00+05:30",
       "awayScore": 1,
       "homeScore": 3
+    },
+    {
+      "id": "aiff-73531",
+      "away": "Stride Sports Football Club",
+      "home": "Rebels FC",
+      "goals": [
+        {
+          "team": "Stride Sports Football Club",
+          "player": "Yohann Thomas Jacob"
+        },
+        {
+          "team": "Stride Sports Football Club",
+          "player": "Leonardo Christy L"
+        },
+        {
+          "team": "Stride Sports Football Club",
+          "player": "Lt Lowly"
+        },
+        {
+          "team": "Rebels FC",
+          "player": "R S Jlcis"
+        },
+        {
+          "team": "Stride Sports Football Club",
+          "player": "Lt Lowly"
+        },
+        {
+          "team": "Rebels FC",
+          "player": "Robert Thongkap"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-10-02T11:00:00+05:30",
+      "awayScore": 4,
+      "homeScore": 2
     },
     {
       "id": "aiff-73534",
@@ -1543,6 +1543,18 @@
       "homeScore": 1
     },
     {
+      "id": "aiff-74573",
+      "kickoff": "2026-10-06T11:00:00+05:30",
+      "home": "Bangalore Dream United",
+      "away": "HAL Sports Club",
+      "status": "ft",
+      "venue": "Bangalore Football Stadium",
+      "round": "League",
+      "homeScore": 0,
+      "awayScore": 0,
+      "goals": []
+    },
+    {
       "id": "aiff-74574",
       "away": "Rebels FC",
       "home": "FC Bengaluru United",
@@ -1591,43 +1603,6 @@
       "kickoff": "2026-10-06T16:00:00+05:30",
       "awayScore": 3,
       "homeScore": 0
-    },
-    {
-      "id": "aiff-74573",
-      "kickoff": "2026-10-06T11:00:00+05:30",
-      "home": "Bangalore Dream United",
-      "away": "HAL Sports Club",
-      "status": "ft",
-      "venue": "Bangalore Football Stadium",
-      "round": "League",
-      "homeScore": 0,
-      "awayScore": 0,
-      "goals": []
-    },
-    {
-      "id": "aiff-74576",
-      "away": "Parikrma FC",
-      "home": "Bangalore City FC",
-      "goals": [
-        {
-          "team": "Bangalore City FC",
-          "player": "Nibo Zhimomi"
-        },
-        {
-          "team": "Parikrma FC",
-          "player": "Shankar Sampingiraj"
-        },
-        {
-          "team": "Bangalore City FC",
-          "player": "Ishaan Jagota Mittal"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-10-07T11:00:00+05:30",
-      "awayScore": 1,
-      "homeScore": 2
     },
     {
       "id": "aiff-74578",
@@ -1688,46 +1663,29 @@
       "homeScore": 3
     },
     {
-      "id": "aiff-74581",
-      "away": "United Stars Football Club",
-      "home": "Kickstart FC Karnataka",
+      "id": "aiff-74576",
+      "away": "Parikrma FC",
+      "home": "Bangalore City FC",
       "goals": [
         {
-          "team": "United Stars Football Club",
-          "player": "Magesh S"
+          "team": "Bangalore City FC",
+          "player": "Nibo Zhimomi"
         },
         {
-          "team": "Kickstart FC Karnataka",
-          "player": "G John Peter"
+          "team": "Parikrma FC",
+          "player": "Shankar Sampingiraj"
+        },
+        {
+          "team": "Bangalore City FC",
+          "player": "Ishaan Jagota Mittal"
         }
       ],
       "round": "League",
       "venue": "Bangalore Football Stadium",
       "status": "ft",
-      "kickoff": "2026-10-08T16:00:00+05:30",
+      "kickoff": "2026-10-07T11:00:00+05:30",
       "awayScore": 1,
-      "homeScore": 1
-    },
-    {
-      "id": "aiff-74579",
-      "away": "Kodagu FC",
-      "home": "Roots Football Club",
-      "goals": [
-        {
-          "team": "Kodagu FC",
-          "player": "Jithu"
-        },
-        {
-          "team": "Kodagu FC",
-          "player": "Udit G"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-10-08T11:00:00+05:30",
-      "awayScore": 2,
-      "homeScore": 0
+      "homeScore": 2
     },
     {
       "id": "aiff-74580",
@@ -1768,6 +1726,48 @@
       "status": "ft",
       "kickoff": "2026-10-08T13:30:00+05:30",
       "awayScore": 8,
+      "homeScore": 0
+    },
+    {
+      "id": "aiff-74581",
+      "away": "United Stars Football Club",
+      "home": "Kickstart FC Karnataka",
+      "goals": [
+        {
+          "team": "United Stars Football Club",
+          "player": "Magesh S"
+        },
+        {
+          "team": "Kickstart FC Karnataka",
+          "player": "G John Peter"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-10-08T16:00:00+05:30",
+      "awayScore": 1,
+      "homeScore": 1
+    },
+    {
+      "id": "aiff-74579",
+      "away": "Kodagu FC",
+      "home": "Roots Football Club",
+      "goals": [
+        {
+          "team": "Kodagu FC",
+          "player": "Jithu"
+        },
+        {
+          "team": "Kodagu FC",
+          "player": "Udit G"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-10-08T11:00:00+05:30",
+      "awayScore": 2,
       "homeScore": 0
     },
     {
@@ -1829,27 +1829,6 @@
       "homeScore": 2
     },
     {
-      "id": "aiff-74585",
-      "away": "FC Bengaluru United",
-      "home": "Sporting Club Bengaluru",
-      "goals": [
-        {
-          "team": "Sporting Club Bengaluru",
-          "player": "Godwin Johnson"
-        },
-        {
-          "team": "FC Bengaluru United",
-          "player": "Ngangbam  Naocha  Singh"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-10-12T11:00:00+05:30",
-      "awayScore": 1,
-      "homeScore": 1
-    },
-    {
       "id": "aiff-74586",
       "away": "MEG & Centre FC",
       "home": "Parikrma FC",
@@ -1908,29 +1887,25 @@
       "homeScore": 0
     },
     {
-      "id": "aiff-74590",
-      "away": "Roots Football Club",
-      "home": "South United FC",
+      "id": "aiff-74585",
+      "away": "FC Bengaluru United",
+      "home": "Sporting Club Bengaluru",
       "goals": [
         {
-          "team": "South United FC",
-          "player": "Makakmayum Daniyal"
+          "team": "Sporting Club Bengaluru",
+          "player": "Godwin Johnson"
         },
         {
-          "team": "South United FC",
-          "player": "Nirupam Gowda H"
-        },
-        {
-          "team": "South United FC",
-          "player": "Makakmayum Daniyal"
+          "team": "FC Bengaluru United",
+          "player": "Ngangbam  Naocha  Singh"
         }
       ],
       "round": "League",
       "venue": "Bangalore Football Stadium",
       "status": "ft",
-      "kickoff": "2026-10-13T16:00:00+05:30",
-      "awayScore": 0,
-      "homeScore": 3
+      "kickoff": "2026-10-12T11:00:00+05:30",
+      "awayScore": 1,
+      "homeScore": 1
     },
     {
       "id": "aiff-74589",
@@ -1993,6 +1968,31 @@
       "kickoff": "2026-10-13T11:00:00+05:30",
       "awayScore": 0,
       "homeScore": 9
+    },
+    {
+      "id": "aiff-74590",
+      "away": "Roots Football Club",
+      "home": "South United FC",
+      "goals": [
+        {
+          "team": "South United FC",
+          "player": "Makakmayum Daniyal"
+        },
+        {
+          "team": "South United FC",
+          "player": "Nirupam Gowda H"
+        },
+        {
+          "team": "South United FC",
+          "player": "Makakmayum Daniyal"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-10-13T16:00:00+05:30",
+      "awayScore": 0,
+      "homeScore": 3
     },
     {
       "id": "aiff-74593",
@@ -2070,6 +2070,35 @@
       "homeScore": 2
     },
     {
+      "id": "aiff-74594",
+      "away": "FC Real Bengaluru",
+      "home": "MEG & Centre FC",
+      "goals": [
+        {
+          "team": "FC Real Bengaluru",
+          "player": "Jobin Johnson"
+        },
+        {
+          "team": "FC Real Bengaluru",
+          "player": "Raghu N"
+        },
+        {
+          "team": "MEG & Centre FC",
+          "player": "Shaik Muzeeb"
+        },
+        {
+          "team": "FC Real Bengaluru",
+          "player": "Jobin Johnson"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-10-15T11:00:00+05:30",
+      "awayScore": 3,
+      "homeScore": 1
+    },
+    {
       "id": "aiff-74596",
       "away": "Parikrma FC",
       "home": "Technico Football Foundation",
@@ -2132,64 +2161,6 @@
       "homeScore": 6
     },
     {
-      "id": "aiff-74594",
-      "away": "FC Real Bengaluru",
-      "home": "MEG & Centre FC",
-      "goals": [
-        {
-          "team": "FC Real Bengaluru",
-          "player": "Jobin Johnson"
-        },
-        {
-          "team": "FC Real Bengaluru",
-          "player": "Raghu N"
-        },
-        {
-          "team": "MEG & Centre FC",
-          "player": "Shaik Muzeeb"
-        },
-        {
-          "team": "FC Real Bengaluru",
-          "player": "Jobin Johnson"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-10-15T11:00:00+05:30",
-      "awayScore": 3,
-      "homeScore": 1
-    },
-    {
-      "id": "aiff-74597",
-      "away": "Kodagu FC",
-      "home": "Stride Sports Football Club",
-      "goals": [
-        {
-          "team": "Kodagu FC",
-          "player": "Dhanush  R"
-        },
-        {
-          "team": "Kodagu FC",
-          "player": "Jithu"
-        },
-        {
-          "team": "Stride Sports Football Club",
-          "player": "Ginneithang Gangte"
-        },
-        {
-          "team": "Stride Sports Football Club",
-          "player": "Ginneithang Gangte"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-10-16T11:00:00+05:30",
-      "awayScore": 2,
-      "homeScore": 2
-    },
-    {
       "id": "aiff-74599",
       "away": "South United FC",
       "home": "Kickstart FC Karnataka",
@@ -2238,6 +2209,35 @@
       "kickoff": "2026-10-16T13:30:00+05:30",
       "awayScore": 4,
       "homeScore": 1
+    },
+    {
+      "id": "aiff-74597",
+      "away": "Kodagu FC",
+      "home": "Stride Sports Football Club",
+      "goals": [
+        {
+          "team": "Kodagu FC",
+          "player": "Dhanush  R"
+        },
+        {
+          "team": "Kodagu FC",
+          "player": "Jithu"
+        },
+        {
+          "team": "Stride Sports Football Club",
+          "player": "Ginneithang Gangte"
+        },
+        {
+          "team": "Stride Sports Football Club",
+          "player": "Ginneithang Gangte"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-10-16T11:00:00+05:30",
+      "awayScore": 2,
+      "homeScore": 2
     },
     {
       "id": "aiff-74601",
@@ -2315,6 +2315,43 @@
       "homeScore": 5
     },
     {
+      "id": "aiff-74604",
+      "away": "FC Real Bengaluru",
+      "home": "Technico Football Foundation",
+      "goals": [
+        {
+          "team": "FC Real Bengaluru",
+          "player": "Jangjagin Kuki"
+        },
+        {
+          "team": "Technico Football Foundation",
+          "player": "Mohammad Saud Samdani"
+        },
+        {
+          "team": "FC Real Bengaluru",
+          "player": "Jobin Johnson"
+        },
+        {
+          "team": "FC Real Bengaluru",
+          "player": "Jangjagin Kuki"
+        },
+        {
+          "team": "FC Real Bengaluru",
+          "player": "Jobin Johnson"
+        },
+        {
+          "team": "FC Real Bengaluru",
+          "player": "Ryan Wilfred S"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-10-22T13:30:00+05:30",
+      "awayScore": 6,
+      "homeScore": 1
+    },
+    {
       "id": "aiff-74603",
       "away": "United Stars Football Club",
       "home": "Bangalore Dream United",
@@ -2373,60 +2410,6 @@
       "homeScore": 3
     },
     {
-      "id": "aiff-74604",
-      "away": "FC Real Bengaluru",
-      "home": "Technico Football Foundation",
-      "goals": [
-        {
-          "team": "FC Real Bengaluru",
-          "player": "Jangjagin Kuki"
-        },
-        {
-          "team": "Technico Football Foundation",
-          "player": "Mohammad Saud Samdani"
-        },
-        {
-          "team": "FC Real Bengaluru",
-          "player": "Jobin Johnson"
-        },
-        {
-          "team": "FC Real Bengaluru",
-          "player": "Jangjagin Kuki"
-        },
-        {
-          "team": "FC Real Bengaluru",
-          "player": "Jobin Johnson"
-        },
-        {
-          "team": "FC Real Bengaluru",
-          "player": "Ryan Wilfred S"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-10-22T13:30:00+05:30",
-      "awayScore": 6,
-      "homeScore": 1
-    },
-    {
-      "id": "aiff-74606",
-      "away": "Parikrma FC",
-      "home": "Roots Football Club",
-      "goals": [
-        {
-          "team": "Parikrma FC",
-          "player": "Appu Arogya Swamy P"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-10-23T11:00:00+05:30",
-      "awayScore": 1,
-      "homeScore": 0
-    },
-    {
       "id": "aiff-74607",
       "away": "South United FC",
       "home": "Stride Sports Football Club",
@@ -2463,6 +2446,48 @@
       "kickoff": "2026-10-23T16:00:00+05:30",
       "awayScore": 1,
       "homeScore": 1
+    },
+    {
+      "id": "aiff-74606",
+      "away": "Parikrma FC",
+      "home": "Roots Football Club",
+      "goals": [
+        {
+          "team": "Parikrma FC",
+          "player": "Appu Arogya Swamy P"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-10-23T11:00:00+05:30",
+      "awayScore": 1,
+      "homeScore": 0
+    },
+    {
+      "id": "aiff-74610",
+      "away": "HAL Sports Club",
+      "home": "United Stars Football Club",
+      "goals": [
+        {
+          "team": "United Stars Football Club",
+          "player": "Rony  C Lalenkima"
+        },
+        {
+          "team": "HAL Sports Club",
+          "player": "Johnstar M Marak"
+        },
+        {
+          "team": "United Stars Football Club",
+          "player": "Kaviarasan K"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-10-26T13:30:00+05:30",
+      "awayScore": 1,
+      "homeScore": 2
     },
     {
       "id": "aiff-74609",
@@ -2512,56 +2537,6 @@
       "status": "ft",
       "kickoff": "2026-10-26T16:00:00+05:30",
       "awayScore": 1,
-      "homeScore": 1
-    },
-    {
-      "id": "aiff-74610",
-      "away": "HAL Sports Club",
-      "home": "United Stars Football Club",
-      "goals": [
-        {
-          "team": "United Stars Football Club",
-          "player": "Rony  C Lalenkima"
-        },
-        {
-          "team": "HAL Sports Club",
-          "player": "Johnstar M Marak"
-        },
-        {
-          "team": "United Stars Football Club",
-          "player": "Kaviarasan K"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-10-26T13:30:00+05:30",
-      "awayScore": 1,
-      "homeScore": 2
-    },
-    {
-      "id": "aiff-74612",
-      "away": "Technico Football Foundation",
-      "home": "FC Agniputhra",
-      "goals": [
-        {
-          "team": "Technico Football Foundation",
-          "player": "Sochan Shatsang"
-        },
-        {
-          "team": "Technico Football Foundation",
-          "player": "Nathan Akash Powell"
-        },
-        {
-          "team": "FC Agniputhra",
-          "player": "Jehova Lalthagsanga"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-10-27T11:00:00+05:30",
-      "awayScore": 2,
       "homeScore": 1
     },
     {
@@ -2623,6 +2598,52 @@
       "homeScore": 4
     },
     {
+      "id": "aiff-74612",
+      "away": "Technico Football Foundation",
+      "home": "FC Agniputhra",
+      "goals": [
+        {
+          "team": "Technico Football Foundation",
+          "player": "Sochan Shatsang"
+        },
+        {
+          "team": "Technico Football Foundation",
+          "player": "Nathan Akash Powell"
+        },
+        {
+          "team": "FC Agniputhra",
+          "player": "Jehova Lalthagsanga"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-10-27T11:00:00+05:30",
+      "awayScore": 2,
+      "homeScore": 1
+    },
+    {
+      "id": "aiff-74616",
+      "away": "Kickstart FC Karnataka",
+      "home": "Parikrma FC",
+      "goals": [
+        {
+          "team": "Parikrma FC",
+          "player": "Shankar Sampingiraj"
+        },
+        {
+          "team": "Parikrma FC",
+          "player": "Appu Arogya Swamy P"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-10-28T13:30:00+05:30",
+      "awayScore": 2,
+      "homeScore": 2
+    },
+    {
       "id": "aiff-74615",
       "away": "Stride Sports Football Club",
       "home": "Bengaluru Football Club",
@@ -2661,48 +2682,6 @@
       "homeScore": 0
     },
     {
-      "id": "aiff-74616",
-      "away": "Kickstart FC Karnataka",
-      "home": "Parikrma FC",
-      "goals": [
-        {
-          "team": "Parikrma FC",
-          "player": "Shankar Sampingiraj"
-        },
-        {
-          "team": "Parikrma FC",
-          "player": "Appu Arogya Swamy P"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-10-28T13:30:00+05:30",
-      "awayScore": 2,
-      "homeScore": 2
-    },
-    {
-      "id": "aiff-74619",
-      "away": "United Stars Football Club",
-      "home": "Rebels FC",
-      "goals": [
-        {
-          "team": "United Stars Football Club",
-          "player": "Sathish Kumar"
-        },
-        {
-          "team": "United Stars Football Club",
-          "player": "Sathish Kumar"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-10-29T13:30:00+05:30",
-      "awayScore": 3,
-      "homeScore": 0
-    },
-    {
       "id": "aiff-74620",
       "away": "ASC Football Club",
       "home": "Technico Football Foundation",
@@ -2736,15 +2715,24 @@
       "goals": []
     },
     {
-      "id": "aiff-74622",
-      "away": "FC Agniputhra",
-      "home": "Roots Football Club",
-      "goals": [],
+      "id": "aiff-74619",
+      "away": "United Stars Football Club",
+      "home": "Rebels FC",
+      "goals": [
+        {
+          "team": "United Stars Football Club",
+          "player": "Sathish Kumar"
+        },
+        {
+          "team": "United Stars Football Club",
+          "player": "Sathish Kumar"
+        }
+      ],
       "round": "League",
       "venue": "Bangalore Football Stadium",
       "status": "ft",
-      "kickoff": "2026-10-30T13:30:00+05:30",
-      "awayScore": 1,
+      "kickoff": "2026-10-29T13:30:00+05:30",
+      "awayScore": 3,
       "homeScore": 0
     },
     {
@@ -2810,6 +2798,18 @@
       "homeScore": 1
     },
     {
+      "id": "aiff-74622",
+      "away": "FC Agniputhra",
+      "home": "Roots Football Club",
+      "goals": [],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-10-30T13:30:00+05:30",
+      "awayScore": 1,
+      "homeScore": 0
+    },
+    {
       "id": "aiff-76230",
       "away": "Technico Football Foundation",
       "home": "Bangalore City FC",
@@ -2872,39 +2872,6 @@
       "goals": []
     },
     {
-      "id": "aiff-76234",
-      "away": "FC Bengaluru United",
-      "home": "FC Agniputhra",
-      "goals": [
-        {
-          "team": "FC Bengaluru United",
-          "player": "Gautam  Rajesh"
-        },
-        {
-          "team": "FC Bengaluru United",
-          "player": "Ribhav Sardesai"
-        },
-        {
-          "team": "FC Bengaluru United",
-          "player": "Vinil Poojary"
-        },
-        {
-          "team": "FC Bengaluru United",
-          "player": "Gautam  Rajesh"
-        },
-        {
-          "team": "FC Bengaluru United",
-          "player": "Vijay Marandi"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-11-03T13:30:00+05:30",
-      "awayScore": 5,
-      "homeScore": 0
-    },
-    {
       "id": "aiff-76235",
       "away": "HAL Sports Club",
       "home": "South United FC",
@@ -2952,6 +2919,39 @@
       "status": "ft",
       "kickoff": "2026-11-03T11:00:00+05:30",
       "awayScore": 1,
+      "homeScore": 0
+    },
+    {
+      "id": "aiff-76234",
+      "away": "FC Bengaluru United",
+      "home": "FC Agniputhra",
+      "goals": [
+        {
+          "team": "FC Bengaluru United",
+          "player": "Gautam  Rajesh"
+        },
+        {
+          "team": "FC Bengaluru United",
+          "player": "Ribhav Sardesai"
+        },
+        {
+          "team": "FC Bengaluru United",
+          "player": "Vinil Poojary"
+        },
+        {
+          "team": "FC Bengaluru United",
+          "player": "Gautam  Rajesh"
+        },
+        {
+          "team": "FC Bengaluru United",
+          "player": "Vijay Marandi"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-11-03T13:30:00+05:30",
+      "awayScore": 5,
       "homeScore": 0
     },
     {
@@ -3017,6 +3017,31 @@
       "homeScore": 2
     },
     {
+      "id": "aiff-76240",
+      "away": "Kodagu FC",
+      "home": "Sporting Club Bengaluru",
+      "goals": [
+        {
+          "team": "Kodagu FC",
+          "player": "Niketh N"
+        },
+        {
+          "team": "Kodagu FC",
+          "player": "Solaimalai R"
+        },
+        {
+          "team": "Sporting Club Bengaluru",
+          "player": "Godwin Johnson"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-11-05T16:00:00+05:30",
+      "awayScore": 2,
+      "homeScore": 1
+    },
+    {
       "id": "aiff-76238",
       "away": "MEG & Centre FC",
       "home": "Technico Football Foundation",
@@ -3067,31 +3092,6 @@
       "homeScore": 3
     },
     {
-      "id": "aiff-76240",
-      "away": "Kodagu FC",
-      "home": "Sporting Club Bengaluru",
-      "goals": [
-        {
-          "team": "Kodagu FC",
-          "player": "Niketh N"
-        },
-        {
-          "team": "Kodagu FC",
-          "player": "Solaimalai R"
-        },
-        {
-          "team": "Sporting Club Bengaluru",
-          "player": "Godwin Johnson"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-11-05T16:00:00+05:30",
-      "awayScore": 2,
-      "homeScore": 1
-    },
-    {
       "id": "aiff-76241",
       "away": "South United FC",
       "home": "Rebels FC",
@@ -3119,27 +3119,6 @@
       "homeScore": 0,
       "awayScore": 0,
       "goals": []
-    },
-    {
-      "id": "aiff-76243",
-      "away": "FC Agniputhra",
-      "home": "Stride Sports Football Club",
-      "goals": [
-        {
-          "team": "Stride Sports Football Club",
-          "player": "Vikupu P Swu"
-        },
-        {
-          "team": "Stride Sports Football Club",
-          "player": "Vaishak N V"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-11-10T11:00:00+05:30",
-      "awayScore": 0,
-      "homeScore": 2
     },
     {
       "id": "aiff-76244",
@@ -3200,6 +3179,48 @@
       "homeScore": 3
     },
     {
+      "id": "aiff-76243",
+      "away": "FC Agniputhra",
+      "home": "Stride Sports Football Club",
+      "goals": [
+        {
+          "team": "Stride Sports Football Club",
+          "player": "Vikupu P Swu"
+        },
+        {
+          "team": "Stride Sports Football Club",
+          "player": "Vaishak N V"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-11-10T11:00:00+05:30",
+      "awayScore": 0,
+      "homeScore": 2
+    },
+    {
+      "id": "aiff-76248",
+      "away": "Sporting Club Bengaluru",
+      "home": "South United FC",
+      "goals": [
+        {
+          "team": "South United FC",
+          "player": "Makakmayum Daniyal"
+        },
+        {
+          "team": "South United FC",
+          "player": "Makakmayum Daniyal"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-11-11T16:00:00+05:30",
+      "awayScore": 0,
+      "homeScore": 2
+    },
+    {
       "id": "aiff-76247",
       "away": "Roots Football Club",
       "home": "MEG & Centre FC",
@@ -3258,25 +3279,37 @@
       "homeScore": 5
     },
     {
-      "id": "aiff-76248",
-      "away": "Sporting Club Bengaluru",
-      "home": "South United FC",
+      "id": "aiff-76251",
+      "away": "Stride Sports Football Club",
+      "home": "ASC Football Club",
       "goals": [
         {
-          "team": "South United FC",
-          "player": "Makakmayum Daniyal"
+          "team": "ASC Football Club",
+          "player": "Loukrakpam Premson Singh"
         },
         {
-          "team": "South United FC",
-          "player": "Makakmayum Daniyal"
+          "team": "ASC Football Club",
+          "player": "Viveksheel Hemrom"
+        },
+        {
+          "team": "ASC Football Club",
+          "player": "Tongbram Krishnakanta Singh Loc)"
+        },
+        {
+          "team": "ASC Football Club",
+          "player": "Viveksheel Hemrom"
+        },
+        {
+          "team": "ASC Football Club",
+          "player": "Viveksheel Hemrom"
         }
       ],
       "round": "League",
       "venue": "Bangalore Football Stadium",
       "status": "ft",
-      "kickoff": "2026-11-11T16:00:00+05:30",
+      "kickoff": "2026-11-12T16:00:00+05:30",
       "awayScore": 0,
-      "homeScore": 2
+      "homeScore": 5
     },
     {
       "id": "aiff-76249",
@@ -3321,37 +3354,25 @@
       "homeScore": 1
     },
     {
-      "id": "aiff-76251",
-      "away": "Stride Sports Football Club",
-      "home": "ASC Football Club",
+      "id": "aiff-73536",
+      "away": "Technico Football Foundation",
+      "home": "Kodagu FC",
       "goals": [
         {
-          "team": "ASC Football Club",
-          "player": "Loukrakpam Premson Singh"
+          "team": "Kodagu FC",
+          "player": "Jithu"
         },
         {
-          "team": "ASC Football Club",
-          "player": "Viveksheel Hemrom"
-        },
-        {
-          "team": "ASC Football Club",
-          "player": "Tongbram Krishnakanta Singh Loc)"
-        },
-        {
-          "team": "ASC Football Club",
-          "player": "Viveksheel Hemrom"
-        },
-        {
-          "team": "ASC Football Club",
-          "player": "Viveksheel Hemrom"
+          "team": "Kodagu FC",
+          "player": "Rinreithan Shaiza"
         }
       ],
       "round": "League",
       "venue": "Bangalore Football Stadium",
       "status": "ft",
-      "kickoff": "2026-11-12T16:00:00+05:30",
+      "kickoff": "2026-11-13T11:30:00+05:30",
       "awayScore": 0,
-      "homeScore": 5
+      "homeScore": 2
     },
     {
       "id": "aiff-76253",
@@ -3388,27 +3409,6 @@
       "status": "ft",
       "kickoff": "2026-11-13T09:00:00+05:30",
       "awayScore": 1,
-      "homeScore": 2
-    },
-    {
-      "id": "aiff-73536",
-      "away": "Technico Football Foundation",
-      "home": "Kodagu FC",
-      "goals": [
-        {
-          "team": "Kodagu FC",
-          "player": "Jithu"
-        },
-        {
-          "team": "Kodagu FC",
-          "player": "Rinreithan Shaiza"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-11-13T11:30:00+05:30",
-      "awayScore": 0,
       "homeScore": 2
     },
     {
@@ -3620,35 +3620,6 @@
       "homeScore": 0
     },
     {
-      "id": "aiff-76267",
-      "away": "Sporting Club Bengaluru",
-      "home": "Parikrma FC",
-      "goals": [
-        {
-          "team": "Sporting Club Bengaluru",
-          "player": "Ishaan Raghunanda"
-        },
-        {
-          "team": "Parikrma FC",
-          "player": "Seiminlun Haokip"
-        },
-        {
-          "team": "Sporting Club Bengaluru",
-          "player": "Jomon Jacob"
-        },
-        {
-          "team": "Sporting Club Bengaluru",
-          "player": "V Vignesh"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-11-20T16:00:00+05:30",
-      "awayScore": 3,
-      "homeScore": 1
-    },
-    {
       "id": "aiff-76264",
       "away": "ASC Football Club",
       "home": "FC Bengaluru United",
@@ -3680,6 +3651,35 @@
       "kickoff": "2026-11-20T13:30:00+05:30",
       "awayScore": 0,
       "homeScore": 5
+    },
+    {
+      "id": "aiff-76267",
+      "away": "Sporting Club Bengaluru",
+      "home": "Parikrma FC",
+      "goals": [
+        {
+          "team": "Sporting Club Bengaluru",
+          "player": "Ishaan Raghunanda"
+        },
+        {
+          "team": "Parikrma FC",
+          "player": "Seiminlun Haokip"
+        },
+        {
+          "team": "Sporting Club Bengaluru",
+          "player": "Jomon Jacob"
+        },
+        {
+          "team": "Sporting Club Bengaluru",
+          "player": "V Vignesh"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-11-20T16:00:00+05:30",
+      "awayScore": 3,
+      "homeScore": 1
     },
     {
       "id": "aiff-76295",
@@ -3732,43 +3732,6 @@
       "homeScore": 1
     },
     {
-      "id": "aiff-76269",
-      "away": "Bangalore Dream United",
-      "home": "ASC Football Club",
-      "goals": [
-        {
-          "team": "ASC Football Club",
-          "player": "Oinam Gautam Singh"
-        },
-        {
-          "team": "ASC Football Club",
-          "player": "Tongbram Krishnakanta Singh Loc)"
-        },
-        {
-          "team": "ASC Football Club",
-          "player": "Viveksheel Hemrom"
-        },
-        {
-          "team": "Bangalore Dream United",
-          "player": "Haljo"
-        },
-        {
-          "team": "Bangalore Dream United",
-          "player": "S T Suriendran"
-        },
-        {
-          "team": "ASC Football Club",
-          "player": "Viveksheel Hemrom"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-11-24T13:30:00+05:30",
-      "awayScore": 2,
-      "homeScore": 4
-    },
-    {
       "id": "aiff-76270",
       "away": "HAL Sports Club",
       "home": "FC Agniputhra",
@@ -3811,6 +3774,43 @@
       "homeScore": 1
     },
     {
+      "id": "aiff-76269",
+      "away": "Bangalore Dream United",
+      "home": "ASC Football Club",
+      "goals": [
+        {
+          "team": "ASC Football Club",
+          "player": "Oinam Gautam Singh"
+        },
+        {
+          "team": "ASC Football Club",
+          "player": "Tongbram Krishnakanta Singh Loc)"
+        },
+        {
+          "team": "ASC Football Club",
+          "player": "Viveksheel Hemrom"
+        },
+        {
+          "team": "Bangalore Dream United",
+          "player": "Haljo"
+        },
+        {
+          "team": "Bangalore Dream United",
+          "player": "S T Suriendran"
+        },
+        {
+          "team": "ASC Football Club",
+          "player": "Viveksheel Hemrom"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-11-24T13:30:00+05:30",
+      "awayScore": 2,
+      "homeScore": 4
+    },
+    {
       "id": "aiff-76272",
       "away": "Technico Football Foundation",
       "home": "Stride Sports Football Club",
@@ -3844,6 +3844,27 @@
       "homeScore": 3
     },
     {
+      "id": "aiff-76275",
+      "away": "FC Real Bengaluru",
+      "home": "Sporting Club Bengaluru",
+      "goals": [
+        {
+          "team": "Sporting Club Bengaluru",
+          "player": "Jomon Jacob"
+        },
+        {
+          "team": "Sporting Club Bengaluru",
+          "player": "Jomon Jacob"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-11-26T16:00:00+05:30",
+      "awayScore": 0,
+      "homeScore": 3
+    },
+    {
       "id": "aiff-76274",
       "away": "Parikrma FC",
       "home": "United Stars Football Club",
@@ -3871,56 +3892,6 @@
       "kickoff": "2026-11-26T13:30:00+05:30",
       "awayScore": 4,
       "homeScore": 0
-    },
-    {
-      "id": "aiff-76275",
-      "away": "FC Real Bengaluru",
-      "home": "Sporting Club Bengaluru",
-      "goals": [
-        {
-          "team": "Sporting Club Bengaluru",
-          "player": "Jomon Jacob"
-        },
-        {
-          "team": "Sporting Club Bengaluru",
-          "player": "Jomon Jacob"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-11-26T16:00:00+05:30",
-      "awayScore": 0,
-      "homeScore": 3
-    },
-    {
-      "id": "aiff-76279",
-      "away": "ASC Football Club",
-      "home": "HAL Sports Club",
-      "goals": [
-        {
-          "team": "ASC Football Club",
-          "player": "Viveksheel Hemrom"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-11-27T16:00:00+05:30",
-      "awayScore": 1,
-      "homeScore": 1
-    },
-    {
-      "id": "aiff-76277",
-      "kickoff": "2026-11-27T11:00:00+05:30",
-      "home": "Bangalore Dream United",
-      "away": "Bangalore City FC",
-      "status": "ft",
-      "venue": "Bangalore Football Stadium",
-      "round": "League",
-      "homeScore": 0,
-      "awayScore": 0,
-      "goals": []
     },
     {
       "id": "aiff-76278",
@@ -3969,21 +3940,33 @@
       "homeScore": 1
     },
     {
-      "id": "aiff-76271",
-      "away": "Roots Football Club",
-      "home": "Kickstart FC Karnataka",
+      "id": "aiff-76279",
+      "away": "ASC Football Club",
+      "home": "HAL Sports Club",
       "goals": [
         {
-          "team": "Kickstart FC Karnataka",
-          "player": "Sridarth Nongmeikapam"
+          "team": "ASC Football Club",
+          "player": "Viveksheel Hemrom"
         }
       ],
       "round": "League",
-      "venue": "HAL SC, Ground",
+      "venue": "Bangalore Football Stadium",
       "status": "ft",
-      "kickoff": "2026-11-28T16:00:00+05:30",
-      "awayScore": 0,
+      "kickoff": "2026-11-27T16:00:00+05:30",
+      "awayScore": 1,
       "homeScore": 1
+    },
+    {
+      "id": "aiff-76277",
+      "kickoff": "2026-11-27T11:00:00+05:30",
+      "home": "Bangalore Dream United",
+      "away": "Bangalore City FC",
+      "status": "ft",
+      "venue": "Bangalore Football Stadium",
+      "round": "League",
+      "homeScore": 0,
+      "awayScore": 0,
+      "goals": []
     },
     {
       "id": "aiff-76273",
@@ -4017,6 +4000,23 @@
       "kickoff": "2026-11-28T09:10:00+05:30",
       "awayScore": 2,
       "homeScore": 3
+    },
+    {
+      "id": "aiff-76271",
+      "away": "Roots Football Club",
+      "home": "Kickstart FC Karnataka",
+      "goals": [
+        {
+          "team": "Kickstart FC Karnataka",
+          "player": "Sridarth Nongmeikapam"
+        }
+      ],
+      "round": "League",
+      "venue": "HAL SC, Ground",
+      "status": "ft",
+      "kickoff": "2026-11-28T16:00:00+05:30",
+      "awayScore": 0,
+      "homeScore": 1
     },
     {
       "id": "aiff-76280",
@@ -4172,6 +4172,27 @@
       "homeScore": 0
     },
     {
+      "id": "aiff-76293",
+      "away": "FC Bengaluru United",
+      "home": "Bangalore City FC",
+      "goals": [
+        {
+          "team": "FC Bengaluru United",
+          "player": "Lalramdinsanga Ralte"
+        },
+        {
+          "team": "FC Bengaluru United",
+          "player": "Arjun  Gouda M"
+        }
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-12-02T11:00:00+05:30",
+      "awayScore": 2,
+      "homeScore": 0
+    },
+    {
       "id": "aiff-76262",
       "away": "FC Real Bengaluru",
       "home": "HAL Sports Club",
@@ -4218,27 +4239,6 @@
       "homeScore": 0
     },
     {
-      "id": "aiff-76293",
-      "away": "FC Bengaluru United",
-      "home": "Bangalore City FC",
-      "goals": [
-        {
-          "team": "FC Bengaluru United",
-          "player": "Lalramdinsanga Ralte"
-        },
-        {
-          "team": "FC Bengaluru United",
-          "player": "Arjun  Gouda M"
-        }
-      ],
-      "round": "League",
-      "venue": "Bangalore Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-12-02T11:00:00+05:30",
-      "awayScore": 2,
-      "homeScore": 0
-    },
-    {
       "id": "aiff-76286",
       "away": "Sporting Club Bengaluru",
       "home": "FC Agniputhra",
@@ -4260,24 +4260,6 @@
       "homeScore": 0
     },
     {
-      "id": "aiff-73518",
-      "kickoff": "2026-12-04T11:00:00+05:30",
-      "home": "United Stars Football Club",
-      "away": "MEG & Centre FC",
-      "status": "scheduled",
-      "venue": "Bangalore Football Stadium",
-      "round": "League"
-    },
-    {
-      "id": "aiff-76290",
-      "kickoff": "2026-12-04T13:30:00+05:30",
-      "home": "Parikrma FC",
-      "away": "FC Bengaluru United",
-      "status": "scheduled",
-      "venue": "Bangalore Football Stadium",
-      "round": "League"
-    },
-    {
       "id": "aiff-76284",
       "kickoff": "2026-12-04T08:15:00+05:30",
       "home": "Roots Football Club",
@@ -4291,6 +4273,24 @@
       "kickoff": "2026-12-04T16:00:00+05:30",
       "home": "ASC Football Club",
       "away": "Rebels FC",
+      "status": "scheduled",
+      "venue": "Bangalore Football Stadium",
+      "round": "League"
+    },
+    {
+      "id": "aiff-73518",
+      "kickoff": "2026-12-04T11:00:00+05:30",
+      "home": "United Stars Football Club",
+      "away": "MEG & Centre FC",
+      "status": "scheduled",
+      "venue": "Bangalore Football Stadium",
+      "round": "League"
+    },
+    {
+      "id": "aiff-76290",
+      "kickoff": "2026-12-04T13:30:00+05:30",
+      "home": "Parikrma FC",
+      "away": "FC Bengaluru United",
       "status": "scheduled",
       "venue": "Bangalore Football Stadium",
       "round": "League"
@@ -4332,19 +4332,19 @@
       "round": "League"
     },
     {
-      "id": "aiff-76296",
-      "kickoff": "2026-12-11T12:00:00+05:30",
-      "home": "FC Bengaluru United",
-      "away": "Bengaluru Football Club",
+      "id": "aiff-76263",
+      "kickoff": "2026-12-11T15:00:00+05:30",
+      "home": "South United FC",
+      "away": "Kodagu FC",
       "status": "scheduled",
       "venue": "Bangalore Football Stadium",
       "round": "League"
     },
     {
-      "id": "aiff-76263",
-      "kickoff": "2026-12-11T15:00:00+05:30",
-      "home": "South United FC",
-      "away": "Kodagu FC",
+      "id": "aiff-76296",
+      "kickoff": "2026-12-11T12:00:00+05:30",
+      "home": "FC Bengaluru United",
+      "away": "Bengaluru Football Club",
       "status": "scheduled",
       "venue": "Bangalore Football Stadium",
       "round": "League"
@@ -4477,11 +4477,6 @@
       "goals": 4
     },
     {
-      "team": "FC Agniputhra",
-      "player": "Felix Varghese",
-      "goals": 4
-    },
-    {
       "team": "Bangalore Dream United",
       "player": "Tijo Job",
       "goals": 4
@@ -4489,6 +4484,11 @@
     {
       "team": "FC Real Bengaluru",
       "player": "R Karthikeyan",
+      "goals": 4
+    },
+    {
+      "team": "FC Agniputhra",
+      "player": "Felix Varghese",
       "goals": 4
     },
     {
@@ -4517,13 +4517,13 @@
       "goals": 4
     },
     {
-      "team": "Bengaluru Football Club",
-      "player": "S Chinmay",
+      "team": "Parikrma FC",
+      "player": "Manglenthang Singsit",
       "goals": 4
     },
     {
-      "team": "Parikrma FC",
-      "player": "Manglenthang Singsit",
+      "team": "Bengaluru Football Club",
+      "player": "S Chinmay",
       "goals": 4
     },
     {
@@ -4617,6 +4617,11 @@
       "goals": 3
     },
     {
+      "team": "MEG & Centre FC",
+      "player": "Niyas Nazar",
+      "goals": 3
+    },
+    {
       "team": "Parikrma FC",
       "player": "Shankar Sampingiraj",
       "goals": 3
@@ -4624,11 +4629,6 @@
     {
       "team": "Bangalore City FC",
       "player": "Ishaan Jagota Mittal",
-      "goals": 3
-    },
-    {
-      "team": "MEG & Centre FC",
-      "player": "Niyas Nazar",
       "goals": 3
     },
     {
@@ -4642,6 +4642,11 @@
       "goals": 3
     },
     {
+      "team": "FC Real Bengaluru",
+      "player": "Ryan Wilfred S",
+      "goals": 3
+    },
+    {
       "team": "United Stars Football Club",
       "player": "Rony  C Lalenkima",
       "goals": 3
@@ -4649,11 +4654,6 @@
     {
       "team": "United Stars Football Club",
       "player": "Sathish Kumar",
-      "goals": 3
-    },
-    {
-      "team": "FC Real Bengaluru",
-      "player": "Ryan Wilfred S",
       "goals": 3
     },
     {
@@ -4682,6 +4682,11 @@
       "goals": 2
     },
     {
+      "team": "Rebels FC",
+      "player": "Khailalmon Touthang",
+      "goals": 2
+    },
+    {
       "team": "HAL Sports Club",
       "player": "Pramod Kumar Vate",
       "goals": 2
@@ -4689,11 +4694,6 @@
     {
       "team": "MEG & Centre FC",
       "player": "Ajay Alex Antona Y",
-      "goals": 2
-    },
-    {
-      "team": "Rebels FC",
-      "player": "Khailalmon Touthang",
       "goals": 2
     },
     {
@@ -4742,13 +4742,13 @@
       "goals": 2
     },
     {
-      "team": "Kickstart FC Karnataka",
-      "player": "Saivin Ericson E",
+      "team": "South United FC",
+      "player": "Rowan James",
       "goals": 2
     },
     {
-      "team": "South United FC",
-      "player": "Rowan James",
+      "team": "Kickstart FC Karnataka",
+      "player": "Saivin Ericson E",
       "goals": 2
     },
     {
@@ -4812,13 +4812,13 @@
       "goals": 2
     },
     {
-      "team": "FC Bengaluru United",
-      "player": "Vishal R",
+      "team": "FC Real Bengaluru",
+      "player": "Raghu N",
       "goals": 2
     },
     {
-      "team": "FC Real Bengaluru",
-      "player": "Raghu N",
+      "team": "FC Bengaluru United",
+      "player": "Vishal R",
       "goals": 2
     },
     {
@@ -4857,13 +4857,13 @@
       "goals": 2
     },
     {
-      "team": "MEG & Centre FC",
-      "player": "Gladson M Cheriyan",
+      "team": "Kodagu FC",
+      "player": "Niketh N",
       "goals": 2
     },
     {
-      "team": "Kodagu FC",
-      "player": "Niketh N",
+      "team": "MEG & Centre FC",
+      "player": "Gladson M Cheriyan",
       "goals": 2
     },
     {
@@ -4897,18 +4897,13 @@
       "goals": 1
     },
     {
-      "team": "FC Agniputhra",
-      "player": "Bansiewdor Mylliemngap",
-      "goals": 1
-    },
-    {
       "team": "Bangalore Dream United",
       "player": "Pfokreni Ariicho",
       "goals": 1
     },
     {
-      "team": "MEG & Centre FC",
-      "player": "Shobhit Chhetri",
+      "team": "FC Agniputhra",
+      "player": "Bansiewdor Mylliemngap",
       "goals": 1
     },
     {
@@ -4919,6 +4914,11 @@
     {
       "team": "Sporting Club Bengaluru",
       "player": "Ngamring Kampuinamei",
+      "goals": 1
+    },
+    {
+      "team": "MEG & Centre FC",
+      "player": "Shobhit Chhetri",
       "goals": 1
     },
     {
@@ -4957,13 +4957,23 @@
       "goals": 1
     },
     {
+      "team": "Roots Football Club",
+      "player": "Rajendran A",
+      "goals": 1
+    },
+    {
       "team": "ASC Football Club",
       "player": "Rabindra Kumar Thapa",
       "goals": 1
     },
     {
-      "team": "Roots Football Club",
-      "player": "Rajendran A",
+      "team": "Sporting Club Bengaluru",
+      "player": "Joseph Labrinawma Sailo",
+      "goals": 1
+    },
+    {
+      "team": "MEG & Centre FC",
+      "player": "Vijual Kv",
       "goals": 1
     },
     {
@@ -4982,16 +4992,6 @@
       "goals": 1
     },
     {
-      "team": "Sporting Club Bengaluru",
-      "player": "Joseph Labrinawma Sailo",
-      "goals": 1
-    },
-    {
-      "team": "MEG & Centre FC",
-      "player": "Vijual Kv",
-      "goals": 1
-    },
-    {
       "team": "FC Real Bengaluru",
       "player": "Thangventluanga",
       "goals": 1
@@ -5007,13 +5007,13 @@
       "goals": 1
     },
     {
-      "team": "Kickstart FC Karnataka",
-      "player": "Nongmeikapam Sanathoi Meitei",
+      "team": "South United FC",
+      "player": "Ashish Chetry",
       "goals": 1
     },
     {
-      "team": "South United FC",
-      "player": "Ashish Chetry",
+      "team": "Kickstart FC Karnataka",
+      "player": "Nongmeikapam Sanathoi Meitei",
       "goals": 1
     },
     {
@@ -5052,6 +5052,16 @@
       "goals": 1
     },
     {
+      "team": "Kickstart FC Karnataka",
+      "player": "Premish T",
+      "goals": 1
+    },
+    {
+      "team": "Bengaluru Football Club",
+      "player": "Takhellambam Bobbish",
+      "goals": 1
+    },
+    {
       "team": "Stride Sports Football Club",
       "player": "Yohann Thomas Jacob",
       "goals": 1
@@ -5067,16 +5077,6 @@
       "goals": 1
     },
     {
-      "team": "Kickstart FC Karnataka",
-      "player": "Premish T",
-      "goals": 1
-    },
-    {
-      "team": "Bengaluru Football Club",
-      "player": "Takhellambam Bobbish",
-      "goals": 1
-    },
-    {
       "team": "Roots Football Club",
       "player": "Nitish K",
       "goals": 1
@@ -5084,11 +5084,6 @@
     {
       "team": "Roots Football Club",
       "player": "Abhinand A",
-      "goals": 1
-    },
-    {
-      "team": "Bangalore City FC",
-      "player": "Nibo Zhimomi",
       "goals": 1
     },
     {
@@ -5102,13 +5097,13 @@
       "goals": 1
     },
     {
-      "team": "Kickstart FC Karnataka",
-      "player": "G John Peter",
+      "team": "Bangalore City FC",
+      "player": "Nibo Zhimomi",
       "goals": 1
     },
     {
-      "team": "FC Bengaluru United",
-      "player": "Ngangbam  Naocha  Singh",
+      "team": "Kickstart FC Karnataka",
+      "player": "G John Peter",
       "goals": 1
     },
     {
@@ -5119,6 +5114,11 @@
     {
       "team": "MEG & Centre FC",
       "player": "Hengoulal Kipgen",
+      "goals": 1
+    },
+    {
+      "team": "FC Bengaluru United",
+      "player": "Ngangbam  Naocha  Singh",
       "goals": 1
     },
     {
@@ -5157,13 +5157,13 @@
       "goals": 1
     },
     {
-      "team": "FC Bengaluru United",
-      "player": "Chunsaba Bariam",
+      "team": "Technico Football Foundation",
+      "player": "Mohammad Saud Samdani",
       "goals": 1
     },
     {
-      "team": "Technico Football Foundation",
-      "player": "Mohammad Saud Samdani",
+      "team": "FC Bengaluru United",
+      "player": "Chunsaba Bariam",
       "goals": 1
     },
     {
@@ -5172,13 +5172,13 @@
       "goals": 1
     },
     {
-      "team": "Technico Football Foundation",
-      "player": "Sochan Shatsang",
+      "team": "Kodagu FC",
+      "player": "Mohamed Safwaan",
       "goals": 1
     },
     {
-      "team": "Kodagu FC",
-      "player": "Mohamed Safwaan",
+      "team": "Technico Football Foundation",
+      "player": "Sochan Shatsang",
       "goals": 1
     },
     {
@@ -5192,18 +5192,23 @@
       "goals": 1
     },
     {
-      "team": "FC Bengaluru United",
-      "player": "Vijay Marandi",
-      "goals": 1
-    },
-    {
       "team": "South United FC",
       "player": "Noel S",
       "goals": 1
     },
     {
+      "team": "FC Bengaluru United",
+      "player": "Vijay Marandi",
+      "goals": 1
+    },
+    {
       "team": "Bangalore Dream United",
       "player": "Seigoulun Hengna",
+      "goals": 1
+    },
+    {
+      "team": "Kodagu FC",
+      "player": "Solaimalai R",
       "goals": 1
     },
     {
@@ -5217,23 +5222,18 @@
       "goals": 1
     },
     {
-      "team": "Kodagu FC",
-      "player": "Solaimalai R",
-      "goals": 1
-    },
-    {
       "team": "Stride Sports Football Club",
       "player": "Vikupu P Swu",
       "goals": 1
     },
     {
-      "team": "Bengaluru Football Club",
-      "player": "Serto Worneilen  Kom",
+      "team": "ASC Football Club",
+      "player": "Loukrakpam Premson Singh",
       "goals": 1
     },
     {
-      "team": "ASC Football Club",
-      "player": "Loukrakpam Premson Singh",
+      "team": "Bengaluru Football Club",
+      "player": "Serto Worneilen  Kom",
       "goals": 1
     },
     {
@@ -5277,6 +5277,11 @@
       "goals": 1
     },
     {
+      "team": "FC Real Bengaluru",
+      "player": "Sagar Shekhar Powar",
+      "goals": 1
+    },
+    {
       "team": "ASC Football Club",
       "player": "Oinam Gautam Singh",
       "goals": 1
@@ -5284,11 +5289,6 @@
     {
       "team": "Bangalore Dream United",
       "player": "S T Suriendran",
-      "goals": 1
-    },
-    {
-      "team": "FC Real Bengaluru",
-      "player": "Sagar Shekhar Powar",
       "goals": 1
     },
     {
@@ -5317,6 +5317,16 @@
       "goals": 1
     },
     {
+      "team": "FC Bengaluru United",
+      "player": "Lalramdinsanga Ralte",
+      "goals": 1
+    },
+    {
+      "team": "FC Bengaluru United",
+      "player": "Arjun  Gouda M",
+      "goals": 1
+    },
+    {
       "team": "FC Real Bengaluru",
       "player": "Nabhi Anand Shrimal (oci)",
       "goals": 1
@@ -5330,17 +5340,7 @@
       "team": "ASC Football Club",
       "player": "Karan Basumatary",
       "goals": 1
-    },
-    {
-      "team": "FC Bengaluru United",
-      "player": "Lalramdinsanga Ralte",
-      "goals": 1
-    },
-    {
-      "team": "FC Bengaluru United",
-      "player": "Arjun  Gouda M",
-      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-04T11:23:00.671Z"
+  "updatedAt": "2026-12-04T11:31:49.820Z"
 }

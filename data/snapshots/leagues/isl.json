@@ -737,7 +737,9 @@
       "away": "Bengaluru FC",
       "homeShort": "OFC",
       "awayShort": "BFC",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
       "venue": "Kalinga Stadium, Bhubaneswar",
       "round": "Match 40"
     },
@@ -2396,5 +2398,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-01T08:42:34.412Z"
+  "updatedAt": "2026-12-04T11:31:10.490Z"
 }
