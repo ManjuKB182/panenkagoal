@@ -4240,24 +4240,24 @@
     },
     {
       "id": "aiff-76286",
-      "kickoff": "2026-12-03T15:00:00+05:30",
-      "home": "FC Agniputhra",
       "away": "Sporting Club Bengaluru",
-      "status": "ft",
-      "venue": "Bangalore Football Stadium",
-      "round": "League",
-      "homeScore": 0,
-      "awayScore": 2,
+      "home": "FC Agniputhra",
       "goals": [
         {
-          "player": "V Vignesh",
-          "team": "Sporting Club Bengaluru"
+          "team": "Sporting Club Bengaluru",
+          "player": "V Vignesh"
         },
         {
-          "player": "Jomon Jacob",
-          "team": "Sporting Club Bengaluru"
+          "team": "Sporting Club Bengaluru",
+          "player": "Jomon Jacob"
         }
-      ]
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-12-03T15:00:00+05:30",
+      "awayScore": 2,
+      "homeScore": 0
     },
     {
       "id": "aiff-76284",
@@ -4462,8 +4462,8 @@
       "goals": 5
     },
     {
-      "player": "Jomon Jacob",
       "team": "Sporting Club Bengaluru",
+      "player": "Jomon Jacob",
       "goals": 5
     },
     {
@@ -4544,6 +4544,7 @@
     {
       "player": "V Vignesh",
       "team": "Sporting Club Bengaluru",
+      "player": "V Vignesh",
       "goals": 4
     },
     {
@@ -5342,5 +5343,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-04T02:31:43.013Z"
+  "updatedAt": "2026-12-04T02:32:52.209Z"
 }
