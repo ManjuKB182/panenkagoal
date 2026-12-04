@@ -4611,9 +4611,21 @@
       "kickoff": "2026-12-04T15:00:00+05:30",
       "home": "Maharashtra Oranje FC",
       "away": "Reliance Foundation Young Champs",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "RCP, Ghansoli",
-      "round": "Zonal Group Stage"
+      "round": "Zonal Group Stage",
+      "homeScore": 0,
+      "awayScore": 2,
+      "goals": [
+        {
+          "player": "Kamsali Akhil",
+          "team": "Reliance Foundation Young Champs"
+        },
+        {
+          "player": "Vanlalthazuala .",
+          "team": "Reliance Foundation Young Champs"
+        }
+      ]
     },
     {
       "id": "aiff-77807",
@@ -4705,6 +4717,11 @@
       "goals": 4
     },
     {
+      "player": "Vanlalthazuala .",
+      "team": "Reliance Foundation Young Champs",
+      "goals": 4
+    },
+    {
       "team": "Reliance Foundation Young Champs",
       "player": "Ayush  Sihag",
       "goals": 4
@@ -4753,11 +4770,6 @@
       "team": "Bidhannagar Municipal Sports Academy",
       "player": "Suraj Marjit",
       "goals": 4
-    },
-    {
-      "team": "Reliance Foundation Young Champs",
-      "player": "Vanlalthazuala .",
-      "goals": 3
     },
     {
       "team": "Mumbai City FC",
@@ -6083,7 +6095,12 @@
       "player": "Kreepal Dhargalkar",
       "team": "SESA Football Academy",
       "goals": 1
+    },
+    {
+      "player": "Kamsali Akhil",
+      "team": "Reliance Foundation Young Champs",
+      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-04T13:02:19.735Z"
+  "updatedAt": "2026-12-04T13:07:42.303Z"
 }
