@@ -272,6 +272,19 @@
             },
             {
               "pos": 2,
+              "team": "United Sports Club",
+              "logo": "https://aiff.b-cdn.net/logos/8076-logo-1481010216.png",
+              "played": 5,
+              "won": 3,
+              "drawn": 1,
+              "lost": 1,
+              "gf": 10,
+              "ga": 6,
+              "gd": 4,
+              "points": 10
+            },
+            {
+              "pos": 3,
               "team": "Bidhannagar Municipal Sports Academy",
               "logo": "https://aiff.b-cdn.net/logos/11644-Slogo-1576385866.png",
               "played": 5,
@@ -282,19 +295,6 @@
               "ga": 3,
               "gd": 5,
               "points": 8
-            },
-            {
-              "pos": 3,
-              "team": "United Sports Club",
-              "logo": "https://aiff.b-cdn.net/logos/8076-logo-1481010216.png",
-              "played": 4,
-              "won": 2,
-              "drawn": 1,
-              "lost": 1,
-              "gf": 7,
-              "ga": 6,
-              "gd": 1,
-              "points": 7
             },
             {
               "pos": 4,
@@ -326,13 +326,13 @@
               "pos": 6,
               "team": "Maden Football Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_FBIMG1795093383568_1795093396.jpg",
-              "played": 4,
+              "played": 5,
               "won": 0,
               "drawn": 1,
-              "lost": 3,
+              "lost": 4,
               "gf": 1,
-              "ga": 9,
-              "gd": -8,
+              "ga": 12,
+              "gd": -11,
               "points": 1
             }
           ]
@@ -6135,5 +6135,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-05T11:01:56.674Z"
+  "updatedAt": "2026-12-05T11:11:24.227Z"
 }
