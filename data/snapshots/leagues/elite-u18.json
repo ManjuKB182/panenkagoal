@@ -1955,14 +1955,14 @@
               "pos": 1,
               "team": "Minerva Academy FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_13797-logo_small-1790845672.png",
-              "played": 1,
-              "won": 1,
+              "played": 2,
+              "won": 2,
               "drawn": 0,
               "lost": 0,
-              "gf": 3,
+              "gf": 6,
               "ga": 0,
-              "gd": 3,
-              "points": 3
+              "gd": 6,
+              "points": 6
             },
             {
               "pos": 2,
@@ -1992,8 +1992,8 @@
             },
             {
               "pos": 4,
-              "team": "Doon City Football Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
+              "team": "Downtown Heroes Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -2018,15 +2018,15 @@
             },
             {
               "pos": 6,
-              "team": "Downtown Heroes Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
-              "played": 0,
+              "team": "Doon City Football Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 3,
+              "gd": -3,
               "points": 0
             }
           ]
@@ -2842,5 +2842,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-05T10:47:14.402Z"
+  "updatedAt": "2026-12-05T11:41:26.781Z"
 }
