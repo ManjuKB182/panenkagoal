@@ -4583,49 +4583,49 @@
     },
     {
       "id": "aiff-78149",
-      "kickoff": "2026-12-04T15:45:00+05:30",
-      "home": "SESA Football Academy",
       "away": "FC Goa",
-      "status": "ft",
-      "venue": "Dhuler Football Stadium",
-      "round": "Zonal Group Stage",
-      "homeScore": 2,
-      "awayScore": 1,
+      "home": "SESA Football Academy",
       "goals": [
         {
-          "player": "Lalmuanpuia",
-          "team": "FC Goa"
+          "team": "FC Goa",
+          "player": "Lalmuanpuia"
         },
         {
-          "player": "Kreepal Dhargalkar",
-          "team": "SESA Football Academy"
+          "team": "SESA Football Academy",
+          "player": "Kreepal Dhargalkar"
         },
         {
-          "player": "Likson Rebelo",
-          "team": "SESA Football Academy"
+          "team": "SESA Football Academy",
+          "player": "Likson Rebelo"
         }
-      ]
+      ],
+      "round": "Zonal Group Stage",
+      "venue": "Dhuler Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-12-04T15:45:00+05:30",
+      "awayScore": 1,
+      "homeScore": 2
     },
     {
       "id": "aiff-78605",
-      "kickoff": "2026-12-04T15:00:00+05:30",
-      "home": "Maharashtra Oranje FC",
       "away": "Reliance Foundation Young Champs",
-      "status": "ft",
-      "venue": "RCP, Ghansoli",
-      "round": "Zonal Group Stage",
-      "homeScore": 0,
-      "awayScore": 2,
+      "home": "Maharashtra Oranje FC",
       "goals": [
         {
-          "player": "Kamsali Akhil",
-          "team": "Reliance Foundation Young Champs"
+          "team": "Reliance Foundation Young Champs",
+          "player": "Kamsali Akhil"
         },
         {
-          "player": "Vanlalthazuala .",
-          "team": "Reliance Foundation Young Champs"
+          "team": "Reliance Foundation Young Champs",
+          "player": "Vanlalthazuala ."
         }
-      ]
+      ],
+      "round": "Zonal Group Stage",
+      "venue": "RCP, Ghansoli",
+      "status": "ft",
+      "kickoff": "2026-12-04T15:00:00+05:30",
+      "awayScore": 2,
+      "homeScore": 0
     },
     {
       "id": "aiff-77807",
@@ -4717,8 +4717,8 @@
       "goals": 4
     },
     {
-      "player": "Vanlalthazuala .",
       "team": "Reliance Foundation Young Champs",
+      "player": "Vanlalthazuala .",
       "goals": 4
     },
     {
@@ -4752,8 +4752,8 @@
       "goals": 4
     },
     {
-      "player": "Likson Rebelo",
       "team": "SESA Football Academy",
+      "player": "Likson Rebelo",
       "goals": 4
     },
     {
@@ -6087,13 +6087,18 @@
       "goals": 1
     },
     {
-      "player": "Lalmuanpuia",
       "team": "FC Goa",
+      "player": "Lalmuanpuia",
       "goals": 1
     },
     {
-      "player": "Kreepal Dhargalkar",
       "team": "SESA Football Academy",
+      "player": "Kreepal Dhargalkar",
+      "goals": 1
+    },
+    {
+      "team": "Reliance Foundation Young Champs",
+      "player": "Kamsali Akhil",
       "goals": 1
     },
     {
@@ -6102,5 +6107,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-05T04:46:26.944Z"
+  "updatedAt": "2026-12-05T04:47:51.978Z"
 }
