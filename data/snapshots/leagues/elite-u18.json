@@ -1992,8 +1992,8 @@
             },
             {
               "pos": 4,
-              "team": "Doon City Football Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
+              "team": "Real Kashmir FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -2005,8 +2005,8 @@
             },
             {
               "pos": 5,
-              "team": "Real Kashmir FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
+              "team": "Doon City Football Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -2804,11 +2804,11 @@
     },
     {
       "id": "aiff-76567",
-      "kickoff": "2026-12-06T09:30:00.000Z",
-      "home": "Vels Football Club",
       "away": "New Football Club Kerala",
+      "home": "Vels Football Club",
+      "venue": "\tCOL. DR. JEPPIAAR FOOTBALL STADIUM, CHENNAI",
       "status": "scheduled",
-      "venue": "\tCOL. DR. JEPPIAAR FOOTBALL STADIUM, CHENNAI"
+      "kickoff": "2026-12-06T09:30:00.000Z"
     }
   ],
   "scorers": [
@@ -2838,5 +2838,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-05T06:51:23.937Z"
+  "updatedAt": "2026-12-05T06:52:50.356Z"
 }
