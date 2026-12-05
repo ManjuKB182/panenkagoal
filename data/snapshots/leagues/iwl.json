@@ -11,8 +11,8 @@
           "rows": [
             {
               "pos": 1,
-              "team": "NITA FOOTBALL ACADEMY",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_LOGONFBA_1711611548.jpeg",
+              "team": "SETHU, MADURAI",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_WhatsAppImage20250812at105652AM_1754986256.jpeg",
               "played": 4,
               "won": 3,
               "drawn": 1,
@@ -24,8 +24,8 @@
             },
             {
               "pos": 2,
-              "team": "SETHU, MADURAI",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_WhatsAppImage20250812at105652AM_1754986256.jpeg",
+              "team": "NITA FOOTBALL ACADEMY",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_LOGONFBA_1711611548.jpeg",
               "played": 4,
               "won": 3,
               "drawn": 1,
@@ -50,6 +50,19 @@
             },
             {
               "pos": 4,
+              "team": "BBFS Garhwal United Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20240329WA0003_1711692243.jpg",
+              "played": 5,
+              "won": 2,
+              "drawn": 1,
+              "lost": 2,
+              "gf": 13,
+              "ga": 6,
+              "gd": 7,
+              "points": 7
+            },
+            {
+              "pos": 5,
               "team": "Gokulam Kerala FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11821-logo_small-1795593246.png",
               "played": 4,
@@ -60,19 +73,6 @@
               "ga": 4,
               "gd": 1,
               "points": 5
-            },
-            {
-              "pos": 5,
-              "team": "BBFS Garhwal United Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20240329WA0003_1711692243.jpg",
-              "played": 4,
-              "won": 1,
-              "drawn": 1,
-              "lost": 2,
-              "gf": 10,
-              "ga": 5,
-              "gd": 5,
-              "points": 4
             },
             {
               "pos": 6,
@@ -104,13 +104,13 @@
               "pos": 8,
               "team": "HOPS Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_0001_1616604252.jpg",
-              "played": 3,
+              "played": 4,
               "won": 0,
               "drawn": 0,
-              "lost": 3,
-              "gf": 1,
-              "ga": 12,
-              "gd": -11,
+              "lost": 4,
+              "gf": 2,
+              "ga": 15,
+              "gd": -13,
               "points": 0
             }
           ]
@@ -455,5 +455,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-05T15:42:01.983Z"
+  "updatedAt": "2026-12-05T15:51:07.647Z"
 }
