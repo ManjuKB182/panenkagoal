@@ -1992,19 +1992,6 @@
             },
             {
               "pos": 4,
-              "team": "Downtown Heroes Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
-              "played": 1,
-              "won": 0,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 0,
-              "ga": 3,
-              "gd": -3,
-              "points": 0
-            },
-            {
-              "pos": 5,
               "team": "Real Kashmir FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 1,
@@ -2017,9 +2004,22 @@
               "points": 0
             },
             {
-              "pos": 6,
+              "pos": 5,
               "team": "Doon City Football Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
+              "played": 1,
+              "won": 0,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 0,
+              "ga": 3,
+              "gd": -3,
+              "points": 0
+            },
+            {
+              "pos": 6,
+              "team": "Downtown Heroes Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -2661,8 +2661,10 @@
       "away": "Bravo Football",
       "home": "Reliance Foundation Young Champs",
       "venue": "RCP, GHANSOLI",
-      "status": "scheduled",
-      "kickoff": "2026-12-04T12:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-04T12:30:00.000Z",
+      "homeScore": 4,
+      "awayScore": 1
     },
     {
       "id": "aiff-76027",
@@ -2826,13 +2828,13 @@
       "goals": 13
     },
     {
-      "player": "Piyush Bhattarai",
-      "team": "The Sports School",
+      "player": "Aryan Khan Khutheibam",
+      "team": "Juba Sangha FC",
       "goals": 12
     },
     {
-      "player": "Aryan Khan Khutheibam",
-      "team": "Juba Sangha FC",
+      "player": "Piyush Bhattarai",
+      "team": "The Sports School",
       "goals": 12
     },
     {
@@ -2846,5 +2848,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-05T14:56:44.434Z"
+  "updatedAt": "2026-12-05T15:11:21.800Z"
 }
