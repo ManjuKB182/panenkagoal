@@ -763,7 +763,9 @@
       "away": "Mumbai City FC",
       "homeShort": "FCG",
       "awayShort": "MCFC",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
       "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
       "round": "Match 42"
     },
@@ -2400,5 +2402,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-04T16:27:08.240Z"
+  "updatedAt": "2026-12-05T11:31:01.944Z"
 }

@@ -4653,9 +4653,25 @@
       "kickoff": "2026-12-05T14:30:00+05:30",
       "home": "Maden Football Academy",
       "away": "United Sports Club",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "Bidhannagar MSA Ground",
-      "round": "Regional Qualifiers"
+      "round": "Regional Qualifiers",
+      "homeScore": 0,
+      "awayScore": 3,
+      "goals": [
+        {
+          "player": "Soumik Majumder",
+          "team": "United Sports Club"
+        },
+        {
+          "player": "Arijit Ghosh",
+          "team": "United Sports Club"
+        },
+        {
+          "player": "Rupchand Tudu",
+          "team": "United Sports Club"
+        }
+      ]
     },
     {
       "id": "aiff-77805",
@@ -6133,7 +6149,22 @@
       "team": "Reliance Foundation Young Champs",
       "player": "Kamsali Akhil",
       "goals": 1
+    },
+    {
+      "player": "Soumik Majumder",
+      "team": "United Sports Club",
+      "goals": 1
+    },
+    {
+      "player": "Arijit Ghosh",
+      "team": "United Sports Club",
+      "goals": 1
+    },
+    {
+      "player": "Rupchand Tudu",
+      "team": "United Sports Club",
+      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-05T11:27:13.976Z"
+  "updatedAt": "2026-12-05T11:31:16.077Z"
 }
