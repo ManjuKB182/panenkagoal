@@ -2669,8 +2669,10 @@
       "away": "Stadium Football Club",
       "home": "Muthoot Football Academy",
       "venue": "Muthoot FA Ground, Thadaparambu ,Mongam,Malappuram",
-      "status": "scheduled",
-      "kickoff": "2026-12-05T10:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-05T10:30:00.000Z",
+      "homeScore": 9,
+      "awayScore": 1
     },
     {
       "id": "aiff-76381",
@@ -2844,5 +2846,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-05T13:02:03.983Z"
+  "updatedAt": "2026-12-05T13:06:06.852Z"
 }
