@@ -59,6 +59,22 @@
             },
             {
               "pos": 4,
+              "prevPos": 5,
+              "team": "FC Goa",
+              "short": "FCG",
+              "logo": "/logos/isl/496.png",
+              "played": 7,
+              "won": 3,
+              "drawn": 2,
+              "lost": 2,
+              "gf": 10,
+              "ga": 8,
+              "gd": 2,
+              "points": 11,
+              "form": "WLWLW"
+            },
+            {
+              "pos": 5,
               "prevPos": 12,
               "team": "Punjab FC",
               "short": "PFC",
@@ -74,7 +90,7 @@
               "form": "WLDLW"
             },
             {
-              "pos": 5,
+              "pos": 6,
               "prevPos": 13,
               "team": "Sporting Club Delhi",
               "short": "SCD",
@@ -90,7 +106,7 @@
               "form": "DWWDD"
             },
             {
-              "pos": 6,
+              "pos": 7,
               "prevPos": 2,
               "team": "Chennaiyin FC",
               "short": "CFC",
@@ -104,22 +120,6 @@
               "gd": 1,
               "points": 9,
               "form": "LDWDW"
-            },
-            {
-              "pos": 7,
-              "prevPos": 5,
-              "team": "FC Goa",
-              "short": "FCG",
-              "logo": "/logos/isl/496.png",
-              "played": 6,
-              "won": 2,
-              "drawn": 2,
-              "lost": 2,
-              "gf": 8,
-              "ga": 8,
-              "gd": 0,
-              "points": 8,
-              "form": "DWLWL"
             },
             {
               "pos": 8,
@@ -191,15 +191,15 @@
               "team": "Mumbai City FC",
               "short": "MCFC",
               "logo": "/logos/isl/506.png",
-              "played": 6,
+              "played": 7,
               "won": 0,
               "drawn": 2,
-              "lost": 4,
+              "lost": 5,
               "gf": 4,
-              "ga": 10,
-              "gd": -6,
+              "ga": 12,
+              "gd": -8,
               "points": 2,
-              "form": "DDLLL"
+              "form": "DLLLL"
             },
             {
               "pos": 13,
@@ -2402,5 +2402,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-05T13:27:07.508Z"
+  "updatedAt": "2026-12-05T13:46:12.615Z"
 }
