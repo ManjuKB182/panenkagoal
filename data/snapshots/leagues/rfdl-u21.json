@@ -4641,18 +4641,46 @@
       "kickoff": "2026-12-05T10:30:00+05:30",
       "home": "Bidhannagar Municipal Sports Academy",
       "away": "Peerless Sports Club",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "Bidhannagar MSA Ground",
-      "round": "Regional Qualifiers"
+      "round": "Regional Qualifiers",
+      "homeScore": 3,
+      "awayScore": 0,
+      "goals": [
+        {
+          "player": "Swarnadip Das",
+          "team": "Bidhannagar Municipal Sports Academy"
+        },
+        {
+          "player": "Gourab Rajbanshi",
+          "team": "Bidhannagar Municipal Sports Academy"
+        },
+        {
+          "player": "Swarnadip Das",
+          "team": "Bidhannagar Municipal Sports Academy"
+        }
+      ]
     },
     {
       "id": "aiff-77806",
       "kickoff": "2026-12-05T10:30:00+05:30",
       "home": "Adamas United Sports Academy",
       "away": "Sp One Foundation",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "Barrackpore Stadium",
-      "round": "Regional Qualifiers"
+      "round": "Regional Qualifiers",
+      "homeScore": 2,
+      "awayScore": 0,
+      "goals": [
+        {
+          "player": "Nur Islam Mondal",
+          "team": "Adamas United Sports Academy"
+        },
+        {
+          "player": "Somnath Paramanick",
+          "team": "Adamas United Sports Academy"
+        }
+      ]
     }
   ],
   "scorers": [
@@ -4882,6 +4910,11 @@
       "goals": 3
     },
     {
+      "player": "Nur Islam Mondal",
+      "team": "Adamas United Sports Academy",
+      "goals": 3
+    },
+    {
       "team": "Bengaluru Football Club",
       "player": "Hrishikesh Charan Manavathi",
       "goals": 3
@@ -4904,6 +4937,11 @@
     {
       "team": "PFC Kerala",
       "player": "Shifan K M",
+      "goals": 3
+    },
+    {
+      "player": "Gourab Rajbanshi",
+      "team": "Bidhannagar Municipal Sports Academy",
       "goals": 3
     },
     {
@@ -5137,11 +5175,6 @@
       "goals": 2
     },
     {
-      "team": "Adamas United Sports Academy",
-      "player": "Nur Islam Mondal",
-      "goals": 2
-    },
-    {
       "team": "Altius International Football Academy - AIFA",
       "player": "Sayanth Tk",
       "goals": 2
@@ -5227,8 +5260,13 @@
       "goals": 2
     },
     {
+      "player": "Somnath Paramanick",
+      "team": "Adamas United Sports Academy",
+      "goals": 2
+    },
+    {
+      "player": "Swarnadip Das",
       "team": "Bidhannagar Municipal Sports Academy",
-      "player": "Gourab Rajbanshi",
       "goals": 2
     },
     {
@@ -6057,11 +6095,6 @@
       "goals": 1
     },
     {
-      "team": "Adamas United Sports Academy",
-      "player": "Somnath Paramanick",
-      "goals": 1
-    },
-    {
       "team": "Peerless Sports Club",
       "player": "Sk Anamul  Haque",
       "goals": 1
@@ -6102,5 +6135,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-05T07:23:01.368Z"
+  "updatedAt": "2026-12-05T07:31:26.058Z"
 }
