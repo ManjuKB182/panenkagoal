@@ -2687,8 +2687,10 @@
       "away": "North East United FC",
       "home": "SADAR HILLS FA",
       "venue": "BONGSHAR MINI STADIUM, KAMRUP",
-      "status": "scheduled",
-      "kickoff": "2026-12-05T06:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-05T06:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 6
     },
     {
       "id": "aiff-77871",
@@ -2838,5 +2840,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-05T09:02:31.309Z"
+  "updatedAt": "2026-12-05T09:11:55.098Z"
 }
