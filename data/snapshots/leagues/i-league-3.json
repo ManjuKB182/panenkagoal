@@ -11,8 +11,8 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Godavari FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_18696-logo_small-1782197047.jpg",
+              "team": "NEROCA FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8728-logo_small-1645794060.png",
               "played": 1,
               "won": 0,
               "drawn": 1,
@@ -24,8 +24,8 @@
             },
             {
               "pos": 2,
-              "team": "NEROCA FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_8728-logo_small-1645794060.png",
+              "team": "Godavari FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_18696-logo_small-1782197047.jpg",
               "played": 1,
               "won": 0,
               "drawn": 1,
@@ -658,6 +658,11 @@
   ],
   "scorers": [
     {
+      "player": "Ngairangbam Rakesh Singh",
+      "team": "Kickstart FC Karnataka",
+      "goals": 5
+    },
+    {
       "player": "SYED SUHAIL  PASHA ",
       "team": "Godavari FC",
       "goals": 5
@@ -668,20 +673,15 @@
       "goals": 5
     },
     {
-      "player": "Ngairangbam Rakesh Singh",
-      "team": "Kickstart FC Karnataka",
-      "goals": 5
+      "player": "Hardy Cliff Nongbri",
+      "team": "NONGKSEH SPORT & CULTURAL CLUB",
+      "goals": 4
     },
     {
       "player": "Sankalp Sandeep Kankonkar",
       "team": "Clube De Salgaocar",
       "goals": 4
-    },
-    {
-      "player": "Hardy Cliff Nongbri",
-      "team": "NONGKSEH SPORT & CULTURAL CLUB",
-      "goals": 4
     }
   ],
-  "updatedAt": "2026-12-06T07:06:57.605Z"
+  "updatedAt": "2026-12-06T07:11:11.787Z"
 }
