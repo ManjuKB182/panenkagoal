@@ -548,8 +548,10 @@
       "away": "Kickstart FC Karnataka",
       "home": "BBFS Garhwal Heroes Football Club",
       "venue": "SSA Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-06T08:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-06T08:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 2
     },
     {
       "id": "aiff-77697",
@@ -683,5 +685,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-06T11:01:56.335Z"
+  "updatedAt": "2026-12-06T11:06:14.710Z"
 }
