@@ -802,7 +802,9 @@
       "away": "Chennaiyin FC",
       "homeShort": "NEUFC",
       "awayShort": "CFC",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
       "venue": "Indira Gandhi Athletic Stadium, Guwahati",
       "round": "Match 45"
     },
@@ -2416,5 +2418,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-06T13:36:54.920Z"
+  "updatedAt": "2026-12-06T14:01:10.036Z"
 }
