@@ -2775,8 +2775,10 @@
       "away": "RKM FOOTBALL ACADEMY",
       "home": "Mohun Bagan Super Giant",
       "venue": "MOHUN BAGAN CLUB GROUND, KOLKATA",
-      "status": "scheduled",
-      "kickoff": "2026-12-06T05:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-06T05:00:00.000Z",
+      "homeScore": 4,
+      "awayScore": 2
     },
     {
       "id": "aiff-77904",
@@ -2886,5 +2888,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-06T07:26:37.430Z"
+  "updatedAt": "2026-12-06T07:41:36.671Z"
 }
