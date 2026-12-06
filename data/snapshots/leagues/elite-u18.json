@@ -1590,29 +1590,29 @@
             },
             {
               "pos": 5,
-              "team": "The Sports School",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_TSSLOGO_1721190499.png",
-              "played": 5,
+              "team": "Murugappa Youth Football Academy",
+              "logo": "https://aiff.b-cdn.net/logos/sm_19040-logo_small-1750832501.png",
+              "played": 4,
               "won": 1,
               "drawn": 0,
-              "lost": 4,
-              "gf": 7,
-              "ga": 19,
-              "gd": -12,
+              "lost": 3,
+              "gf": 5,
+              "ga": 13,
+              "gd": -8,
               "points": 3
             },
             {
               "pos": 6,
-              "team": "Murugappa Youth Football Academy",
-              "logo": "https://aiff.b-cdn.net/logos/sm_19040-logo_small-1750832501.png",
-              "played": 3,
-              "won": 0,
+              "team": "The Sports School",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_TSSLOGO_1721190499.png",
+              "played": 6,
+              "won": 1,
               "drawn": 0,
-              "lost": 3,
-              "gf": 2,
-              "ga": 11,
-              "gd": -9,
-              "points": 0
+              "lost": 5,
+              "gf": 9,
+              "ga": 22,
+              "gd": -13,
+              "points": 3
             }
           ]
         },
@@ -1992,19 +1992,6 @@
             },
             {
               "pos": 4,
-              "team": "Downtown Heroes Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
-              "played": 1,
-              "won": 0,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 0,
-              "ga": 3,
-              "gd": -3,
-              "points": 0
-            },
-            {
-              "pos": 5,
               "team": "Real Kashmir FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 1,
@@ -2017,9 +2004,22 @@
               "points": 0
             },
             {
-              "pos": 6,
+              "pos": 5,
               "team": "Doon City Football Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
+              "played": 1,
+              "won": 0,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 0,
+              "ga": 3,
+              "gd": -3,
+              "points": 0
+            },
+            {
+              "pos": 6,
+              "team": "Downtown Heroes Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -2906,5 +2906,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-06T13:27:02.301Z"
+  "updatedAt": "2026-12-06T13:31:14.979Z"
 }
