@@ -1400,26 +1400,26 @@
               "pos": 3,
               "team": "Sudeva Delhi FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11400-logo_small-1635259548.png",
-              "played": 4,
-              "won": 2,
+              "played": 5,
+              "won": 3,
               "drawn": 0,
               "lost": 2,
-              "gf": 6,
-              "ga": 4,
-              "gd": 2,
-              "points": 6
+              "gf": 11,
+              "ga": 5,
+              "gd": 6,
+              "points": 9
             },
             {
               "pos": 4,
               "team": "Rajasthan United Football Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_13472-logo_small-1795593406.png",
-              "played": 4,
+              "played": 5,
               "won": 1,
               "drawn": 0,
-              "lost": 3,
-              "gf": 2,
-              "ga": 8,
-              "gd": -6,
+              "lost": 4,
+              "gf": 3,
+              "ga": 13,
+              "gd": -10,
               "points": 3
             },
             {
@@ -1802,17 +1802,30 @@
               "pos": 2,
               "team": "East Bengal FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_EastBengalFClogowebp1_1680264050.png",
-              "played": 1,
+              "played": 2,
               "won": 1,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 0,
-              "gf": 4,
-              "ga": 0,
+              "gf": 7,
+              "ga": 3,
               "gd": 4,
-              "points": 3
+              "points": 4
             },
             {
               "pos": 3,
+              "team": "AIFF FIFA Talent Academy, Odisha",
+              "logo": "https://aiff.b-cdn.net/logos/sm_19686-logo_small-1728900749.png",
+              "played": 1,
+              "won": 0,
+              "drawn": 1,
+              "lost": 0,
+              "gf": 3,
+              "ga": 3,
+              "gd": 0,
+              "points": 1
+            },
+            {
+              "pos": 4,
               "team": "Manbazar Vivekananda Sports Academy",
               "logo": "https://aiff.b-cdn.net/logos/sm_20987-logo_small-1750697135.png",
               "played": 2,
@@ -1825,7 +1838,7 @@
               "points": 1
             },
             {
-              "pos": 4,
+              "pos": 5,
               "team": "FAO ACADEMY",
               "logo": "https://aiff.b-cdn.net/logos/12397-Slogo-1576385888.jpeg",
               "played": 2,
@@ -1838,7 +1851,7 @@
               "points": 1
             },
             {
-              "pos": 5,
+              "pos": 6,
               "team": "RKM FOOTBALL ACADEMY",
               "logo": "https://aiff.b-cdn.net/uploads/sm_RKMFA_1675477867.jpeg",
               "played": 1,
@@ -1848,19 +1861,6 @@
               "gf": 2,
               "ga": 4,
               "gd": -2,
-              "points": 0
-            },
-            {
-              "pos": 6,
-              "team": "AIFF FIFA Talent Academy, Odisha",
-              "logo": "https://aiff.b-cdn.net/logos/sm_19686-logo_small-1728900749.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
               "points": 0
             }
           ]
@@ -2894,5 +2894,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-06T10:31:54.281Z"
+  "updatedAt": "2026-12-06T10:41:11.230Z"
 }
