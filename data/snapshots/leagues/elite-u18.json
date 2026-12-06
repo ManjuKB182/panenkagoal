@@ -2815,8 +2815,10 @@
       "away": "Zinc Football Academy",
       "home": "Premier Sporting Football Academy",
       "venue": "MOHAN KUMAR MANGALAM, JHAWAR",
-      "status": "scheduled",
-      "kickoff": "2026-12-06T09:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-06T09:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 1
     },
     {
       "id": "aiff-76026",
@@ -2831,8 +2833,10 @@
       "away": "New Football Club Kerala",
       "home": "Vels Football Club",
       "venue": "\tCOL. DR. JEPPIAAR FOOTBALL STADIUM, CHENNAI",
-      "status": "scheduled",
-      "kickoff": "2026-12-06T09:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-06T09:30:00.000Z",
+      "homeScore": 8,
+      "awayScore": 0
     },
     {
       "id": "aiff-75968",
@@ -2885,20 +2889,20 @@
       "goals": 13
     },
     {
-      "player": "Piyush Bhattarai",
-      "team": "The Sports School",
-      "goals": 12
-    },
-    {
       "player": "Oinam Borish Singh",
       "team": "Vels Football Club",
       "goals": 12
     },
     {
-      "player": "SHOURYAJEET PATIL",
-      "team": "Pune Krida Prabhodhini Academy",
+      "player": "Piyush Bhattarai",
+      "team": "The Sports School",
+      "goals": 12
+    },
+    {
+      "player": "TAKHELLAMBAM NEWTON MEITEI",
+      "team": "Football Club Mangalore",
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-06T12:01:14.760Z"
+  "updatedAt": "2026-12-06T12:02:04.697Z"
 }
