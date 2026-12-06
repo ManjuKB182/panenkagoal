@@ -1787,6 +1787,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Mohun Bagan Super Giant",
+              "logo": "https://aiff.b-cdn.net/logos/sm_14303-logo_small-1688391074.png",
+              "played": 2,
+              "won": 2,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 7,
+              "ga": 2,
+              "gd": 5,
+              "points": 6
+            },
+            {
+              "pos": 2,
               "team": "East Bengal FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_EastBengalFClogowebp1_1680264050.png",
               "played": 1,
@@ -1796,19 +1809,6 @@
               "gf": 4,
               "ga": 0,
               "gd": 4,
-              "points": 3
-            },
-            {
-              "pos": 2,
-              "team": "Mohun Bagan Super Giant",
-              "logo": "https://aiff.b-cdn.net/logos/sm_14303-logo_small-1688391074.png",
-              "played": 1,
-              "won": 1,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 3,
-              "ga": 0,
-              "gd": 3,
               "points": 3
             },
             {
@@ -1839,21 +1839,21 @@
             },
             {
               "pos": 5,
-              "team": "AIFF FIFA Talent Academy, Odisha",
-              "logo": "https://aiff.b-cdn.net/logos/sm_19686-logo_small-1728900749.png",
-              "played": 0,
+              "team": "RKM FOOTBALL ACADEMY",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_RKMFA_1675477867.jpeg",
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "lost": 1,
+              "gf": 2,
+              "ga": 4,
+              "gd": -2,
               "points": 0
             },
             {
               "pos": 6,
-              "team": "RKM FOOTBALL ACADEMY",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_RKMFA_1675477867.jpeg",
+              "team": "AIFF FIFA Talent Academy, Odisha",
+              "logo": "https://aiff.b-cdn.net/logos/sm_19686-logo_small-1728900749.png",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -1992,19 +1992,6 @@
             },
             {
               "pos": 4,
-              "team": "Downtown Heroes Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
-              "played": 1,
-              "won": 0,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 0,
-              "ga": 3,
-              "gd": -3,
-              "points": 0
-            },
-            {
-              "pos": 5,
               "team": "Real Kashmir FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 1,
@@ -2017,9 +2004,22 @@
               "points": 0
             },
             {
-              "pos": 6,
+              "pos": 5,
               "team": "Doon City Football Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
+              "played": 1,
+              "won": 0,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 0,
+              "ga": 3,
+              "gd": -3,
+              "points": 0
+            },
+            {
+              "pos": 6,
+              "team": "Downtown Heroes Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -2864,25 +2864,25 @@
       "goals": 13
     },
     {
-      "player": "Piyush Bhattarai",
-      "team": "The Sports School",
-      "goals": 12
-    },
-    {
       "player": "Aryan Khan Khutheibam",
       "team": "Juba Sangha FC",
       "goals": 12
     },
     {
-      "player": "SHOURYAJEET PATIL",
-      "team": "Pune Krida Prabhodhini Academy",
-      "goals": 10
+      "player": "Piyush Bhattarai",
+      "team": "The Sports School",
+      "goals": 12
     },
     {
       "player": "TAKHELLAMBAM NEWTON MEITEI",
       "team": "Football Club Mangalore",
       "goals": 10
+    },
+    {
+      "player": "SHOURYAJEET PATIL",
+      "team": "Pune Krida Prabhodhini Academy",
+      "goals": 10
     }
   ],
-  "updatedAt": "2026-12-06T06:52:06.497Z"
+  "updatedAt": "2026-12-06T07:06:09.044Z"
 }
