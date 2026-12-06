@@ -1,5 +1,6 @@
 {
   "slug": "isl",
+  "seasonLabel": "Indian Super League, 2026-27",
   "season": "2026-27",
   "stages": [
     {
@@ -9,2412 +10,2411 @@
           "name": "",
           "rows": [
             {
+              "pos": 1,
+              "prevPos": 8,
+              "team": "Mohun Bagan Super Giant",
+              "short": "MBSG",
+              "logo": "/logos/isl/1874.png",
+              "played": 8,
+              "won": 6,
+              "drawn": 1,
+              "lost": 1,
+              "gf": 13,
               "ga": 8,
               "gd": 5,
-              "gf": 13,
-              "pos": 1,
-              "won": 6,
-              "form": "WWWWD",
-              "logo": "/logos/isl/1874.png",
-              "lost": 1,
-              "team": "Mohun Bagan Super Giant",
-              "drawn": 1,
-              "short": "MBSG",
-              "played": 8,
               "points": 19,
-              "prevPos": 8
+              "form": "WWWWD"
             },
             {
+              "pos": 2,
+              "prevPos": 1,
+              "team": "Bengaluru FC",
+              "short": "BFC",
+              "logo": "/logos/isl/656.png",
+              "played": 6,
+              "won": 5,
+              "drawn": 1,
+              "lost": 0,
+              "gf": 12,
               "ga": 5,
               "gd": 7,
-              "gf": 12,
-              "pos": 2,
-              "won": 5,
-              "form": "WDWWW",
-              "logo": "/logos/isl/656.png",
-              "lost": 0,
-              "team": "Bengaluru FC",
-              "drawn": 1,
-              "short": "BFC",
-              "played": 6,
               "points": 16,
-              "prevPos": 1
+              "form": "WDWWW"
             },
             {
+              "pos": 3,
+              "prevPos": 10,
+              "team": "NorthEast United FC",
+              "short": "NEUFC",
+              "logo": "/logos/isl/504.png",
+              "played": 8,
+              "won": 4,
+              "drawn": 3,
+              "lost": 1,
+              "gf": 12,
               "ga": 4,
               "gd": 8,
-              "gf": 12,
-              "pos": 3,
-              "won": 4,
-              "form": "DWLDW",
-              "logo": "/logos/isl/504.png",
-              "lost": 1,
-              "team": "NorthEast United FC",
-              "drawn": 3,
-              "short": "NEUFC",
-              "played": 8,
               "points": 15,
-              "prevPos": 10
+              "form": "DWLDW"
             },
             {
+              "pos": 4,
+              "prevPos": 7,
+              "team": "Kerala Blasters FC",
+              "short": "KBFC",
+              "logo": "/logos/isl/498.png",
+              "played": 6,
+              "won": 3,
+              "drawn": 2,
+              "lost": 1,
+              "gf": 10,
               "ga": 7,
               "gd": 3,
-              "gf": 10,
-              "pos": 4,
-              "won": 3,
-              "form": "LDDWW",
-              "logo": "/logos/isl/498.png",
-              "lost": 1,
-              "team": "Kerala Blasters FC",
-              "drawn": 2,
-              "short": "KBFC",
-              "played": 6,
               "points": 11,
-              "prevPos": 7
+              "form": "LDDWW"
             },
             {
+              "pos": 5,
+              "prevPos": 5,
+              "team": "FC Goa",
+              "short": "FCG",
+              "logo": "/logos/isl/496.png",
+              "played": 7,
+              "won": 3,
+              "drawn": 2,
+              "lost": 2,
+              "gf": 10,
               "ga": 8,
               "gd": 2,
-              "gf": 10,
-              "pos": 5,
-              "won": 3,
-              "form": "WLWLW",
-              "logo": "/logos/isl/496.png",
-              "lost": 2,
-              "team": "FC Goa",
-              "drawn": 2,
-              "short": "FCG",
-              "played": 7,
               "points": 11,
-              "prevPos": 5
+              "form": "WLWLW"
             },
             {
+              "pos": 6,
+              "prevPos": 12,
+              "team": "Punjab FC",
+              "short": "PFC",
+              "logo": "/logos/isl/1252.png",
+              "played": 7,
+              "won": 3,
+              "drawn": 2,
+              "lost": 2,
+              "gf": 9,
               "ga": 10,
               "gd": -1,
-              "gf": 9,
-              "pos": 6,
-              "won": 3,
-              "form": "WLDLW",
-              "logo": "/logos/isl/1252.png",
-              "lost": 2,
-              "team": "Punjab FC",
-              "drawn": 2,
-              "short": "PFC",
-              "played": 7,
               "points": 11,
-              "prevPos": 12
+              "form": "WLDLW"
             },
             {
+              "pos": 7,
+              "prevPos": 13,
+              "team": "Sporting Club Delhi",
+              "short": "SCD",
+              "logo": "/logos/isl/3234.png",
+              "played": 7,
+              "won": 2,
+              "drawn": 3,
+              "lost": 2,
+              "gf": 13,
               "ga": 11,
               "gd": 2,
-              "gf": 13,
-              "pos": 7,
-              "won": 2,
-              "form": "DWWDD",
-              "logo": "/logos/isl/3234.png",
-              "lost": 2,
-              "team": "Sporting Club Delhi",
-              "drawn": 3,
-              "short": "SCD",
-              "played": 7,
               "points": 9,
-              "prevPos": 13
+              "form": "DWWDD"
             },
             {
+              "pos": 8,
+              "prevPos": 2,
+              "team": "Chennaiyin FC",
+              "short": "CFC",
+              "logo": "/logos/isl/505.png",
+              "played": 7,
+              "won": 2,
+              "drawn": 3,
+              "lost": 2,
+              "gf": 9,
               "ga": 8,
               "gd": 1,
-              "gf": 9,
-              "pos": 8,
-              "won": 2,
-              "form": "LDWDW",
-              "logo": "/logos/isl/505.png",
-              "lost": 2,
-              "team": "Chennaiyin FC",
-              "drawn": 3,
-              "short": "CFC",
-              "played": 7,
               "points": 9,
-              "prevPos": 2
+              "form": "LDWDW"
             },
             {
+              "pos": 9,
+              "prevPos": 4,
+              "team": "East Bengal FC",
+              "short": "EBFC",
+              "logo": "/logos/isl/1102.png",
+              "played": 6,
+              "won": 2,
+              "drawn": 1,
+              "lost": 3,
+              "gf": 14,
               "ga": 10,
               "gd": 4,
-              "gf": 14,
-              "pos": 9,
-              "won": 2,
-              "form": "WLDLL",
-              "logo": "/logos/isl/1102.png",
-              "lost": 3,
-              "team": "East Bengal FC",
-              "drawn": 1,
-              "short": "EBFC",
-              "played": 6,
               "points": 7,
-              "prevPos": 4
+              "form": "WLDLL"
             },
             {
+              "pos": 10,
+              "prevPos": 3,
+              "team": "Churchill Brothers SC",
+              "short": "CBSC",
+              "logo": "/logos/isl/1101.png",
+              "played": 7,
+              "won": 2,
+              "drawn": 0,
+              "lost": 5,
+              "gf": 7,
               "ga": 16,
               "gd": -9,
-              "gf": 7,
-              "pos": 10,
-              "won": 2,
-              "form": "LLLWL",
-              "logo": "/logos/isl/1101.png",
-              "lost": 5,
-              "team": "Churchill Brothers SC",
-              "drawn": 0,
-              "short": "CBSC",
-              "played": 7,
               "points": 6,
-              "prevPos": 3
+              "form": "LLLWL"
             },
             {
+              "pos": 11,
+              "prevPos": 11,
+              "team": "Odisha FC",
+              "short": "OFC",
+              "logo": "/logos/isl/1499.png",
+              "played": 5,
+              "won": 0,
+              "drawn": 2,
+              "lost": 3,
+              "gf": 5,
               "ga": 8,
               "gd": -3,
-              "gf": 5,
-              "pos": 11,
-              "won": 0,
-              "form": "LDDLL",
-              "logo": "/logos/isl/1499.png",
-              "lost": 3,
-              "team": "Odisha FC",
-              "drawn": 2,
-              "short": "OFC",
-              "played": 5,
               "points": 2,
-              "prevPos": 11
+              "form": "LDDLL"
             },
             {
+              "pos": 12,
+              "prevPos": 9,
+              "team": "Mumbai City FC",
+              "short": "MCFC",
+              "logo": "/logos/isl/506.png",
+              "played": 7,
+              "won": 0,
+              "drawn": 2,
+              "lost": 5,
+              "gf": 4,
               "ga": 12,
               "gd": -8,
-              "gf": 4,
-              "pos": 12,
-              "won": 0,
-              "form": "DLLLL",
-              "logo": "/logos/isl/506.png",
-              "lost": 5,
-              "team": "Mumbai City FC",
-              "drawn": 2,
-              "short": "MCFC",
-              "played": 7,
               "points": 2,
-              "prevPos": 9
+              "form": "DLLLL"
             },
             {
+              "pos": 13,
+              "prevPos": 6,
+              "team": "Inter Kashi",
+              "short": "KSHI",
+              "logo": "/logos/isl/2354.png",
+              "played": 7,
+              "won": 0,
+              "drawn": 2,
+              "lost": 5,
+              "gf": 5,
               "ga": 16,
               "gd": -11,
-              "gf": 5,
-              "pos": 13,
-              "won": 0,
-              "form": "LLLLD",
-              "logo": "/logos/isl/2354.png",
-              "lost": 5,
-              "team": "Inter Kashi",
-              "drawn": 2,
-              "short": "KSHI",
-              "played": 7,
               "points": 2,
-              "prevPos": 6
+              "form": "LLLLD"
             }
           ]
         }
       ]
     }
   ],
-  "scorers": [
-    {
-      "team": "Bengaluru FC",
-      "goals": 6,
-      "player": "Borja Martinez Giner"
-    },
-    {
-      "team": "Punjab FC",
-      "goals": 5,
-      "player": "Raphael Eric Messi Bouli"
-    },
-    {
-      "team": "East Bengal FC",
-      "goals": 4,
-      "player": "Ake Arnaud Loba"
-    },
-    {
-      "team": "Churchill Brothers SC",
-      "goals": 4,
-      "player": "Sebastian Gutierrez Atehortua"
-    },
-    {
-      "team": "FC Goa",
-      "goals": 4,
-      "player": "Christian Borrego Isabel"
-    },
-    {
-      "team": "NorthEast United FC",
-      "goals": 4,
-      "player": "Alaeddine Ajaraie"
-    },
-    {
-      "team": "Sporting Club Delhi",
-      "goals": 3,
-      "player": "Carlos Manuel dos Santos Fortes"
-    },
-    {
-      "team": "East Bengal FC",
-      "goals": 3,
-      "player": "Daniel Ramirez Fernandez"
-    },
-    {
-      "team": "Chennaiyin FC",
-      "goals": 3,
-      "player": "Brison Deuben Fernandes"
-    },
-    {
-      "team": "FC Goa",
-      "goals": 3,
-      "player": "Muhammed Nemil Valiyattil"
-    },
-    {
-      "team": "Sporting Club Delhi",
-      "goals": 3,
-      "player": "Juan Sebastian Pena Bermudez"
-    },
-    {
-      "team": "Chennaiyin FC",
-      "goals": 3,
-      "player": "Irfan Yadwad"
-    },
-    {
-      "team": "Mohun Bagan Super Giant",
-      "goals": 3,
-      "player": "Lee Harry Erwin"
-    },
-    {
-      "team": "Mohun Bagan Super Giant",
-      "goals": 3,
-      "player": "Dejan Drazic"
-    },
-    {
-      "team": "NorthEast United FC",
-      "goals": 3,
-      "player": "Antonio Moyano"
-    },
-    {
-      "team": "East Bengal FC",
-      "goals": 2,
-      "player": "Edmund Lalrindika"
-    },
-    {
-      "team": "Mohun Bagan Super Giant",
-      "goals": 2,
-      "player": "Jamie MacLaren"
-    },
-    {
-      "team": "Odisha FC",
-      "goals": 2,
-      "player": "Everton Nascimento de Mendonça"
-    },
-    {
-      "team": "FC Goa",
-      "goals": 2,
-      "player": "Francisco Feuillassier Abalo"
-    },
-    {
-      "team": "East Bengal FC",
-      "goals": 2,
-      "player": "Bipin Singh Thounaojam"
-    },
-    {
-      "team": "Bengaluru FC",
-      "goals": 2,
-      "player": "Ryan Dale Williams"
-    },
-    {
-      "team": "Punjab FC",
-      "goals": 2,
-      "player": "Alfred Planas Moya"
-    },
-    {
-      "team": "Sporting Club Delhi",
-      "goals": 2,
-      "player": "Rodrigo Araujo da Silva Filho"
-    },
-    {
-      "team": "NorthEast United FC",
-      "goals": 2,
-      "player": "Jithin Madathil Subran"
-    },
-    {
-      "team": "NorthEast United FC",
-      "goals": 2,
-      "player": "Ethyan Jesus Gonzalez Morales"
-    },
-    {
-      "team": "NorthEast United FC",
-      "goals": 1,
-      "player": "Aman CK"
-    },
-    {
-      "team": "Mohun Bagan Super Giant",
-      "goals": 1,
-      "player": "Miguel Figueira Damasceno"
-    },
-    {
-      "team": "Kerala Blasters FC",
-      "goals": 1,
-      "player": "Amey Ganesh Ranawade"
-    },
-    {
-      "team": "Sporting Club Delhi",
-      "goals": 1,
-      "player": "Akshat Mehra"
-    },
-    {
-      "team": "Bengaluru FC",
-      "goals": 1,
-      "player": "Vinith Venkatesh"
-    },
-    {
-      "team": "Mumbai City FC",
-      "goals": 1,
-      "player": "Leandro Gaston Otormin Fumero"
-    },
-    {
-      "team": "Churchill Brothers SC",
-      "goals": 1,
-      "player": "Trijoy Savio Dias"
-    },
-    {
-      "team": "East Bengal FC",
-      "goals": 1,
-      "player": "Lukasz Zwolinski"
-    },
-    {
-      "team": "Bengaluru FC",
-      "goals": 1,
-      "player": "Mihailo Perovic"
-    },
-    {
-      "team": "Kerala Blasters FC",
-      "goals": 1,
-      "player": "Andre Jay Green"
-    },
-    {
-      "team": "Kerala Blasters FC",
-      "goals": 1,
-      "player": "Vibin Mohanan"
-    },
-    {
-      "team": "Kerala Blasters FC",
-      "goals": 1,
-      "player": "Momo Yansane"
-    },
-    {
-      "team": "Churchill Brothers SC",
-      "goals": 1,
-      "player": "Gaurav Bora"
-    },
-    {
-      "team": "Kerala Blasters FC",
-      "goals": 1,
-      "player": "Nebojsa Kosovic"
-    },
-    {
-      "team": "Odisha FC",
-      "goals": 1,
-      "player": "Mahmoud Eid"
-    },
-    {
-      "team": "Chennaiyin FC",
-      "goals": 1,
-      "player": "Ramon de Andrade Souza"
-    },
-    {
-      "team": "Kerala Blasters FC",
-      "goals": 1,
-      "player": "Freddy Lallawmawma"
-    },
-    {
-      "team": "Odisha FC",
-      "goals": 1,
-      "player": "Moirangthem Thoiba Singh"
-    },
-    {
-      "team": "East Bengal FC",
-      "goals": 1,
-      "player": "Vishnu Puthiya Valappill"
-    },
-    {
-      "team": "East Bengal FC",
-      "goals": 1,
-      "player": "David Lalhlansanga"
-    },
-    {
-      "team": "Punjab FC",
-      "goals": 1,
-      "player": "Konsam Sanathoi Singh"
-    },
-    {
-      "team": "Sporting Club Delhi",
-      "goals": 1,
-      "player": "Ashutosh Mehta"
-    },
-    {
-      "team": "Bengaluru FC",
-      "goals": 1,
-      "player": "Soham Varshneya"
-    },
-    {
-      "team": "Inter Kashi",
-      "goals": 1,
-      "player": "Sumeet Passi"
-    },
-    {
-      "team": "Bengaluru FC",
-      "goals": 1,
-      "player": "Menno Robert Maria Koch"
-    },
-    {
-      "team": "Chennaiyin FC",
-      "goals": 1,
-      "player": "Emmanuel Imanishimwe"
-    },
-    {
-      "team": "Punjab FC",
-      "goals": 1,
-      "player": "Gurkirat Singh"
-    },
-    {
-      "team": "Mumbai City FC",
-      "goals": 1,
-      "player": "Muhammed Ajsal"
-    },
-    {
-      "team": "Inter Kashi",
-      "goals": 1,
-      "player": "Huidrom Thoi Singh"
-    },
-    {
-      "team": "Sporting Club Delhi",
-      "goals": 1,
-      "player": "Mohammed Aimen"
-    },
-    {
-      "team": "Mumbai City FC",
-      "goals": 1,
-      "player": "Zothanpuia"
-    },
-    {
-      "team": "FC Goa",
-      "goals": 1,
-      "player": "Alexander Vallejo Minguez"
-    },
-    {
-      "team": "Mumbai City FC",
-      "goals": 1,
-      "player": "Sergio Llamas Pardo"
-    },
-    {
-      "team": "Inter Kashi",
-      "goals": 1,
-      "player": "Jitendra Singh"
-    },
-    {
-      "team": "Sporting Club Delhi",
-      "goals": 1,
-      "player": "Lalrinliana Hnamte"
-    },
-    {
-      "team": "Mohun Bagan Super Giant",
-      "goals": 1,
-      "player": "Liston Colaco"
-    },
-    {
-      "team": "Mohun Bagan Super Giant",
-      "goals": 1,
-      "player": "Lallianzuala Chhangte"
-    },
-    {
-      "team": "Mohun Bagan Super Giant",
-      "goals": 1,
-      "player": "Manvir Singh"
-    },
-    {
-      "team": "Mohun Bagan Super Giant",
-      "goals": 1,
-      "player": "Anirudh Thapa"
-    }
-  ],
   "fixtures": [
     {
       "id": "isl-194634",
-      "away": "Sporting Club Delhi",
-      "home": "Bengaluru FC",
-      "round": "Match 1",
-      "venue": "Sree Kanteerava Stadium, Bengaluru",
-      "status": "ft",
       "kickoff": "2026-10-10T17:00+05:30",
-      "awayScore": 2,
+      "home": "Bengaluru FC",
+      "away": "Sporting Club Delhi",
+      "homeShort": "BFC",
       "awayShort": "SCD",
       "homeScore": 3,
-      "homeShort": "BFC"
+      "awayScore": 2,
+      "status": "ft",
+      "venue": "Sree Kanteerava Stadium, Bengaluru",
+      "round": "Match 1"
     },
     {
       "id": "isl-194635",
-      "away": "Chennaiyin FC",
-      "home": "FC Goa",
-      "round": "Match 2",
-      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
-      "status": "ft",
       "kickoff": "2026-10-10T19:30+05:30",
-      "awayScore": 1,
+      "home": "FC Goa",
+      "away": "Chennaiyin FC",
+      "homeShort": "FCG",
       "awayShort": "CFC",
       "homeScore": 1,
-      "homeShort": "FCG"
+      "awayScore": 1,
+      "status": "ft",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
+      "round": "Match 2"
     },
     {
       "id": "isl-194636",
-      "away": "Kerala Blasters FC",
-      "home": "Inter Kashi",
-      "round": "Match 3",
-      "venue": "Shree Shivchhatrapati Sports Complex, Pune",
-      "status": "ft",
       "kickoff": "2026-10-11T17:00+05:30",
-      "awayScore": 2,
+      "home": "Inter Kashi",
+      "away": "Kerala Blasters FC",
+      "homeShort": "KSHI",
       "awayShort": "KBFC",
       "homeScore": 0,
-      "homeShort": "KSHI"
+      "awayScore": 2,
+      "status": "ft",
+      "venue": "Shree Shivchhatrapati Sports Complex, Pune",
+      "round": "Match 3"
     },
     {
       "id": "isl-194637",
-      "away": "Mumbai City FC",
-      "home": "Churchill Brothers SC",
-      "round": "Match 4",
-      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
-      "status": "ft",
       "kickoff": "2026-10-11T19:30+05:30",
-      "awayScore": 1,
+      "home": "Churchill Brothers SC",
+      "away": "Mumbai City FC",
+      "homeShort": "CBSC",
       "awayShort": "MCFC",
       "homeScore": 2,
-      "homeShort": "CBSC"
+      "awayScore": 1,
+      "status": "ft",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
+      "round": "Match 4"
     },
     {
       "id": "isl-194638",
-      "away": "Mohun Bagan Super Giant",
-      "home": "NorthEast United FC",
-      "round": "Match 5",
-      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
-      "status": "ft",
       "kickoff": "2026-10-12T19:30+05:30",
-      "awayScore": 0,
+      "home": "NorthEast United FC",
+      "away": "Mohun Bagan Super Giant",
+      "homeShort": "NEUFC",
       "awayShort": "MBSG",
       "homeScore": 1,
-      "homeShort": "NEUFC"
+      "awayScore": 0,
+      "status": "ft",
+      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
+      "round": "Match 5"
     },
     {
       "id": "isl-194639",
-      "away": "Odisha FC",
-      "home": "Punjab FC",
-      "round": "Match 6",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "ft",
       "kickoff": "2026-10-14T19:30+05:30",
-      "awayScore": 1,
+      "home": "Punjab FC",
+      "away": "Odisha FC",
+      "homeShort": "PFC",
       "awayShort": "OFC",
       "homeScore": 2,
-      "homeShort": "PFC"
+      "awayScore": 1,
+      "status": "ft",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 6"
     },
     {
       "id": "isl-194640",
-      "away": "Mohun Bagan Super Giant",
-      "home": "Sporting Club Delhi",
-      "round": "Match 7",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "ft",
       "kickoff": "2026-10-16T19:30+05:30",
-      "awayScore": 2,
+      "home": "Sporting Club Delhi",
+      "away": "Mohun Bagan Super Giant",
+      "homeShort": "SCD",
       "awayShort": "MBSG",
       "homeScore": 1,
-      "homeShort": "SCD"
+      "awayScore": 2,
+      "status": "ft",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 7"
     },
     {
       "id": "isl-194641",
-      "away": "Odisha FC",
-      "home": "Inter Kashi",
-      "round": "Match 8",
-      "venue": "Shree Shivchhatrapati Sports Complex, Pune",
-      "status": "ft",
       "kickoff": "2026-10-17T17:00+05:30",
-      "awayScore": 1,
+      "home": "Inter Kashi",
+      "away": "Odisha FC",
+      "homeShort": "KSHI",
       "awayShort": "OFC",
       "homeScore": 1,
-      "homeShort": "KSHI"
+      "awayScore": 1,
+      "status": "ft",
+      "venue": "Shree Shivchhatrapati Sports Complex, Pune",
+      "round": "Match 8"
     },
     {
       "id": "isl-194642",
-      "away": "Chennaiyin FC",
-      "home": "Bengaluru FC",
-      "round": "Match 9",
-      "venue": "Sree Kanteerava Stadium, Bengaluru",
-      "status": "ft",
       "kickoff": "2026-10-17T19:30+05:30",
-      "awayScore": 0,
+      "home": "Bengaluru FC",
+      "away": "Chennaiyin FC",
+      "homeShort": "BFC",
       "awayShort": "CFC",
       "homeScore": 2,
-      "homeShort": "BFC"
+      "awayScore": 0,
+      "status": "ft",
+      "venue": "Sree Kanteerava Stadium, Bengaluru",
+      "round": "Match 9"
     },
     {
       "id": "isl-194643",
-      "away": "East Bengal FC",
-      "home": "Churchill Brothers SC",
-      "round": "Match 10",
-      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
-      "status": "ft",
       "kickoff": "2026-10-18T17:00+05:30",
-      "awayScore": 4,
+      "home": "Churchill Brothers SC",
+      "away": "East Bengal FC",
+      "homeShort": "CBSC",
       "awayShort": "EBFC",
       "homeScore": 0,
-      "homeShort": "CBSC"
+      "awayScore": 4,
+      "status": "ft",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
+      "round": "Match 10"
     },
     {
       "id": "isl-194644",
-      "away": "Kerala Blasters FC",
-      "home": "NorthEast United FC",
-      "round": "Match 11",
-      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
-      "status": "ft",
       "kickoff": "2026-10-18T19:30+05:30",
-      "awayScore": 1,
+      "home": "NorthEast United FC",
+      "away": "Kerala Blasters FC",
+      "homeShort": "NEUFC",
       "awayShort": "KBFC",
       "homeScore": 4,
-      "homeShort": "NEUFC"
+      "awayScore": 1,
+      "status": "ft",
+      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
+      "round": "Match 11"
     },
     {
       "id": "isl-194645",
-      "away": "Mumbai City FC",
-      "home": "Punjab FC",
-      "round": "Match 12",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "ft",
       "kickoff": "2026-10-19T19:30+05:30",
-      "awayScore": 1,
+      "home": "Punjab FC",
+      "away": "Mumbai City FC",
+      "homeShort": "PFC",
       "awayShort": "MCFC",
       "homeScore": 1,
-      "homeShort": "PFC"
+      "awayScore": 1,
+      "status": "ft",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 12"
     },
     {
       "id": "isl-194646",
-      "away": "East Bengal FC",
-      "home": "Inter Kashi",
-      "round": "Match 13",
-      "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
-      "status": "ft",
       "kickoff": "2026-10-23T17:00+05:30",
-      "awayScore": 5,
+      "home": "Inter Kashi",
+      "away": "East Bengal FC",
+      "homeShort": "KSHI",
       "awayShort": "EBFC",
       "homeScore": 1,
-      "homeShort": "KSHI"
+      "awayScore": 5,
+      "status": "ft",
+      "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
+      "round": "Match 13"
     },
     {
       "id": "isl-194647",
-      "away": "NorthEast United FC",
-      "home": "Odisha FC",
-      "round": "Match 14",
-      "venue": "Kalinga Stadium, Bhubaneswar",
-      "status": "ft",
       "kickoff": "2026-10-24T19:30+05:30",
-      "awayScore": 0,
+      "home": "Odisha FC",
+      "away": "NorthEast United FC",
+      "homeShort": "OFC",
       "awayShort": "NEUFC",
       "homeScore": 0,
-      "homeShort": "OFC"
+      "awayScore": 0,
+      "status": "ft",
+      "venue": "Kalinga Stadium, Bhubaneswar",
+      "round": "Match 14"
     },
     {
       "id": "isl-194648",
-      "away": "Punjab FC",
-      "home": "Churchill Brothers SC",
-      "round": "Match 15",
-      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
-      "status": "ft",
       "kickoff": "2026-10-25T17:00+05:30",
-      "awayScore": 3,
+      "home": "Churchill Brothers SC",
+      "away": "Punjab FC",
+      "homeShort": "CBSC",
       "awayShort": "PFC",
       "homeScore": 2,
-      "homeShort": "CBSC"
+      "awayScore": 3,
+      "status": "ft",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
+      "round": "Match 15"
     },
     {
       "id": "isl-194649",
-      "away": "Mumbai City FC",
-      "home": "Kerala Blasters FC",
-      "round": "Match 16",
-      "venue": "Jawaharlal Nehru Stadium, Kochi",
-      "status": "ft",
       "kickoff": "2026-10-25T19:30+05:30",
-      "awayScore": 0,
+      "home": "Kerala Blasters FC",
+      "away": "Mumbai City FC",
+      "homeShort": "KBFC",
       "awayShort": "MCFC",
       "homeScore": 0,
-      "homeShort": "KBFC"
+      "awayScore": 0,
+      "status": "ft",
+      "venue": "Jawaharlal Nehru Stadium, Kochi",
+      "round": "Match 16"
     },
     {
       "id": "isl-194650",
-      "away": "Chennaiyin FC",
-      "home": "Mohun Bagan Super Giant",
-      "round": "Match 17",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "ft",
       "kickoff": "2026-10-26T19:30+05:30",
-      "awayScore": 0,
+      "home": "Mohun Bagan Super Giant",
+      "away": "Chennaiyin FC",
+      "homeShort": "MBSG",
       "awayShort": "CFC",
       "homeScore": 1,
-      "homeShort": "MBSG"
+      "awayScore": 0,
+      "status": "ft",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 17"
     },
     {
       "id": "isl-194651",
-      "away": "Sporting Club Delhi",
-      "home": "FC Goa",
-      "round": "Match 18",
-      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
-      "status": "ft",
       "kickoff": "2026-10-28T19:30+05:30",
-      "awayScore": 1,
+      "home": "FC Goa",
+      "away": "Sporting Club Delhi",
+      "homeShort": "FCG",
       "awayShort": "SCD",
       "homeScore": 1,
-      "homeShort": "FCG"
+      "awayScore": 1,
+      "status": "ft",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
+      "round": "Match 18"
     },
     {
       "id": "isl-194652",
-      "away": "Bengaluru FC",
-      "home": "NorthEast United FC",
-      "round": "Match 19",
-      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
-      "status": "ft",
       "kickoff": "2026-10-30T19:30+05:30",
-      "awayScore": 1,
+      "home": "NorthEast United FC",
+      "away": "Bengaluru FC",
+      "homeShort": "NEUFC",
       "awayShort": "BFC",
       "homeScore": 1,
-      "homeShort": "NEUFC"
+      "awayScore": 1,
+      "status": "ft",
+      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
+      "round": "Match 19"
     },
     {
       "id": "isl-194653",
-      "away": "Kerala Blasters FC",
-      "home": "Chennaiyin FC",
-      "round": "Match 20",
-      "venue": "Jawaharlal Nehru Stadium, Chennai",
-      "status": "ft",
       "kickoff": "2026-10-31T17:00+05:30",
-      "awayScore": 0,
+      "home": "Chennaiyin FC",
+      "away": "Kerala Blasters FC",
+      "homeShort": "CFC",
       "awayShort": "KBFC",
       "homeScore": 0,
-      "homeShort": "CFC"
+      "awayScore": 0,
+      "status": "ft",
+      "venue": "Jawaharlal Nehru Stadium, Chennai",
+      "round": "Match 20"
     },
     {
       "id": "isl-194654",
-      "away": "Punjab FC",
-      "home": "Mohun Bagan Super Giant",
-      "round": "Match 21",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "ft",
       "kickoff": "2026-10-31T19:30+05:30",
-      "awayScore": 1,
+      "home": "Mohun Bagan Super Giant",
+      "away": "Punjab FC",
+      "homeShort": "MBSG",
       "awayShort": "PFC",
       "homeScore": 2,
-      "homeShort": "MBSG"
+      "awayScore": 1,
+      "status": "ft",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 21"
     },
     {
       "id": "isl-194655",
-      "away": "Sporting Club Delhi",
-      "home": "Mumbai City FC",
-      "round": "Match 22",
-      "venue": "Mumbai Football Arena, Mumbai",
-      "status": "ft",
       "kickoff": "2026-11-01T17:00+05:30",
-      "awayScore": 3,
+      "home": "Mumbai City FC",
+      "away": "Sporting Club Delhi",
+      "homeShort": "MCFC",
       "awayShort": "SCD",
       "homeScore": 2,
-      "homeShort": "MCFC"
+      "awayScore": 3,
+      "status": "ft",
+      "venue": "Mumbai Football Arena, Mumbai",
+      "round": "Match 22"
     },
     {
       "id": "isl-194656",
-      "away": "FC Goa",
-      "home": "Inter Kashi",
-      "round": "Match 23",
-      "venue": "Shree Shivchhatrapati Sports Complex, Pune",
-      "status": "ft",
       "kickoff": "2026-11-01T19:30+05:30",
-      "awayScore": 2,
+      "home": "Inter Kashi",
+      "away": "FC Goa",
+      "homeShort": "KSHI",
       "awayShort": "FCG",
       "homeScore": 1,
-      "homeShort": "KSHI"
+      "awayScore": 2,
+      "status": "ft",
+      "venue": "Shree Shivchhatrapati Sports Complex, Pune",
+      "round": "Match 23"
     },
     {
       "id": "isl-194657",
-      "away": "NorthEast United FC",
-      "home": "Churchill Brothers SC",
-      "round": "Match 24",
-      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
-      "status": "ft",
       "kickoff": "2026-11-05T17:00+05:30",
-      "awayScore": 2,
+      "home": "Churchill Brothers SC",
+      "away": "NorthEast United FC",
+      "homeShort": "CBSC",
       "awayShort": "NEUFC",
       "homeScore": 0,
-      "homeShort": "CBSC"
+      "awayScore": 2,
+      "status": "ft",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
+      "round": "Match 24"
     },
     {
       "id": "isl-194658",
-      "away": "Odisha FC",
-      "home": "Mohun Bagan Super Giant",
-      "round": "Match 25",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "ft",
       "kickoff": "2026-11-05T19:30+05:30",
-      "awayScore": 2,
+      "home": "Mohun Bagan Super Giant",
+      "away": "Odisha FC",
+      "homeShort": "MBSG",
       "awayShort": "OFC",
       "homeScore": 3,
-      "homeShort": "MBSG"
+      "awayScore": 2,
+      "status": "ft",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 25"
     },
     {
       "id": "isl-194659",
-      "away": "Bengaluru FC",
-      "home": "FC Goa",
-      "round": "Match 26",
-      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
-      "status": "ft",
       "kickoff": "2026-11-06T19:30+05:30",
-      "awayScore": 2,
+      "home": "FC Goa",
+      "away": "Bengaluru FC",
+      "homeShort": "FCG",
       "awayShort": "BFC",
       "homeScore": 1,
-      "homeShort": "FCG"
+      "awayScore": 2,
+      "status": "ft",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
+      "round": "Match 26"
     },
     {
       "id": "isl-194660",
-      "away": "Sporting Club Delhi",
-      "home": "Inter Kashi",
-      "round": "Match 27",
-      "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
-      "status": "ft",
       "kickoff": "2026-11-07T17:00+05:30",
-      "awayScore": 3,
+      "home": "Inter Kashi",
+      "away": "Sporting Club Delhi",
+      "homeShort": "KSHI",
       "awayShort": "SCD",
       "homeScore": 0,
-      "homeShort": "KSHI"
+      "awayScore": 3,
+      "status": "ft",
+      "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
+      "round": "Match 27"
     },
     {
       "id": "isl-194661",
-      "away": "East Bengal FC",
-      "home": "Chennaiyin FC",
-      "round": "Match 28",
-      "venue": "Jawaharlal Nehru Stadium, Chennai",
-      "status": "ft",
       "kickoff": "2026-11-07T19:30+05:30",
-      "awayScore": 3,
+      "home": "Chennaiyin FC",
+      "away": "East Bengal FC",
+      "homeShort": "CFC",
       "awayShort": "EBFC",
       "homeScore": 5,
-      "homeShort": "CFC"
+      "awayScore": 3,
+      "status": "ft",
+      "venue": "Jawaharlal Nehru Stadium, Chennai",
+      "round": "Match 28"
     },
     {
       "id": "isl-194662",
-      "away": "Sporting Club Delhi",
-      "home": "East Bengal FC",
-      "round": "Match 29",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "ft",
       "kickoff": "2026-11-20T17:00+05:30",
-      "awayScore": 2,
+      "home": "East Bengal FC",
+      "away": "Sporting Club Delhi",
+      "homeShort": "EBFC",
       "awayShort": "SCD",
       "homeScore": 2,
-      "homeShort": "EBFC"
+      "awayScore": 2,
+      "status": "ft",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 29"
     },
     {
       "id": "isl-194663",
-      "away": "Mumbai City FC",
-      "home": "Bengaluru FC",
-      "round": "Match 30",
-      "venue": "Sree Kanteerava Stadium, Bengaluru",
-      "status": "ft",
       "kickoff": "2026-11-20T19:30+05:30",
-      "awayScore": 0,
+      "home": "Bengaluru FC",
+      "away": "Mumbai City FC",
+      "homeShort": "BFC",
       "awayShort": "MCFC",
       "homeScore": 2,
-      "homeShort": "BFC"
+      "awayScore": 0,
+      "status": "ft",
+      "venue": "Sree Kanteerava Stadium, Bengaluru",
+      "round": "Match 30"
     },
     {
       "id": "isl-194664",
-      "away": "Punjab FC",
-      "home": "Chennaiyin FC",
-      "round": "Match 31",
-      "venue": "Jawaharlal Nehru Stadium, Chennai",
-      "status": "ft",
       "kickoff": "2026-11-21T17:00+05:30",
-      "awayScore": 1,
+      "home": "Chennaiyin FC",
+      "away": "Punjab FC",
+      "homeShort": "CFC",
       "awayShort": "PFC",
       "homeScore": 1,
-      "homeShort": "CFC"
+      "awayScore": 1,
+      "status": "ft",
+      "venue": "Jawaharlal Nehru Stadium, Chennai",
+      "round": "Match 31"
     },
     {
       "id": "isl-194665",
-      "away": "FC Goa",
-      "home": "NorthEast United FC",
-      "round": "Match 32",
-      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
-      "status": "ft",
       "kickoff": "2026-11-21T19:30+05:30",
-      "awayScore": 1,
+      "home": "NorthEast United FC",
+      "away": "FC Goa",
+      "homeShort": "NEUFC",
       "awayShort": "FCG",
       "homeScore": 0,
-      "homeShort": "NEUFC"
+      "awayScore": 1,
+      "status": "ft",
+      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
+      "round": "Match 32"
     },
     {
       "id": "isl-194666",
-      "away": "Mohun Bagan Super Giant",
-      "home": "Churchill Brothers SC",
-      "round": "Match 33",
-      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
-      "status": "ft",
       "kickoff": "2026-11-22T19:30+05:30",
-      "awayScore": 2,
+      "home": "Churchill Brothers SC",
+      "away": "Mohun Bagan Super Giant",
+      "homeShort": "CBSC",
       "awayShort": "MBSG",
       "homeScore": 1,
-      "homeShort": "CBSC"
+      "awayScore": 2,
+      "status": "ft",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
+      "round": "Match 33"
     },
     {
       "id": "isl-194667",
-      "away": "Sporting Club Delhi",
-      "home": "NorthEast United FC",
-      "round": "Match 34",
-      "venue": "Khuman Lampak Main Stadium, Imphal",
-      "status": "ft",
       "kickoff": "2026-11-24T19:30+05:30",
-      "awayScore": 1,
+      "home": "NorthEast United FC",
+      "away": "Sporting Club Delhi",
+      "homeShort": "NEUFC",
       "awayShort": "SCD",
       "homeScore": 1,
-      "homeShort": "NEUFC"
+      "awayScore": 1,
+      "status": "ft",
+      "venue": "Khuman Lampak Main Stadium, Imphal",
+      "round": "Match 34"
     },
     {
       "id": "isl-194668",
-      "away": "Churchill Brothers SC",
-      "home": "Inter Kashi",
-      "round": "Match 35",
-      "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
-      "status": "ft",
       "kickoff": "2026-11-27T19:30+05:30",
-      "awayScore": 1,
+      "home": "Inter Kashi",
+      "away": "Churchill Brothers SC",
+      "homeShort": "KSHI",
       "awayShort": "CBSC",
       "homeScore": 0,
-      "homeShort": "KSHI"
+      "awayScore": 1,
+      "status": "ft",
+      "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
+      "round": "Match 35"
     },
     {
       "id": "isl-194671",
-      "away": "Mumbai City FC",
-      "home": "Chennaiyin FC",
-      "round": "Match 38",
-      "venue": "Jawaharlal Nehru Stadium, Chennai",
-      "status": "ft",
       "kickoff": "2026-11-28T19:30+05:30",
-      "awayScore": 0,
+      "home": "Chennaiyin FC",
+      "away": "Mumbai City FC",
+      "homeShort": "CFC",
       "awayShort": "MCFC",
       "homeScore": 2,
-      "homeShort": "CFC"
+      "awayScore": 0,
+      "status": "ft",
+      "venue": "Jawaharlal Nehru Stadium, Chennai",
+      "round": "Match 38"
     },
     {
       "id": "isl-194669",
-      "away": "Kerala Blasters FC",
-      "home": "FC Goa",
-      "round": "Match 36",
-      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
-      "status": "ft",
       "kickoff": "2026-11-29T17:00+05:30",
-      "awayScore": 3,
+      "home": "FC Goa",
+      "away": "Kerala Blasters FC",
+      "homeShort": "FCG",
       "awayShort": "KBFC",
       "homeScore": 2,
-      "homeShort": "FCG"
+      "awayScore": 3,
+      "status": "ft",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
+      "round": "Match 36"
     },
     {
       "id": "isl-194670",
-      "away": "Mohun Bagan Super Giant",
-      "home": "East Bengal FC",
-      "round": "Match 37",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "ft",
       "kickoff": "2026-11-29T19:30+05:30",
-      "awayScore": 1,
+      "home": "East Bengal FC",
+      "away": "Mohun Bagan Super Giant",
+      "homeShort": "EBFC",
       "awayShort": "MBSG",
       "homeScore": 0,
-      "homeShort": "EBFC"
+      "awayScore": 1,
+      "status": "ft",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 37"
     },
     {
       "id": "isl-194672",
-      "away": "Punjab FC",
-      "home": "NorthEast United FC",
-      "round": "Match 39",
-      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
-      "status": "ft",
       "kickoff": "2026-11-30T19:30+05:30",
-      "awayScore": 0,
+      "home": "NorthEast United FC",
+      "away": "Punjab FC",
+      "homeShort": "NEUFC",
       "awayShort": "PFC",
       "homeScore": 3,
-      "homeShort": "NEUFC"
+      "awayScore": 0,
+      "status": "ft",
+      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
+      "round": "Match 39"
     },
     {
       "id": "isl-194673",
-      "away": "Bengaluru FC",
-      "home": "Odisha FC",
-      "round": "Match 40",
-      "venue": "Kalinga Stadium, Bhubaneswar",
-      "status": "ft",
       "kickoff": "2026-12-04T17:00+05:30",
-      "awayScore": 2,
+      "home": "Odisha FC",
+      "away": "Bengaluru FC",
+      "homeShort": "OFC",
       "awayShort": "BFC",
       "homeScore": 1,
-      "homeShort": "OFC"
+      "awayScore": 2,
+      "status": "ft",
+      "venue": "Kalinga Stadium, Bhubaneswar",
+      "round": "Match 40"
     },
     {
       "id": "isl-194674",
-      "away": "Punjab FC",
-      "home": "East Bengal FC",
-      "round": "Match 41",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "ft",
       "kickoff": "2026-12-04T19:30+05:30",
-      "awayScore": 1,
+      "home": "East Bengal FC",
+      "away": "Punjab FC",
+      "homeShort": "EBFC",
       "awayShort": "PFC",
       "homeScore": 0,
-      "homeShort": "EBFC"
+      "awayScore": 1,
+      "status": "ft",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 41"
     },
     {
       "id": "isl-194675",
-      "away": "Mumbai City FC",
-      "home": "FC Goa",
-      "round": "Match 42",
-      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
-      "status": "ft",
       "kickoff": "2026-12-05T17:00+05:30",
-      "awayScore": 0,
+      "home": "FC Goa",
+      "away": "Mumbai City FC",
+      "homeShort": "FCG",
       "awayShort": "MCFC",
       "homeScore": 2,
-      "homeShort": "FCG"
+      "awayScore": 0,
+      "status": "ft",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
+      "round": "Match 42"
     },
     {
       "id": "isl-194676",
-      "away": "Mohun Bagan Super Giant",
-      "home": "Inter Kashi",
-      "round": "Match 43",
-      "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
-      "status": "ft",
       "kickoff": "2026-12-05T19:30+05:30",
-      "awayScore": 2,
+      "home": "Inter Kashi",
+      "away": "Mohun Bagan Super Giant",
+      "homeShort": "KSHI",
       "awayShort": "MBSG",
       "homeScore": 2,
-      "homeShort": "KSHI"
+      "awayScore": 2,
+      "status": "ft",
+      "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
+      "round": "Match 43"
     },
     {
       "id": "isl-194677",
-      "away": "Churchill Brothers SC",
-      "home": "Kerala Blasters FC",
-      "round": "Match 44",
-      "venue": "Jawaharlal Nehru Stadium, Kochi",
-      "status": "ft",
       "kickoff": "2026-12-06T17:00+05:30",
-      "awayScore": 1,
+      "home": "Kerala Blasters FC",
+      "away": "Churchill Brothers SC",
+      "homeShort": "KBFC",
       "awayShort": "CBSC",
       "homeScore": 4,
-      "homeShort": "KBFC"
+      "awayScore": 1,
+      "status": "ft",
+      "venue": "Jawaharlal Nehru Stadium, Kochi",
+      "round": "Match 44"
     },
     {
       "id": "isl-194678",
-      "away": "Chennaiyin FC",
-      "home": "NorthEast United FC",
-      "round": "Match 45",
-      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
-      "status": "scheduled",
       "kickoff": "2026-12-06T19:30+05:30",
+      "home": "NorthEast United FC",
+      "away": "Chennaiyin FC",
+      "homeShort": "NEUFC",
       "awayShort": "CFC",
-      "homeShort": "NEUFC"
+      "status": "scheduled",
+      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
+      "round": "Match 45"
     },
     {
       "id": "isl-194679",
-      "away": "FC Goa",
-      "home": "Odisha FC",
-      "round": "Match 46",
-      "venue": "Kalinga Stadium, Bhubaneswar",
-      "status": "scheduled",
       "kickoff": "2026-12-09T17:00+05:30",
+      "home": "Odisha FC",
+      "away": "FC Goa",
+      "homeShort": "OFC",
       "awayShort": "FCG",
-      "homeShort": "OFC"
+      "status": "scheduled",
+      "venue": "Kalinga Stadium, Bhubaneswar",
+      "round": "Match 46"
     },
     {
       "id": "isl-194680",
-      "away": "Bengaluru FC",
-      "home": "Mohun Bagan Super Giant",
-      "round": "Match 47",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "scheduled",
       "kickoff": "2026-12-09T19:30+05:30",
+      "home": "Mohun Bagan Super Giant",
+      "away": "Bengaluru FC",
+      "homeShort": "MBSG",
       "awayShort": "BFC",
-      "homeShort": "MBSG"
+      "status": "scheduled",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 47"
     },
     {
       "id": "isl-194681",
-      "away": "Sporting Club Delhi",
-      "home": "Kerala Blasters FC",
-      "round": "Match 48",
-      "venue": "Jawaharlal Nehru Stadium, Kochi",
-      "status": "scheduled",
       "kickoff": "2026-12-10T17:00+05:30",
+      "home": "Kerala Blasters FC",
+      "away": "Sporting Club Delhi",
+      "homeShort": "KBFC",
       "awayShort": "SCD",
-      "homeShort": "KBFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, Kochi",
+      "round": "Match 48"
     },
     {
       "id": "isl-194682",
-      "away": "Churchill Brothers SC",
-      "home": "Chennaiyin FC",
-      "round": "Match 49",
-      "venue": "Jawaharlal Nehru Stadium, Chennai",
-      "status": "scheduled",
       "kickoff": "2026-12-10T19:30+05:30",
+      "home": "Chennaiyin FC",
+      "away": "Churchill Brothers SC",
+      "homeShort": "CFC",
       "awayShort": "CBSC",
-      "homeShort": "CFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, Chennai",
+      "round": "Match 49"
     },
     {
       "id": "isl-194683",
-      "away": "NorthEast United FC",
-      "home": "Inter Kashi",
-      "round": "Match 50",
-      "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
-      "status": "scheduled",
       "kickoff": "2026-12-12T19:30+05:30",
+      "home": "Inter Kashi",
+      "away": "NorthEast United FC",
+      "homeShort": "KSHI",
       "awayShort": "NEUFC",
-      "homeShort": "KSHI"
+      "status": "scheduled",
+      "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
+      "round": "Match 50"
     },
     {
       "id": "isl-194684",
-      "away": "East Bengal FC",
-      "home": "Mumbai City FC",
-      "round": "Match 51",
-      "venue": "Mumbai Football Arena, Mumbai",
-      "status": "scheduled",
       "kickoff": "2026-12-13T17:00+05:30",
+      "home": "Mumbai City FC",
+      "away": "East Bengal FC",
+      "homeShort": "MCFC",
       "awayShort": "EBFC",
-      "homeShort": "MCFC"
+      "status": "scheduled",
+      "venue": "Mumbai Football Arena, Mumbai",
+      "round": "Match 51"
     },
     {
       "id": "isl-194685",
-      "away": "FC Goa",
-      "home": "Churchill Brothers SC",
-      "round": "Match 52",
-      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
-      "status": "scheduled",
       "kickoff": "2026-12-13T19:30+05:30",
+      "home": "Churchill Brothers SC",
+      "away": "FC Goa",
+      "homeShort": "CBSC",
       "awayShort": "FCG",
-      "homeShort": "CBSC"
+      "status": "scheduled",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
+      "round": "Match 52"
     },
     {
       "id": "isl-194686",
-      "away": "Punjab FC",
-      "home": "Kerala Blasters FC",
-      "round": "Match 53",
-      "venue": "Jawaharlal Nehru Stadium, Kochi",
-      "status": "scheduled",
       "kickoff": "2026-12-14T19:30+05:30",
+      "home": "Kerala Blasters FC",
+      "away": "Punjab FC",
+      "homeShort": "KBFC",
       "awayShort": "PFC",
-      "homeShort": "KBFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, Kochi",
+      "round": "Match 53"
     },
     {
       "id": "isl-194687",
-      "away": "Inter Kashi",
-      "home": "Chennaiyin FC",
-      "round": "Match 54",
-      "venue": "Jawaharlal Nehru Stadium, Chennai",
-      "status": "scheduled",
       "kickoff": "2026-12-16T17:00+05:30",
+      "home": "Chennaiyin FC",
+      "away": "Inter Kashi",
+      "homeShort": "CFC",
       "awayShort": "KSHI",
-      "homeShort": "CFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, Chennai",
+      "round": "Match 54"
     },
     {
       "id": "isl-194688",
-      "away": "Sporting Club Delhi",
-      "home": "Odisha FC",
-      "round": "Match 55",
-      "venue": "Kalinga Stadium, Bhubaneswar",
-      "status": "scheduled",
       "kickoff": "2026-12-16T19:30+05:30",
+      "home": "Odisha FC",
+      "away": "Sporting Club Delhi",
+      "homeShort": "OFC",
       "awayShort": "SCD",
-      "homeShort": "OFC"
+      "status": "scheduled",
+      "venue": "Kalinga Stadium, Bhubaneswar",
+      "round": "Match 55"
     },
     {
       "id": "isl-194689",
-      "away": "Mohun Bagan Super Giant",
-      "home": "Mumbai City FC",
-      "round": "Match 56",
-      "venue": "Mumbai Football Arena, Mumbai",
-      "status": "scheduled",
       "kickoff": "2026-12-17T17:00+05:30",
+      "home": "Mumbai City FC",
+      "away": "Mohun Bagan Super Giant",
+      "homeShort": "MCFC",
       "awayShort": "MBSG",
-      "homeShort": "MCFC"
+      "status": "scheduled",
+      "venue": "Mumbai Football Arena, Mumbai",
+      "round": "Match 56"
     },
     {
       "id": "isl-194691",
-      "away": "East Bengal FC",
-      "home": "Bengaluru FC",
-      "round": "Match 57",
-      "venue": "Sree Kanteerava Stadium, Bengaluru",
-      "status": "scheduled",
       "kickoff": "2026-12-17T19:30+05:30",
+      "home": "Bengaluru FC",
+      "away": "East Bengal FC",
+      "homeShort": "BFC",
       "awayShort": "EBFC",
-      "homeShort": "BFC"
+      "status": "scheduled",
+      "venue": "Sree Kanteerava Stadium, Bengaluru",
+      "round": "Match 57"
     },
     {
       "id": "isl-194692",
-      "away": "Churchill Brothers SC",
-      "home": "Sporting Club Delhi",
-      "round": "Match 58",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2026-12-20T17:00+05:30",
+      "home": "Sporting Club Delhi",
+      "away": "Churchill Brothers SC",
+      "homeShort": "SCD",
       "awayShort": "CBSC",
-      "homeShort": "SCD"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 58"
     },
     {
       "id": "isl-194693",
-      "away": "Kerala Blasters FC",
-      "home": "Odisha FC",
-      "round": "Match 59",
-      "venue": "Kalinga Stadium, Bhubaneswar",
-      "status": "scheduled",
       "kickoff": "2026-12-20T19:30+05:30",
+      "home": "Odisha FC",
+      "away": "Kerala Blasters FC",
+      "homeShort": "OFC",
       "awayShort": "KBFC",
-      "homeShort": "OFC"
+      "status": "scheduled",
+      "venue": "Kalinga Stadium, Bhubaneswar",
+      "round": "Match 59"
     },
     {
       "id": "isl-194694",
-      "away": "Inter Kashi",
-      "home": "Mumbai City FC",
-      "round": "Match 60",
-      "venue": "Mumbai Football Arena, Mumbai",
-      "status": "scheduled",
       "kickoff": "2026-12-21T19:30+05:30",
+      "home": "Mumbai City FC",
+      "away": "Inter Kashi",
+      "homeShort": "MCFC",
       "awayShort": "KSHI",
-      "homeShort": "MCFC"
+      "status": "scheduled",
+      "venue": "Mumbai Football Arena, Mumbai",
+      "round": "Match 60"
     },
     {
       "id": "isl-194696",
-      "away": "Punjab FC",
-      "home": "Bengaluru FC",
-      "round": "Match 62",
-      "venue": "Sree Kanteerava Stadium, Bengaluru",
-      "status": "scheduled",
       "kickoff": "2026-12-22T17:00+05:30",
+      "home": "Bengaluru FC",
+      "away": "Punjab FC",
+      "homeShort": "BFC",
       "awayShort": "PFC",
-      "homeShort": "BFC"
+      "status": "scheduled",
+      "venue": "Sree Kanteerava Stadium, Bengaluru",
+      "round": "Match 62"
     },
     {
       "id": "isl-194697",
-      "away": "Mohun Bagan Super Giant",
-      "home": "FC Goa",
-      "round": "Match 63",
-      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
-      "status": "scheduled",
       "kickoff": "2026-12-22T19:30+05:30",
+      "home": "FC Goa",
+      "away": "Mohun Bagan Super Giant",
+      "homeShort": "FCG",
       "awayShort": "MBSG",
-      "homeShort": "FCG"
+      "status": "scheduled",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
+      "round": "Match 63"
     },
     {
       "id": "isl-194698",
-      "away": "Odisha FC",
-      "home": "East Bengal FC",
-      "round": "Match 64",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "scheduled",
       "kickoff": "2027-01-03T17:00+05:30",
+      "home": "East Bengal FC",
+      "away": "Odisha FC",
+      "homeShort": "EBFC",
       "awayShort": "OFC",
-      "homeShort": "EBFC"
+      "status": "scheduled",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 64"
     },
     {
       "id": "isl-194699",
-      "away": "Kerala Blasters FC",
-      "home": "Bengaluru FC",
-      "round": "Match 65",
-      "venue": "Sree Kanteerava Stadium, Bengaluru",
-      "status": "scheduled",
       "kickoff": "2027-01-03T19:30+05:30",
+      "home": "Bengaluru FC",
+      "away": "Kerala Blasters FC",
+      "homeShort": "BFC",
       "awayShort": "KBFC",
-      "homeShort": "BFC"
+      "status": "scheduled",
+      "venue": "Sree Kanteerava Stadium, Bengaluru",
+      "round": "Match 65"
     },
     {
       "id": "isl-194700",
-      "away": "Inter Kashi",
-      "home": "Punjab FC",
-      "round": "Match 66",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-01-07T19:30+05:30",
+      "home": "Punjab FC",
+      "away": "Inter Kashi",
+      "homeShort": "PFC",
       "awayShort": "KSHI",
-      "homeShort": "PFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 66"
     },
     {
       "id": "isl-194701",
-      "away": "Odisha FC",
-      "home": "Chennaiyin FC",
-      "round": "Match 67",
-      "venue": "Jawaharlal Nehru Stadium, Chennai",
-      "status": "scheduled",
       "kickoff": "2027-01-08T19:30+05:30",
+      "home": "Chennaiyin FC",
+      "away": "Odisha FC",
+      "homeShort": "CFC",
       "awayShort": "OFC",
-      "homeShort": "CFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, Chennai",
+      "round": "Match 67"
     },
     {
       "id": "isl-194702",
-      "away": "FC Goa",
-      "home": "East Bengal FC",
-      "round": "Match 68",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "scheduled",
       "kickoff": "2027-01-09T17:00+05:30",
+      "home": "East Bengal FC",
+      "away": "FC Goa",
+      "homeShort": "EBFC",
       "awayShort": "FCG",
-      "homeShort": "EBFC"
+      "status": "scheduled",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 68"
     },
     {
       "id": "isl-194703",
-      "away": "Bengaluru FC",
-      "home": "Churchill Brothers SC",
-      "round": "Match 69",
-      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
-      "status": "scheduled",
       "kickoff": "2027-01-09T19:30+05:30",
+      "home": "Churchill Brothers SC",
+      "away": "Bengaluru FC",
+      "homeShort": "CBSC",
       "awayShort": "BFC",
-      "homeShort": "CBSC"
+      "status": "scheduled",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
+      "round": "Match 69"
     },
     {
       "id": "isl-194704",
-      "away": "Kerala Blasters FC",
-      "home": "Mohun Bagan Super Giant",
-      "round": "Match 70",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "scheduled",
       "kickoff": "2027-01-10T17:00+05:30",
+      "home": "Mohun Bagan Super Giant",
+      "away": "Kerala Blasters FC",
+      "homeShort": "MBSG",
       "awayShort": "KBFC",
-      "homeShort": "MBSG"
+      "status": "scheduled",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 70"
     },
     {
       "id": "isl-194705",
-      "away": "Punjab FC",
-      "home": "Sporting Club Delhi",
-      "round": "Match 71",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-01-10T19:30+05:30",
+      "home": "Sporting Club Delhi",
+      "away": "Punjab FC",
+      "homeShort": "SCD",
       "awayShort": "PFC",
-      "homeShort": "SCD"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 71"
     },
     {
       "id": "isl-194695",
-      "away": "NorthEast United FC",
-      "home": "East Bengal FC",
-      "round": "Match 61",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "scheduled",
       "kickoff": "2027-01-12T17:00+05:30",
+      "home": "East Bengal FC",
+      "away": "NorthEast United FC",
+      "homeShort": "EBFC",
       "awayShort": "NEUFC",
-      "homeShort": "EBFC"
+      "status": "scheduled",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 61"
     },
     {
       "id": "isl-194706",
-      "away": "Odisha FC",
-      "home": "Mumbai City FC",
-      "round": "Match 72",
-      "venue": "Mumbai Football Arena, Mumbai",
-      "status": "scheduled",
       "kickoff": "2027-01-12T19:30+05:30",
+      "home": "Mumbai City FC",
+      "away": "Odisha FC",
+      "homeShort": "MCFC",
       "awayShort": "OFC",
-      "homeShort": "MCFC"
+      "status": "scheduled",
+      "venue": "Mumbai Football Arena, Mumbai",
+      "round": "Match 72"
     },
     {
       "id": "isl-194707",
-      "away": "FC Goa",
-      "home": "Punjab FC",
-      "round": "Match 73",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-01-15T17:00+05:30",
+      "home": "Punjab FC",
+      "away": "FC Goa",
+      "homeShort": "PFC",
       "awayShort": "FCG",
-      "homeShort": "PFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 73"
     },
     {
       "id": "isl-194708",
-      "away": "Churchill Brothers SC",
-      "home": "Odisha FC",
-      "round": "Match 74",
-      "venue": "Kalinga Stadium, Bhubaneswar",
-      "status": "scheduled",
       "kickoff": "2027-01-15T19:30+05:30",
+      "home": "Odisha FC",
+      "away": "Churchill Brothers SC",
+      "homeShort": "OFC",
       "awayShort": "CBSC",
-      "homeShort": "OFC"
+      "status": "scheduled",
+      "venue": "Kalinga Stadium, Bhubaneswar",
+      "round": "Match 74"
     },
     {
       "id": "isl-194709",
-      "away": "Inter Kashi",
-      "home": "Bengaluru FC",
-      "round": "Match 75",
-      "venue": "Sree Kanteerava Stadium, Bengaluru",
-      "status": "scheduled",
       "kickoff": "2027-01-16T17:00+05:30",
+      "home": "Bengaluru FC",
+      "away": "Inter Kashi",
+      "homeShort": "BFC",
       "awayShort": "KSHI",
-      "homeShort": "BFC"
+      "status": "scheduled",
+      "venue": "Sree Kanteerava Stadium, Bengaluru",
+      "round": "Match 75"
     },
     {
       "id": "isl-194710",
-      "away": "East Bengal FC",
-      "home": "Kerala Blasters FC",
-      "round": "Match 76",
-      "venue": "Jawaharlal Nehru Stadium, Kochi",
-      "status": "scheduled",
       "kickoff": "2027-01-16T19:30+05:30",
+      "home": "Kerala Blasters FC",
+      "away": "East Bengal FC",
+      "homeShort": "KBFC",
       "awayShort": "EBFC",
-      "homeShort": "KBFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, Kochi",
+      "round": "Match 76"
     },
     {
       "id": "isl-194711",
-      "away": "Chennaiyin FC",
-      "home": "Sporting Club Delhi",
-      "round": "Match 77",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-01-17T17:00+05:30",
+      "home": "Sporting Club Delhi",
+      "away": "Chennaiyin FC",
+      "homeShort": "SCD",
       "awayShort": "CFC",
-      "homeShort": "SCD"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 77"
     },
     {
       "id": "isl-194712",
-      "away": "NorthEast United FC",
-      "home": "Mumbai City FC",
-      "round": "Match 78",
-      "venue": "Mumbai Football Arena, Mumbai",
-      "status": "scheduled",
       "kickoff": "2027-01-17T19:30+05:30",
+      "home": "Mumbai City FC",
+      "away": "NorthEast United FC",
+      "homeShort": "MCFC",
       "awayShort": "NEUFC",
-      "homeShort": "MCFC"
+      "status": "scheduled",
+      "venue": "Mumbai Football Arena, Mumbai",
+      "round": "Match 78"
     },
     {
       "id": "isl-194788",
-      "away": "NorthEast United FC",
-      "home": "Punjab FC",
-      "round": "Match 79",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-01-22T19:30+05:30",
+      "home": "Punjab FC",
+      "away": "NorthEast United FC",
+      "homeShort": "PFC",
       "awayShort": "NEUFC",
-      "homeShort": "PFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 79"
     },
     {
       "id": "isl-194789",
-      "away": "Bengaluru FC",
-      "home": "Inter Kashi",
-      "round": "Match 80",
-      "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
-      "status": "scheduled",
       "kickoff": "2027-01-23T17:00+05:30",
+      "home": "Inter Kashi",
+      "away": "Bengaluru FC",
+      "homeShort": "KSHI",
       "awayShort": "BFC",
-      "homeShort": "KSHI"
+      "status": "scheduled",
+      "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
+      "round": "Match 80"
     },
     {
       "id": "isl-194790",
-      "away": "Mohun Bagan Super Giant",
-      "home": "Kerala Blasters FC",
-      "round": "Match 81",
-      "venue": "Jawaharlal Nehru Stadium, Kochi",
-      "status": "scheduled",
       "kickoff": "2027-01-23T19:30+05:30",
+      "home": "Kerala Blasters FC",
+      "away": "Mohun Bagan Super Giant",
+      "homeShort": "KBFC",
       "awayShort": "MBSG",
-      "homeShort": "KBFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, Kochi",
+      "round": "Match 81"
     },
     {
       "id": "isl-194791",
-      "away": "Chennaiyin FC",
-      "home": "East Bengal FC",
-      "round": "Match 82",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "scheduled",
       "kickoff": "2027-01-24T17:00+05:30",
+      "home": "East Bengal FC",
+      "away": "Chennaiyin FC",
+      "homeShort": "EBFC",
       "awayShort": "CFC",
-      "homeShort": "EBFC"
+      "status": "scheduled",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 82"
     },
     {
       "id": "isl-194792",
-      "away": "Mumbai City FC",
-      "home": "Sporting Club Delhi",
-      "round": "Match 83",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-01-24T19:30+05:30",
+      "home": "Sporting Club Delhi",
+      "away": "Mumbai City FC",
+      "homeShort": "SCD",
       "awayShort": "MCFC",
-      "homeShort": "SCD"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 83"
     },
     {
       "id": "isl-194793",
-      "away": "Mohun Bagan Super Giant",
-      "home": "Chennaiyin FC",
-      "round": "Match 84",
-      "venue": "Jawaharlal Nehru Stadium, Chennai",
-      "status": "scheduled",
       "kickoff": "2027-01-30T17:00+05:30",
+      "home": "Chennaiyin FC",
+      "away": "Mohun Bagan Super Giant",
+      "homeShort": "CFC",
       "awayShort": "MBSG",
-      "homeShort": "CFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, Chennai",
+      "round": "Match 84"
     },
     {
       "id": "isl-194794",
-      "away": "Bengaluru FC",
-      "home": "East Bengal FC",
-      "round": "Match 85",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "scheduled",
       "kickoff": "2027-01-30T19:30+05:30",
+      "home": "East Bengal FC",
+      "away": "Bengaluru FC",
+      "homeShort": "EBFC",
       "awayShort": "BFC",
-      "homeShort": "EBFC"
+      "status": "scheduled",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 85"
     },
     {
       "id": "isl-194795",
-      "away": "Mumbai City FC",
-      "home": "Odisha FC",
-      "round": "Match 86",
-      "venue": "Kalinga Stadium, Bhubaneswar",
-      "status": "scheduled",
       "kickoff": "2027-01-31T17:00+05:30",
+      "home": "Odisha FC",
+      "away": "Mumbai City FC",
+      "homeShort": "OFC",
       "awayShort": "MCFC",
-      "homeShort": "OFC"
+      "status": "scheduled",
+      "venue": "Kalinga Stadium, Bhubaneswar",
+      "round": "Match 86"
     },
     {
       "id": "isl-194796",
-      "away": "Inter Kashi",
-      "home": "Churchill Brothers SC",
-      "round": "Match 87",
-      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
-      "status": "scheduled",
       "kickoff": "2027-01-31T19:30+05:30",
+      "home": "Churchill Brothers SC",
+      "away": "Inter Kashi",
+      "homeShort": "CBSC",
       "awayShort": "KSHI",
-      "homeShort": "CBSC"
+      "status": "scheduled",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
+      "round": "Match 87"
     },
     {
       "id": "isl-194797",
-      "away": "Odisha FC",
-      "home": "FC Goa",
-      "round": "Match 88",
-      "venue": "Atal Stadium, Bambolim",
-      "status": "scheduled",
       "kickoff": "2027-02-04T19:30+05:30",
+      "home": "FC Goa",
+      "away": "Odisha FC",
+      "homeShort": "FCG",
       "awayShort": "OFC",
-      "homeShort": "FCG"
+      "status": "scheduled",
+      "venue": "Atal Stadium, Bambolim",
+      "round": "Match 88"
     },
     {
       "id": "isl-194798",
-      "away": "East Bengal FC",
-      "home": "Punjab FC",
-      "round": "Match 89",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-02-05T17:00+05:30",
+      "home": "Punjab FC",
+      "away": "East Bengal FC",
+      "homeShort": "PFC",
       "awayShort": "EBFC",
-      "homeShort": "PFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 89"
     },
     {
       "id": "isl-194799",
-      "away": "Churchill Brothers SC",
-      "home": "Bengaluru FC",
-      "round": "Match 90",
-      "venue": "Sree Kanteerava Stadium, Bengaluru",
-      "status": "scheduled",
       "kickoff": "2027-02-05T19:30+05:30",
+      "home": "Bengaluru FC",
+      "away": "Churchill Brothers SC",
+      "homeShort": "BFC",
       "awayShort": "CBSC",
-      "homeShort": "BFC"
+      "status": "scheduled",
+      "venue": "Sree Kanteerava Stadium, Bengaluru",
+      "round": "Match 90"
     },
     {
       "id": "isl-194800",
-      "away": "Sporting Club Delhi",
-      "home": "Mohun Bagan Super Giant",
-      "round": "Match 91",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "scheduled",
       "kickoff": "2027-02-06T17:00+05:30",
+      "home": "Mohun Bagan Super Giant",
+      "away": "Sporting Club Delhi",
+      "homeShort": "MBSG",
       "awayShort": "SCD",
-      "homeShort": "MBSG"
+      "status": "scheduled",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 91"
     },
     {
       "id": "isl-194801",
-      "away": "Chennaiyin FC",
-      "home": "Mumbai City FC",
-      "round": "Match 92",
-      "venue": "Mumbai Football Arena, Mumbai",
-      "status": "scheduled",
       "kickoff": "2027-02-06T19:30+05:30",
+      "home": "Mumbai City FC",
+      "away": "Chennaiyin FC",
+      "homeShort": "MCFC",
       "awayShort": "CFC",
-      "homeShort": "MCFC"
+      "status": "scheduled",
+      "venue": "Mumbai Football Arena, Mumbai",
+      "round": "Match 92"
     },
     {
       "id": "isl-194802",
-      "away": "Inter Kashi",
-      "home": "Kerala Blasters FC",
-      "round": "Match 93",
-      "venue": "Jawaharlal Nehru Stadium, Kochi",
-      "status": "scheduled",
       "kickoff": "2027-02-07T17:00+05:30",
+      "home": "Kerala Blasters FC",
+      "away": "Inter Kashi",
+      "homeShort": "KBFC",
       "awayShort": "KSHI",
-      "homeShort": "KBFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, Kochi",
+      "round": "Match 93"
     },
     {
       "id": "isl-194803",
-      "away": "NorthEast United FC",
-      "home": "FC Goa",
-      "round": "Match 94",
-      "venue": "Atal Stadium, Bambolim",
-      "status": "scheduled",
       "kickoff": "2027-02-07T19:30+05:30",
+      "home": "FC Goa",
+      "away": "NorthEast United FC",
+      "homeShort": "FCG",
       "awayShort": "NEUFC",
-      "homeShort": "FCG"
+      "status": "scheduled",
+      "venue": "Atal Stadium, Bambolim",
+      "round": "Match 94"
     },
     {
       "id": "isl-194804",
-      "away": "East Bengal FC",
-      "home": "Sporting Club Delhi",
-      "round": "Match 95",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-02-09T19:30+05:30",
+      "home": "Sporting Club Delhi",
+      "away": "East Bengal FC",
+      "homeShort": "SCD",
       "awayShort": "EBFC",
-      "homeShort": "SCD"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 95"
     },
     {
       "id": "isl-194806",
-      "away": "Inter Kashi",
-      "home": "NorthEast United FC",
-      "round": "Match 96",
-      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
-      "status": "scheduled",
       "kickoff": "2027-02-12T17:00+05:30",
+      "home": "NorthEast United FC",
+      "away": "Inter Kashi",
+      "homeShort": "NEUFC",
       "awayShort": "KSHI",
-      "homeShort": "NEUFC"
+      "status": "scheduled",
+      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
+      "round": "Match 96"
     },
     {
       "id": "isl-194805",
-      "away": "FC Goa",
-      "home": "Mohun Bagan Super Giant",
-      "round": "Match 97",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "scheduled",
       "kickoff": "2027-02-12T19:30+05:30",
+      "home": "Mohun Bagan Super Giant",
+      "away": "FC Goa",
+      "homeShort": "MBSG",
       "awayShort": "FCG",
-      "homeShort": "MBSG"
+      "status": "scheduled",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 97"
     },
     {
       "id": "isl-194808",
-      "away": "Odisha FC",
-      "home": "Kerala Blasters FC",
-      "round": "Match 99",
-      "venue": "Jawaharlal Nehru Stadium, Kochi",
-      "status": "scheduled",
       "kickoff": "2027-02-14T17:00+05:30",
+      "home": "Kerala Blasters FC",
+      "away": "Odisha FC",
+      "homeShort": "KBFC",
       "awayShort": "OFC",
-      "homeShort": "KBFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, Kochi",
+      "round": "Match 99"
     },
     {
       "id": "isl-194809",
-      "away": "Bengaluru FC",
-      "home": "Mumbai City FC",
-      "round": "Match 100",
-      "venue": "Mumbai Football Arena, Mumbai",
-      "status": "scheduled",
       "kickoff": "2027-02-14T19:30+05:30",
+      "home": "Mumbai City FC",
+      "away": "Bengaluru FC",
+      "homeShort": "MCFC",
       "awayShort": "BFC",
-      "homeShort": "MCFC"
+      "status": "scheduled",
+      "venue": "Mumbai Football Arena, Mumbai",
+      "round": "Match 100"
     },
     {
       "id": "isl-194810",
-      "away": "Churchill Brothers SC",
-      "home": "NorthEast United FC",
-      "round": "Match 101",
-      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
-      "status": "scheduled",
       "kickoff": "2027-02-16T19:30+05:30",
+      "home": "NorthEast United FC",
+      "away": "Churchill Brothers SC",
+      "homeShort": "NEUFC",
       "awayShort": "CBSC",
-      "homeShort": "NEUFC"
+      "status": "scheduled",
+      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
+      "round": "Match 101"
     },
     {
       "id": "isl-194811",
-      "away": "FC Goa",
-      "home": "Mumbai City FC",
-      "round": "Match 102",
-      "venue": "Mumbai Football Arena, Mumbai",
-      "status": "scheduled",
       "kickoff": "2027-02-17T19:30+05:30",
+      "home": "Mumbai City FC",
+      "away": "FC Goa",
+      "homeShort": "MCFC",
       "awayShort": "FCG",
-      "homeShort": "MCFC"
+      "status": "scheduled",
+      "venue": "Mumbai Football Arena, Mumbai",
+      "round": "Match 102"
     },
     {
       "id": "isl-194812",
-      "away": "Inter Kashi",
-      "home": "East Bengal FC",
-      "round": "Match 103",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "scheduled",
       "kickoff": "2027-02-18T19:30+05:30",
+      "home": "East Bengal FC",
+      "away": "Inter Kashi",
+      "homeShort": "EBFC",
       "awayShort": "KSHI",
-      "homeShort": "EBFC"
+      "status": "scheduled",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 103"
     },
     {
       "id": "isl-194813",
-      "away": "NorthEast United FC",
-      "home": "Mohun Bagan Super Giant",
-      "round": "Match 104",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "scheduled",
       "kickoff": "2027-02-20T17:00+05:30",
+      "home": "Mohun Bagan Super Giant",
+      "away": "NorthEast United FC",
+      "homeShort": "MBSG",
       "awayShort": "NEUFC",
-      "homeShort": "MBSG"
+      "status": "scheduled",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 104"
     },
     {
       "id": "isl-194814",
-      "away": "Sporting Club Delhi",
-      "home": "Punjab FC",
-      "round": "Match 105",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-02-20T19:30+05:30",
+      "home": "Punjab FC",
+      "away": "Sporting Club Delhi",
+      "homeShort": "PFC",
       "awayShort": "SCD",
-      "homeShort": "PFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 105"
     },
     {
       "id": "isl-194815",
-      "away": "Bengaluru FC",
-      "home": "Chennaiyin FC",
-      "round": "Match 106",
-      "venue": "Jawaharlal Nehru Stadium, Chennai",
-      "status": "scheduled",
       "kickoff": "2027-02-21T17:00+05:30",
+      "home": "Chennaiyin FC",
+      "away": "Bengaluru FC",
+      "homeShort": "CFC",
       "awayShort": "BFC",
-      "homeShort": "CFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, Chennai",
+      "round": "Match 106"
     },
     {
       "id": "isl-194816",
-      "away": "Churchill Brothers SC",
-      "home": "FC Goa",
-      "round": "Match 107",
-      "venue": "Atal Stadium, Bambolim",
-      "status": "scheduled",
       "kickoff": "2027-02-21T19:30+05:30",
+      "home": "FC Goa",
+      "away": "Churchill Brothers SC",
+      "homeShort": "FCG",
       "awayShort": "CBSC",
-      "homeShort": "FCG"
+      "status": "scheduled",
+      "venue": "Atal Stadium, Bambolim",
+      "round": "Match 107"
     },
     {
       "id": "isl-194817",
-      "away": "Inter Kashi",
-      "home": "Odisha FC",
-      "round": "Match 108",
-      "venue": "Kalinga Stadium, Bhubaneswar",
-      "status": "scheduled",
       "kickoff": "2027-02-22T19:30+05:30",
+      "home": "Odisha FC",
+      "away": "Inter Kashi",
+      "homeShort": "OFC",
       "awayShort": "KSHI",
-      "homeShort": "OFC"
+      "status": "scheduled",
+      "venue": "Kalinga Stadium, Bhubaneswar",
+      "round": "Match 108"
     },
     {
       "id": "isl-194818",
-      "away": "Churchill Brothers SC",
-      "home": "Mumbai City FC",
-      "round": "Match 109",
-      "venue": "Mumbai Football Arena, Mumbai",
-      "status": "scheduled",
       "kickoff": "2027-02-25T19:30+05:30",
+      "home": "Mumbai City FC",
+      "away": "Churchill Brothers SC",
+      "homeShort": "MCFC",
       "awayShort": "CBSC",
-      "homeShort": "MCFC"
+      "status": "scheduled",
+      "venue": "Mumbai Football Arena, Mumbai",
+      "round": "Match 109"
     },
     {
       "id": "isl-194819",
-      "away": "Punjab FC",
-      "home": "Odisha FC",
-      "round": "Match 110",
-      "venue": "Kalinga Stadium, Bhubaneswar",
-      "status": "scheduled",
       "kickoff": "2027-02-27T17:00+05:30",
+      "home": "Odisha FC",
+      "away": "Punjab FC",
+      "homeShort": "OFC",
       "awayShort": "PFC",
-      "homeShort": "OFC"
+      "status": "scheduled",
+      "venue": "Kalinga Stadium, Bhubaneswar",
+      "round": "Match 110"
     },
     {
       "id": "isl-194820",
-      "away": "FC Goa",
-      "home": "Bengaluru FC",
-      "round": "Match 111",
-      "venue": "Sree Kanteerava Stadium, Bengaluru",
-      "status": "scheduled",
       "kickoff": "2027-02-27T19:30+05:30",
+      "home": "Bengaluru FC",
+      "away": "FC Goa",
+      "homeShort": "BFC",
       "awayShort": "FCG",
-      "homeShort": "BFC"
+      "status": "scheduled",
+      "venue": "Sree Kanteerava Stadium, Bengaluru",
+      "round": "Match 111"
     },
     {
       "id": "isl-194821",
-      "away": "Chennaiyin FC",
-      "home": "Kerala Blasters FC",
-      "round": "Match 112",
-      "venue": "Jawaharlal Nehru Stadium, Kochi",
-      "status": "scheduled",
       "kickoff": "2027-02-28T17:00+05:30",
+      "home": "Kerala Blasters FC",
+      "away": "Chennaiyin FC",
+      "homeShort": "KBFC",
       "awayShort": "CFC",
-      "homeShort": "KBFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, Kochi",
+      "round": "Match 112"
     },
     {
       "id": "isl-194822",
-      "away": "East Bengal FC",
-      "home": "Mohun Bagan Super Giant",
-      "round": "Match 113",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "scheduled",
       "kickoff": "2027-02-28T19:30+05:30",
+      "home": "Mohun Bagan Super Giant",
+      "away": "East Bengal FC",
+      "homeShort": "MBSG",
       "awayShort": "EBFC",
-      "homeShort": "MBSG"
+      "status": "scheduled",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 113"
     },
     {
       "id": "isl-194823",
-      "away": "Sporting Club Delhi",
-      "home": "Churchill Brothers SC",
-      "round": "Match 114",
-      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
-      "status": "scheduled",
       "kickoff": "2027-03-01T17:00+05:30",
+      "home": "Churchill Brothers SC",
+      "away": "Sporting Club Delhi",
+      "homeShort": "CBSC",
       "awayShort": "SCD",
-      "homeShort": "CBSC"
+      "status": "scheduled",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
+      "round": "Match 114"
     },
     {
       "id": "isl-194824",
-      "away": "Mumbai City FC",
-      "home": "NorthEast United FC",
-      "round": "Match 115",
-      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
-      "status": "scheduled",
       "kickoff": "2027-03-01T19:30+05:30",
+      "home": "NorthEast United FC",
+      "away": "Mumbai City FC",
+      "homeShort": "NEUFC",
       "awayShort": "MCFC",
-      "homeShort": "NEUFC"
+      "status": "scheduled",
+      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
+      "round": "Match 115"
     },
     {
       "id": "isl-194825",
-      "away": "Kerala Blasters FC",
-      "home": "Punjab FC",
-      "round": "Match 116",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-03-03T19:30+05:30",
+      "home": "Punjab FC",
+      "away": "Kerala Blasters FC",
+      "homeShort": "PFC",
       "awayShort": "KBFC",
-      "homeShort": "PFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 116"
     },
     {
       "id": "isl-194826",
-      "away": "Inter Kashi",
-      "home": "Mohun Bagan Super Giant",
-      "round": "Match 117",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "scheduled",
       "kickoff": "2027-03-05T17:00+05:30",
+      "home": "Mohun Bagan Super Giant",
+      "away": "Inter Kashi",
+      "homeShort": "MBSG",
       "awayShort": "KSHI",
-      "homeShort": "MBSG"
+      "status": "scheduled",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 117"
     },
     {
       "id": "isl-194827",
-      "away": "FC Goa",
-      "home": "Sporting Club Delhi",
-      "round": "Match 118",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-03-05T19:30+05:30",
+      "home": "Sporting Club Delhi",
+      "away": "FC Goa",
+      "homeShort": "SCD",
       "awayShort": "FCG",
-      "homeShort": "SCD"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 118"
     },
     {
       "id": "isl-194828",
-      "away": "Odisha FC",
-      "home": "Bengaluru FC",
-      "round": "Match 119",
-      "venue": "Sree Kanteerava Stadium, Bengaluru",
-      "status": "scheduled",
       "kickoff": "2027-03-06T17:00+05:30",
+      "home": "Bengaluru FC",
+      "away": "Odisha FC",
+      "homeShort": "BFC",
       "awayShort": "OFC",
-      "homeShort": "BFC"
+      "status": "scheduled",
+      "venue": "Sree Kanteerava Stadium, Bengaluru",
+      "round": "Match 119"
     },
     {
       "id": "isl-194829",
-      "away": "NorthEast United FC",
-      "home": "Chennaiyin FC",
-      "round": "Match 120",
-      "venue": "Jawaharlal Nehru Stadium, Chennai",
-      "status": "scheduled",
       "kickoff": "2027-03-06T19:30+05:30",
+      "home": "Chennaiyin FC",
+      "away": "NorthEast United FC",
+      "homeShort": "CFC",
       "awayShort": "NEUFC",
-      "homeShort": "CFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, Chennai",
+      "round": "Match 120"
     },
     {
       "id": "isl-194830",
-      "away": "Churchill Brothers SC",
-      "home": "Punjab FC",
-      "round": "Match 121",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-03-07T17:00+05:30",
+      "home": "Punjab FC",
+      "away": "Churchill Brothers SC",
+      "homeShort": "PFC",
       "awayShort": "CBSC",
-      "homeShort": "PFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 121"
     },
     {
       "id": "isl-194831",
-      "away": "Kerala Blasters FC",
-      "home": "East Bengal FC",
-      "round": "Match 122",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "scheduled",
       "kickoff": "2027-03-07T19:30+05:30",
+      "home": "East Bengal FC",
+      "away": "Kerala Blasters FC",
+      "homeShort": "EBFC",
       "awayShort": "KBFC",
-      "homeShort": "EBFC"
+      "status": "scheduled",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 122"
     },
     {
       "id": "isl-194832",
-      "away": "Inter Kashi",
-      "home": "FC Goa",
-      "round": "Match 123",
-      "venue": "Atal Stadium, Bambolim",
-      "status": "scheduled",
       "kickoff": "2027-03-09T19:30+05:30",
+      "home": "FC Goa",
+      "away": "Inter Kashi",
+      "homeShort": "FCG",
       "awayShort": "KSHI",
-      "homeShort": "FCG"
+      "status": "scheduled",
+      "venue": "Atal Stadium, Bambolim",
+      "round": "Match 123"
     },
     {
       "id": "isl-194833",
-      "away": "Churchill Brothers SC",
-      "home": "East Bengal FC",
-      "round": "Match 124",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "scheduled",
       "kickoff": "2027-03-12T17:00+05:30",
+      "home": "East Bengal FC",
+      "away": "Churchill Brothers SC",
+      "homeShort": "EBFC",
       "awayShort": "CBSC",
-      "homeShort": "EBFC"
+      "status": "scheduled",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 124"
     },
     {
       "id": "isl-194834",
-      "away": "Punjab FC",
-      "home": "Inter Kashi",
-      "round": "Match 125",
-      "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
-      "status": "scheduled",
       "kickoff": "2027-03-12T19:30+05:30",
+      "home": "Inter Kashi",
+      "away": "Punjab FC",
+      "homeShort": "KSHI",
       "awayShort": "PFC",
-      "homeShort": "KSHI"
+      "status": "scheduled",
+      "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
+      "round": "Match 125"
     },
     {
       "id": "isl-194835",
-      "away": "FC Goa",
-      "home": "Chennaiyin FC",
-      "round": "Match 126",
-      "venue": "Jawaharlal Nehru Stadium, Chennai",
-      "status": "scheduled",
       "kickoff": "2027-03-13T17:00+05:30",
+      "home": "Chennaiyin FC",
+      "away": "FC Goa",
+      "homeShort": "CFC",
       "awayShort": "FCG",
-      "homeShort": "CFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, Chennai",
+      "round": "Match 126"
     },
     {
       "id": "isl-194836",
-      "away": "Kerala Blasters FC",
-      "home": "Mumbai City FC",
-      "round": "Match 127",
-      "venue": "Mumbai Football Arena, Mumbai",
-      "status": "scheduled",
       "kickoff": "2027-03-13T19:30+05:30",
+      "home": "Mumbai City FC",
+      "away": "Kerala Blasters FC",
+      "homeShort": "MCFC",
       "awayShort": "KBFC",
-      "homeShort": "MCFC"
+      "status": "scheduled",
+      "venue": "Mumbai Football Arena, Mumbai",
+      "round": "Match 127"
     },
     {
       "id": "isl-194837",
-      "away": "Odisha FC",
-      "home": "NorthEast United FC",
-      "round": "Match 128",
-      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
-      "status": "scheduled",
       "kickoff": "2027-03-14T17:00+05:30",
+      "home": "NorthEast United FC",
+      "away": "Odisha FC",
+      "homeShort": "NEUFC",
       "awayShort": "OFC",
-      "homeShort": "NEUFC"
+      "status": "scheduled",
+      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
+      "round": "Match 128"
     },
     {
       "id": "isl-194838",
-      "away": "Mohun Bagan Super Giant",
-      "home": "Bengaluru FC",
-      "round": "Match 129",
-      "venue": "Sree Kanteerava Stadium, Bengaluru",
-      "status": "scheduled",
       "kickoff": "2027-03-14T19:30+05:30",
+      "home": "Bengaluru FC",
+      "away": "Mohun Bagan Super Giant",
+      "homeShort": "BFC",
       "awayShort": "MBSG",
-      "homeShort": "BFC"
+      "status": "scheduled",
+      "venue": "Sree Kanteerava Stadium, Bengaluru",
+      "round": "Match 129"
     },
     {
       "id": "isl-194839",
-      "away": "Chennaiyin FC",
-      "home": "Punjab FC",
-      "round": "Match 130",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-03-16T19:30+05:30",
+      "home": "Punjab FC",
+      "away": "Chennaiyin FC",
+      "homeShort": "PFC",
       "awayShort": "CFC",
-      "homeShort": "PFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 130"
     },
     {
       "id": "isl-194840",
-      "away": "NorthEast United FC",
-      "home": "Sporting Club Delhi",
-      "round": "Match 131",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-03-18T17:00+05:30",
+      "home": "Sporting Club Delhi",
+      "away": "NorthEast United FC",
+      "homeShort": "SCD",
       "awayShort": "NEUFC",
-      "homeShort": "SCD"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 131"
     },
     {
       "id": "isl-194841",
-      "away": "Bengaluru FC",
-      "home": "Kerala Blasters FC",
-      "round": "Match 132",
-      "venue": "Jawaharlal Nehru Stadium, Kochi",
-      "status": "scheduled",
       "kickoff": "2027-03-18T19:30+05:30",
+      "home": "Kerala Blasters FC",
+      "away": "Bengaluru FC",
+      "homeShort": "KBFC",
       "awayShort": "BFC",
-      "homeShort": "KBFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, Kochi",
+      "round": "Match 132"
     },
     {
       "id": "isl-194842",
-      "away": "East Bengal FC",
-      "home": "Odisha FC",
-      "round": "Match 133",
-      "venue": "Kalinga Stadium, Bhubaneswar",
-      "status": "scheduled",
       "kickoff": "2027-03-19T19:30+05:30",
+      "home": "Odisha FC",
+      "away": "East Bengal FC",
+      "homeShort": "OFC",
       "awayShort": "EBFC",
-      "homeShort": "OFC"
+      "status": "scheduled",
+      "venue": "Kalinga Stadium, Bhubaneswar",
+      "round": "Match 133"
     },
     {
       "id": "isl-194843",
-      "away": "Churchill Brothers SC",
-      "home": "Mohun Bagan Super Giant",
-      "round": "Match 134",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "scheduled",
       "kickoff": "2027-03-20T17:00+05:30",
+      "home": "Mohun Bagan Super Giant",
+      "away": "Churchill Brothers SC",
+      "homeShort": "MBSG",
       "awayShort": "CBSC",
-      "homeShort": "MBSG"
+      "status": "scheduled",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 134"
     },
     {
       "id": "isl-194844",
-      "away": "Punjab FC",
-      "home": "Mumbai City FC",
-      "round": "Match 135",
-      "venue": "Mumbai Football Arena, Mumbai",
-      "status": "scheduled",
       "kickoff": "2027-03-20T19:30+05:30",
+      "home": "Mumbai City FC",
+      "away": "Punjab FC",
+      "homeShort": "MCFC",
       "awayShort": "PFC",
-      "homeShort": "MCFC"
+      "status": "scheduled",
+      "venue": "Mumbai Football Arena, Mumbai",
+      "round": "Match 135"
     },
     {
       "id": "isl-194845",
-      "away": "Sporting Club Delhi",
-      "home": "Chennaiyin FC",
-      "round": "Match 136",
-      "venue": "Jawaharlal Nehru Stadium, Chennai",
-      "status": "scheduled",
       "kickoff": "2027-04-03T17:00+05:30",
+      "home": "Chennaiyin FC",
+      "away": "Sporting Club Delhi",
+      "homeShort": "CFC",
       "awayShort": "SCD",
-      "homeShort": "CFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, Chennai",
+      "round": "Match 136"
     },
     {
       "id": "isl-194846",
-      "away": "FC Goa",
-      "home": "Kerala Blasters FC",
-      "round": "Match 137",
-      "venue": "Jawaharlal Nehru Stadium, Kochi",
-      "status": "scheduled",
       "kickoff": "2027-04-03T19:30+05:30",
+      "home": "Kerala Blasters FC",
+      "away": "FC Goa",
+      "homeShort": "KBFC",
       "awayShort": "FCG",
-      "homeShort": "KBFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, Kochi",
+      "round": "Match 137"
     },
     {
       "id": "isl-194847",
-      "away": "Mohun Bagan Super Giant",
-      "home": "Punjab FC",
-      "round": "Match 138",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-04-04T17:00+05:30",
+      "home": "Punjab FC",
+      "away": "Mohun Bagan Super Giant",
+      "homeShort": "PFC",
       "awayShort": "MBSG",
-      "homeShort": "PFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 138"
     },
     {
       "id": "isl-194848",
-      "away": "NorthEast United FC",
-      "home": "Bengaluru FC",
-      "round": "Match 139",
-      "venue": "Sree Kanteerava Stadium, Bengaluru",
-      "status": "scheduled",
       "kickoff": "2027-04-04T19:30+05:30",
+      "home": "Bengaluru FC",
+      "away": "NorthEast United FC",
+      "homeShort": "BFC",
       "awayShort": "NEUFC",
-      "homeShort": "BFC"
+      "status": "scheduled",
+      "venue": "Sree Kanteerava Stadium, Bengaluru",
+      "round": "Match 139"
     },
     {
       "id": "isl-194849",
-      "away": "Odisha FC",
-      "home": "Churchill Brothers SC",
-      "round": "Match 140",
-      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
-      "status": "scheduled",
       "kickoff": "2027-04-05T17:00+05:30",
+      "home": "Churchill Brothers SC",
+      "away": "Odisha FC",
+      "homeShort": "CBSC",
       "awayShort": "OFC",
-      "homeShort": "CBSC"
+      "status": "scheduled",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
+      "round": "Match 140"
     },
     {
       "id": "isl-194850",
-      "away": "Mumbai City FC",
-      "home": "Inter Kashi",
-      "round": "Match 141",
-      "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
-      "status": "scheduled",
       "kickoff": "2027-04-05T19:30+05:30",
+      "home": "Inter Kashi",
+      "away": "Mumbai City FC",
+      "homeShort": "KSHI",
       "awayShort": "MCFC",
-      "homeShort": "KSHI"
+      "status": "scheduled",
+      "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
+      "round": "Match 141"
     },
     {
       "id": "isl-194851",
-      "away": "Kerala Blasters FC",
-      "home": "Sporting Club Delhi",
-      "round": "Match 142",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-04-07T17:00+05:30",
+      "home": "Sporting Club Delhi",
+      "away": "Kerala Blasters FC",
+      "homeShort": "SCD",
       "awayShort": "KBFC",
-      "homeShort": "SCD"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 142"
     },
     {
       "id": "isl-194852",
-      "away": "East Bengal FC",
-      "home": "FC Goa",
-      "round": "Match 143",
-      "venue": "Atal Stadium, Bambolim",
-      "status": "scheduled",
       "kickoff": "2027-04-07T19:30+05:30",
+      "home": "FC Goa",
+      "away": "East Bengal FC",
+      "homeShort": "FCG",
       "awayShort": "EBFC",
-      "homeShort": "FCG"
+      "status": "scheduled",
+      "venue": "Atal Stadium, Bambolim",
+      "round": "Match 143"
     },
     {
       "id": "isl-194853",
-      "away": "Chennaiyin FC",
-      "home": "Odisha FC",
-      "round": "Match 144",
-      "venue": "Kalinga Stadium, Bhubaneswar",
-      "status": "scheduled",
       "kickoff": "2027-04-09T17:00+05:30",
+      "home": "Odisha FC",
+      "away": "Chennaiyin FC",
+      "homeShort": "OFC",
       "awayShort": "CFC",
-      "homeShort": "OFC"
+      "status": "scheduled",
+      "venue": "Kalinga Stadium, Bhubaneswar",
+      "round": "Match 144"
     },
     {
       "id": "isl-194854",
-      "away": "Bengaluru FC",
-      "home": "Punjab FC",
-      "round": "Match 145",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-04-09T19:30+05:30",
+      "home": "Punjab FC",
+      "away": "Bengaluru FC",
+      "homeShort": "PFC",
       "awayShort": "BFC",
-      "homeShort": "PFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 145"
     },
     {
       "id": "isl-194855",
-      "away": "East Bengal FC",
-      "home": "NorthEast United FC",
-      "round": "Match 146",
-      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
-      "status": "scheduled",
       "kickoff": "2027-04-10T17:00+05:30",
+      "home": "NorthEast United FC",
+      "away": "East Bengal FC",
+      "homeShort": "NEUFC",
       "awayShort": "EBFC",
-      "homeShort": "NEUFC"
+      "status": "scheduled",
+      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
+      "round": "Match 146"
     },
     {
       "id": "isl-194856",
-      "away": "Mumbai City FC",
-      "home": "Mohun Bagan Super Giant",
-      "round": "Match 147",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "scheduled",
       "kickoff": "2027-04-10T19:30+05:30",
+      "home": "Mohun Bagan Super Giant",
+      "away": "Mumbai City FC",
+      "homeShort": "MBSG",
       "awayShort": "MCFC",
-      "homeShort": "MBSG"
+      "status": "scheduled",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 147"
     },
     {
       "id": "isl-194857",
-      "away": "Inter Kashi",
-      "home": "Sporting Club Delhi",
-      "round": "Match 148",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-04-11T17:00+05:30",
+      "home": "Sporting Club Delhi",
+      "away": "Inter Kashi",
+      "homeShort": "SCD",
       "awayShort": "KSHI",
-      "homeShort": "SCD"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 148"
     },
     {
       "id": "isl-194858",
-      "away": "Kerala Blasters FC",
-      "home": "Churchill Brothers SC",
-      "round": "Match 149",
-      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
-      "status": "scheduled",
       "kickoff": "2027-04-11T19:30+05:30",
+      "home": "Churchill Brothers SC",
+      "away": "Kerala Blasters FC",
+      "homeShort": "CBSC",
       "awayShort": "KBFC",
-      "homeShort": "CBSC"
+      "status": "scheduled",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
+      "round": "Match 149"
     },
     {
       "id": "isl-194859",
-      "away": "Odisha FC",
-      "home": "Sporting Club Delhi",
-      "round": "Match 150",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-04-15T19:30+05:30",
+      "home": "Sporting Club Delhi",
+      "away": "Odisha FC",
+      "homeShort": "SCD",
       "awayShort": "OFC",
-      "homeShort": "SCD"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 150"
     },
     {
       "id": "isl-194860",
-      "away": "Mohun Bagan Super Giant",
-      "home": "Odisha FC",
-      "round": "Match 151",
-      "venue": "Kalinga Stadium, Bhubaneswar",
-      "status": "scheduled",
       "kickoff": "2027-04-17T19:30+05:30",
+      "home": "Odisha FC",
+      "away": "Mohun Bagan Super Giant",
+      "homeShort": "OFC",
       "awayShort": "MBSG",
-      "homeShort": "OFC"
+      "status": "scheduled",
+      "venue": "Kalinga Stadium, Bhubaneswar",
+      "round": "Match 151"
     },
     {
       "id": "isl-194861",
-      "away": "Mumbai City FC",
-      "home": "East Bengal FC",
-      "round": "Match 152",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "status": "scheduled",
       "kickoff": "2027-04-17T19:30+05:30",
+      "home": "East Bengal FC",
+      "away": "Mumbai City FC",
+      "homeShort": "EBFC",
       "awayShort": "MCFC",
-      "homeShort": "EBFC"
+      "status": "scheduled",
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 152"
     },
     {
       "id": "isl-194862",
-      "away": "NorthEast United FC",
-      "home": "Kerala Blasters FC",
-      "round": "Match 153",
-      "venue": "Jawaharlal Nehru Stadium, Kochi",
-      "status": "scheduled",
       "kickoff": "2027-04-17T19:30+05:30",
+      "home": "Kerala Blasters FC",
+      "away": "NorthEast United FC",
+      "homeShort": "KBFC",
       "awayShort": "NEUFC",
-      "homeShort": "KBFC"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, Kochi",
+      "round": "Match 153"
     },
     {
       "id": "isl-194863",
-      "away": "Bengaluru FC",
-      "home": "Sporting Club Delhi",
-      "round": "Match 154",
-      "venue": "Jawaharlal Nehru Stadium, New Delhi",
-      "status": "scheduled",
       "kickoff": "2027-04-18T19:30+05:30",
+      "home": "Sporting Club Delhi",
+      "away": "Bengaluru FC",
+      "homeShort": "SCD",
       "awayShort": "BFC",
-      "homeShort": "SCD"
+      "status": "scheduled",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "round": "Match 154"
     },
     {
       "id": "isl-194864",
-      "away": "Punjab FC",
-      "home": "FC Goa",
-      "round": "Match 155",
-      "venue": "Atal Stadium, Bambolim",
-      "status": "scheduled",
       "kickoff": "2027-04-18T19:30+05:30",
+      "home": "FC Goa",
+      "away": "Punjab FC",
+      "homeShort": "FCG",
       "awayShort": "PFC",
-      "homeShort": "FCG"
+      "status": "scheduled",
+      "venue": "Atal Stadium, Bambolim",
+      "round": "Match 155"
     },
     {
       "id": "isl-194865",
-      "away": "Chennaiyin FC",
-      "home": "Inter Kashi",
-      "round": "Match 156",
-      "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
-      "status": "scheduled",
       "kickoff": "2027-04-18T19:30+05:30",
+      "home": "Inter Kashi",
+      "away": "Chennaiyin FC",
+      "homeShort": "KSHI",
       "awayShort": "CFC",
-      "homeShort": "KSHI"
+      "status": "scheduled",
+      "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
+      "round": "Match 156"
     },
     {
       "id": "isl-194866",
-      "away": "TBC",
-      "home": "TBC",
-      "round": "",
-      "venue": "TBC",
-      "status": "scheduled",
       "kickoff": "2027-04-24T19:30+05:30",
+      "home": "TBC",
+      "away": "TBC",
+      "homeShort": "TBC",
       "awayShort": "TBC",
-      "homeShort": "TBC"
+      "status": "scheduled",
+      "venue": "TBC",
+      "round": ""
     },
     {
       "id": "isl-194867",
-      "away": "TBC",
-      "home": "TBC",
-      "round": "",
-      "venue": "",
-      "status": "scheduled",
       "kickoff": "2027-04-25T19:30+05:30",
+      "home": "TBC",
+      "away": "TBC",
+      "homeShort": "TBC",
       "awayShort": "TBC",
-      "homeShort": "TBC"
+      "status": "scheduled",
+      "venue": "",
+      "round": ""
     },
     {
       "id": "isl-194868",
-      "away": "TBC",
-      "home": "TBC",
-      "round": "",
-      "venue": "",
-      "status": "scheduled",
       "kickoff": "2027-04-28T19:30+05:30",
+      "home": "TBC",
+      "away": "TBC",
+      "homeShort": "TBC",
       "awayShort": "TBC",
-      "homeShort": "TBC"
+      "status": "scheduled",
+      "venue": "",
+      "round": ""
     },
     {
       "id": "isl-194869",
-      "away": "TBC",
-      "home": "TBC",
-      "round": "",
-      "venue": "",
-      "status": "scheduled",
       "kickoff": "2027-04-29T19:30+05:30",
+      "home": "TBC",
+      "away": "TBC",
+      "homeShort": "TBC",
       "awayShort": "TBC",
-      "homeShort": "TBC"
+      "status": "scheduled",
+      "venue": "",
+      "round": ""
     },
     {
       "id": "isl-194870",
-      "away": "TBC",
-      "home": "TBC",
-      "round": "",
-      "venue": "",
-      "status": "scheduled",
       "kickoff": "2027-05-02T19:30+05:30",
+      "home": "TBC",
+      "away": "TBC",
+      "homeShort": "TBC",
       "awayShort": "TBC",
-      "homeShort": "TBC"
+      "status": "scheduled",
+      "venue": "",
+      "round": ""
     },
     {
       "id": "isl-194871",
-      "away": "TBC",
-      "home": "TBC",
-      "round": "",
-      "venue": "",
-      "status": "scheduled",
       "kickoff": "2027-05-03T19:30+05:30",
+      "home": "TBC",
+      "away": "TBC",
+      "homeShort": "TBC",
       "awayShort": "TBC",
-      "homeShort": "TBC"
+      "status": "scheduled",
+      "venue": "",
+      "round": ""
     },
     {
       "id": "isl-194872",
-      "away": "TBC",
-      "home": "TBC",
-      "round": "",
-      "venue": "",
-      "status": "scheduled",
       "kickoff": "2027-05-08T19:30+05:30",
+      "home": "TBC",
+      "away": "TBC",
+      "homeShort": "TBC",
       "awayShort": "TBC",
-      "homeShort": "TBC"
+      "status": "scheduled",
+      "venue": "",
+      "round": ""
     }
   ],
-  "updatedAt": "2026-12-06T13:31:11.942Z",
-  "seasonLabel": "Indian Super League, 2026-27"
+  "scorers": [
+    {
+      "player": "Borja Martinez Giner",
+      "team": "Bengaluru FC",
+      "goals": 6
+    },
+    {
+      "player": "Raphael Eric Messi Bouli",
+      "team": "Punjab FC",
+      "goals": 5
+    },
+    {
+      "player": "Ake Arnaud Loba",
+      "team": "East Bengal FC",
+      "goals": 4
+    },
+    {
+      "player": "Sebastian Gutierrez Atehortua",
+      "team": "Churchill Brothers SC",
+      "goals": 4
+    },
+    {
+      "player": "Christian Borrego Isabel",
+      "team": "FC Goa",
+      "goals": 4
+    },
+    {
+      "player": "Alaeddine Ajaraie",
+      "team": "NorthEast United FC",
+      "goals": 4
+    },
+    {
+      "player": "Carlos Manuel dos Santos Fortes",
+      "team": "Sporting Club Delhi",
+      "goals": 3
+    },
+    {
+      "player": "Daniel Ramirez Fernandez",
+      "team": "East Bengal FC",
+      "goals": 3
+    },
+    {
+      "player": "Brison Deuben Fernandes",
+      "team": "Chennaiyin FC",
+      "goals": 3
+    },
+    {
+      "player": "Muhammed Nemil Valiyattil",
+      "team": "FC Goa",
+      "goals": 3
+    },
+    {
+      "player": "Juan Sebastian Pena Bermudez",
+      "team": "Sporting Club Delhi",
+      "goals": 3
+    },
+    {
+      "player": "Irfan Yadwad",
+      "team": "Chennaiyin FC",
+      "goals": 3
+    },
+    {
+      "player": "Lee Harry Erwin",
+      "team": "Mohun Bagan Super Giant",
+      "goals": 3
+    },
+    {
+      "player": "Dejan Drazic",
+      "team": "Mohun Bagan Super Giant",
+      "goals": 3
+    },
+    {
+      "player": "Antonio Moyano",
+      "team": "NorthEast United FC",
+      "goals": 3
+    },
+    {
+      "player": "Edmund Lalrindika",
+      "team": "East Bengal FC",
+      "goals": 2
+    },
+    {
+      "player": "Jamie MacLaren",
+      "team": "Mohun Bagan Super Giant",
+      "goals": 2
+    },
+    {
+      "player": "Everton Nascimento de Mendonça",
+      "team": "Odisha FC",
+      "goals": 2
+    },
+    {
+      "player": "Francisco Feuillassier Abalo",
+      "team": "FC Goa",
+      "goals": 2
+    },
+    {
+      "player": "Bipin Singh Thounaojam",
+      "team": "East Bengal FC",
+      "goals": 2
+    },
+    {
+      "player": "Ryan Dale Williams",
+      "team": "Bengaluru FC",
+      "goals": 2
+    },
+    {
+      "player": "Alfred Planas Moya",
+      "team": "Punjab FC",
+      "goals": 2
+    },
+    {
+      "player": "Rodrigo Araujo da Silva Filho",
+      "team": "Sporting Club Delhi",
+      "goals": 2
+    },
+    {
+      "player": "Jithin Madathil Subran",
+      "team": "NorthEast United FC",
+      "goals": 2
+    },
+    {
+      "player": "Ethyan Jesus Gonzalez Morales",
+      "team": "NorthEast United FC",
+      "goals": 2
+    },
+    {
+      "player": "Aman CK",
+      "team": "NorthEast United FC",
+      "goals": 1
+    },
+    {
+      "player": "Miguel Figueira Damasceno",
+      "team": "Mohun Bagan Super Giant",
+      "goals": 1
+    },
+    {
+      "player": "Amey Ganesh Ranawade",
+      "team": "Kerala Blasters FC",
+      "goals": 1
+    },
+    {
+      "player": "Akshat Mehra",
+      "team": "Sporting Club Delhi",
+      "goals": 1
+    },
+    {
+      "player": "Vinith Venkatesh",
+      "team": "Bengaluru FC",
+      "goals": 1
+    },
+    {
+      "player": "Leandro Gaston Otormin Fumero",
+      "team": "Mumbai City FC",
+      "goals": 1
+    },
+    {
+      "player": "Trijoy Savio Dias",
+      "team": "Churchill Brothers SC",
+      "goals": 1
+    },
+    {
+      "player": "Lukasz Zwolinski",
+      "team": "East Bengal FC",
+      "goals": 1
+    },
+    {
+      "player": "Mihailo Perovic",
+      "team": "Bengaluru FC",
+      "goals": 1
+    },
+    {
+      "player": "Andre Jay Green",
+      "team": "Kerala Blasters FC",
+      "goals": 1
+    },
+    {
+      "player": "Vibin Mohanan",
+      "team": "Kerala Blasters FC",
+      "goals": 1
+    },
+    {
+      "player": "Momo Yansane",
+      "team": "Kerala Blasters FC",
+      "goals": 1
+    },
+    {
+      "player": "Gaurav Bora",
+      "team": "Churchill Brothers SC",
+      "goals": 1
+    },
+    {
+      "player": "Nebojsa Kosovic",
+      "team": "Kerala Blasters FC",
+      "goals": 1
+    },
+    {
+      "player": "Mahmoud Eid",
+      "team": "Odisha FC",
+      "goals": 1
+    },
+    {
+      "player": "Ramon de Andrade Souza",
+      "team": "Chennaiyin FC",
+      "goals": 1
+    },
+    {
+      "player": "Freddy Lallawmawma",
+      "team": "Kerala Blasters FC",
+      "goals": 1
+    },
+    {
+      "player": "Moirangthem Thoiba Singh",
+      "team": "Odisha FC",
+      "goals": 1
+    },
+    {
+      "player": "Vishnu Puthiya Valappill",
+      "team": "East Bengal FC",
+      "goals": 1
+    },
+    {
+      "player": "David Lalhlansanga",
+      "team": "East Bengal FC",
+      "goals": 1
+    },
+    {
+      "player": "Konsam Sanathoi Singh",
+      "team": "Punjab FC",
+      "goals": 1
+    },
+    {
+      "player": "Ashutosh Mehta",
+      "team": "Sporting Club Delhi",
+      "goals": 1
+    },
+    {
+      "player": "Soham Varshneya",
+      "team": "Bengaluru FC",
+      "goals": 1
+    },
+    {
+      "player": "Sumeet Passi",
+      "team": "Inter Kashi",
+      "goals": 1
+    },
+    {
+      "player": "Menno Robert Maria Koch",
+      "team": "Bengaluru FC",
+      "goals": 1
+    },
+    {
+      "player": "Emmanuel Imanishimwe",
+      "team": "Chennaiyin FC",
+      "goals": 1
+    },
+    {
+      "player": "Gurkirat Singh",
+      "team": "Punjab FC",
+      "goals": 1
+    },
+    {
+      "player": "Muhammed Ajsal",
+      "team": "Mumbai City FC",
+      "goals": 1
+    },
+    {
+      "player": "Huidrom Thoi Singh",
+      "team": "Inter Kashi",
+      "goals": 1
+    },
+    {
+      "player": "Mohammed Aimen",
+      "team": "Sporting Club Delhi",
+      "goals": 1
+    },
+    {
+      "player": "Zothanpuia",
+      "team": "Mumbai City FC",
+      "goals": 1
+    },
+    {
+      "player": "Alexander Vallejo Minguez",
+      "team": "FC Goa",
+      "goals": 1
+    },
+    {
+      "player": "Sergio Llamas Pardo",
+      "team": "Mumbai City FC",
+      "goals": 1
+    },
+    {
+      "player": "Jitendra Singh",
+      "team": "Inter Kashi",
+      "goals": 1
+    },
+    {
+      "player": "Lalrinliana Hnamte",
+      "team": "Sporting Club Delhi",
+      "goals": 1
+    },
+    {
+      "player": "Liston Colaco",
+      "team": "Mohun Bagan Super Giant",
+      "goals": 1
+    },
+    {
+      "player": "Lallianzuala Chhangte",
+      "team": "Mohun Bagan Super Giant",
+      "goals": 1
+    },
+    {
+      "player": "Manvir Singh",
+      "team": "Mohun Bagan Super Giant",
+      "goals": 1
+    },
+    {
+      "player": "Anirudh Thapa",
+      "team": "Mohun Bagan Super Giant",
+      "goals": 1
+    }
+  ],
+  "updatedAt": "2026-12-06T13:36:05.607Z"
 }
