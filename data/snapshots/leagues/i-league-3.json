@@ -11,16 +11,16 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Godavari FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_18696-logo_small-1782197047.jpg",
+              "team": "Kickstart FC Karnataka",
+              "logo": "https://aiff.b-cdn.net/logos/sm_12772-logo_small-1683175136.png",
               "played": 1,
-              "won": 0,
-              "drawn": 1,
+              "won": 1,
+              "drawn": 0,
               "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 1
+              "gf": 2,
+              "ga": 1,
+              "gd": 1,
+              "points": 3
             },
             {
               "pos": 2,
@@ -37,34 +37,34 @@
             },
             {
               "pos": 3,
-              "team": "BBFS Garhwal Heroes Football Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_10929-logo_small-1699437762.png",
-              "played": 0,
+              "team": "Godavari FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_18696-logo_small-1782197047.jpg",
+              "played": 1,
               "won": 0,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 0,
               "gf": 0,
               "ga": 0,
               "gd": 0,
-              "points": 0
+              "points": 1
             },
             {
               "pos": 4,
-              "team": "Clube De Salgaocar",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_CDSLogoInstagram_1716895626.png",
-              "played": 0,
+              "team": "BBFS Garhwal Heroes Football Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_10929-logo_small-1699437762.png",
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "lost": 1,
+              "gf": 1,
+              "ga": 2,
+              "gd": -1,
               "points": 0
             },
             {
               "pos": 5,
-              "team": "Kickstart FC Karnataka",
-              "logo": "https://aiff.b-cdn.net/logos/sm_12772-logo_small-1683175136.png",
+              "team": "Clube De Salgaocar",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_CDSLogoInstagram_1716895626.png",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -683,5 +683,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-06T10:31:53.900Z"
+  "updatedAt": "2026-12-06T10:36:10.256Z"
 }
