@@ -1815,27 +1815,27 @@
               "pos": 3,
               "team": "Manbazar Vivekananda Sports Academy",
               "logo": "https://aiff.b-cdn.net/logos/sm_20987-logo_small-1750697135.png",
-              "played": 1,
+              "played": 2,
               "won": 0,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 1,
-              "gf": 0,
-              "ga": 3,
+              "gf": 1,
+              "ga": 4,
               "gd": -3,
-              "points": 0
+              "points": 1
             },
             {
               "pos": 4,
               "team": "FAO ACADEMY",
               "logo": "https://aiff.b-cdn.net/logos/12397-Slogo-1576385888.jpeg",
-              "played": 1,
+              "played": 2,
               "won": 0,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 1,
-              "gf": 0,
-              "ga": 4,
+              "gf": 1,
+              "ga": 5,
               "gd": -4,
-              "points": 0
+              "points": 1
             },
             {
               "pos": 5,
@@ -1992,19 +1992,6 @@
             },
             {
               "pos": 4,
-              "team": "Downtown Heroes Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
-              "played": 1,
-              "won": 0,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 0,
-              "ga": 3,
-              "gd": -3,
-              "points": 0
-            },
-            {
-              "pos": 5,
               "team": "Real Kashmir FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 1,
@@ -2017,9 +2004,22 @@
               "points": 0
             },
             {
-              "pos": 6,
+              "pos": 5,
               "team": "Doon City Football Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
+              "played": 1,
+              "won": 0,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 0,
+              "ga": 3,
+              "gd": -3,
+              "points": 0
+            },
+            {
+              "pos": 6,
+              "team": "Downtown Heroes Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -2884,5 +2884,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-06T06:42:09.331Z"
+  "updatedAt": "2026-12-06T06:46:09.766Z"
 }
