@@ -538,8 +538,10 @@
       "away": "Godavari FC",
       "home": "NEROCA FC",
       "venue": "SSA Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-06T03:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-06T03:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 0
     },
     {
       "id": "aiff-77696",
@@ -681,5 +683,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-06T06:01:44.487Z"
+  "updatedAt": "2026-12-06T06:11:18.396Z"
 }

@@ -2763,8 +2763,10 @@
       "away": "Alchemy International FA",
       "home": "Sreenidi Deccan Football Club",
       "venue": "DECCAN ARENA, HYDERABAD",
-      "status": "scheduled",
-      "kickoff": "2026-12-06T03:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-06T03:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 3
     },
     {
       "id": "aiff-77836",
@@ -2882,5 +2884,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-06T05:56:45.613Z"
+  "updatedAt": "2026-12-06T06:11:19.200Z"
 }
