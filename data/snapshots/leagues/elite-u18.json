@@ -1896,6 +1896,19 @@
             },
             {
               "pos": 3,
+              "team": "Lushai Corner FA",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_LOGOFINAL4x_1782132019.png",
+              "played": 3,
+              "won": 1,
+              "drawn": 1,
+              "lost": 1,
+              "gf": 5,
+              "ga": 4,
+              "gd": 1,
+              "points": 4
+            },
+            {
+              "pos": 4,
               "team": "FOOTBALL 4 CHANGE ACADEMY",
               "logo": "https://aiff.b-cdn.net/logos/sm_12771-logo_small-1628786764.png",
               "played": 3,
@@ -1908,30 +1921,17 @@
               "points": 4
             },
             {
-              "pos": 4,
-              "team": "Lushai Corner FA",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_LOGOFINAL4x_1782132019.png",
-              "played": 2,
-              "won": 1,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 4,
-              "ga": 3,
-              "gd": 1,
-              "points": 3
-            },
-            {
               "pos": 5,
               "team": "Shillong Lajong FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_8012-logo_small-1795593490.png",
-              "played": 2,
+              "played": 3,
               "won": 0,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 2,
-              "gf": 3,
-              "ga": 7,
+              "gf": 4,
+              "ga": 8,
               "gd": -4,
-              "points": 0
+              "points": 1
             },
             {
               "pos": 6,
@@ -1992,6 +1992,19 @@
             },
             {
               "pos": 4,
+              "team": "Downtown Heroes Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
+              "played": 1,
+              "won": 0,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 0,
+              "ga": 3,
+              "gd": -3,
+              "points": 0
+            },
+            {
+              "pos": 5,
               "team": "Real Kashmir FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 1,
@@ -2004,22 +2017,9 @@
               "points": 0
             },
             {
-              "pos": 5,
+              "pos": 6,
               "team": "Doon City Football Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
-              "played": 1,
-              "won": 0,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 0,
-              "ga": 3,
-              "gd": -3,
-              "points": 0
-            },
-            {
-              "pos": 6,
-              "team": "Downtown Heroes Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -2880,15 +2880,15 @@
       "goals": 12
     },
     {
-      "player": "SHOURYAJEET PATIL",
-      "team": "Pune Krida Prabhodhini Academy",
-      "goals": 10
-    },
-    {
       "player": "TAKHELLAMBAM NEWTON MEITEI",
       "team": "Football Club Mangalore",
       "goals": 10
+    },
+    {
+      "player": "SHOURYAJEET PATIL",
+      "team": "Pune Krida Prabhodhini Academy",
+      "goals": 10
     }
   ],
-  "updatedAt": "2026-12-06T09:36:54.755Z"
+  "updatedAt": "2026-12-06T09:41:07.736Z"
 }
