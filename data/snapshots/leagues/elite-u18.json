@@ -2795,8 +2795,10 @@
       "away": "TYDA",
       "home": "CLASSIC FOOTBALL ACADEMY",
       "venue": "LOITANG FOOTBALL ARENA",
-      "status": "scheduled",
-      "kickoff": "2026-12-06T08:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-06T08:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 0
     },
     {
       "id": "aiff-75966",
@@ -2882,15 +2884,15 @@
       "goals": 12
     },
     {
-      "player": "SHOURYAJEET PATIL",
-      "team": "Pune Krida Prabhodhini Academy",
-      "goals": 10
-    },
-    {
       "player": "TAKHELLAMBAM NEWTON MEITEI",
       "team": "Football Club Mangalore",
       "goals": 10
+    },
+    {
+      "player": "SHOURYAJEET PATIL",
+      "team": "Pune Krida Prabhodhini Academy",
+      "goals": 10
     }
   ],
-  "updatedAt": "2026-12-06T10:27:00.638Z"
+  "updatedAt": "2026-12-06T10:31:10.235Z"
 }
