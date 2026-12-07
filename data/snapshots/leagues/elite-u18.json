@@ -2739,8 +2739,10 @@
       "away": "Pune Pioneers F.C.",
       "home": "Football Club Mangalore",
       "venue": "Yenepoya Soccer Ground, Mangalore",
-      "status": "scheduled",
-      "kickoff": "2026-12-07T10:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-07T10:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 0
     },
     {
       "id": "aiff-76566",
@@ -3014,5 +3016,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-07T13:06:16.453Z"
+  "updatedAt": "2026-12-07T13:07:41.341Z"
 }
