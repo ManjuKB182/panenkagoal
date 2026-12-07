@@ -4375,9 +4375,25 @@
       "kickoff": "2026-12-07T13:30:00+05:30",
       "home": "Stride Sports Football Club",
       "away": "Parikrma FC",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "Bangalore Football Stadium",
-      "round": "League"
+      "round": "League",
+      "homeScore": 2,
+      "awayScore": 1,
+      "goals": [
+        {
+          "player": "Vikupu P Swu",
+          "team": "Stride Sports Football Club"
+        },
+        {
+          "player": "Lanchungrei Pamei",
+          "team": "Stride Sports Football Club"
+        },
+        {
+          "player": "Thangjalen Haokip",
+          "team": "Parikrma FC"
+        }
+      ]
     },
     {
       "id": "aiff-76287",
@@ -4543,6 +4559,11 @@
       "goals": 5
     },
     {
+      "player": "Thangjalen Haokip",
+      "team": "Parikrma FC",
+      "goals": 5
+    },
+    {
       "team": "FC Bengaluru United",
       "player": "Ribhav Sardesai",
       "goals": 4
@@ -4620,11 +4641,6 @@
     {
       "team": "Sporting Club Bengaluru",
       "player": "V Vignesh",
-      "goals": 4
-    },
-    {
-      "team": "Parikrma FC",
-      "player": "Thangjalen Haokip",
       "goals": 4
     },
     {
@@ -4935,6 +4951,11 @@
     {
       "team": "MEG & Centre FC",
       "player": "Gladson M Cheriyan",
+      "goals": 2
+    },
+    {
+      "player": "Vikupu P Swu",
+      "team": "Stride Sports Football Club",
       "goals": 2
     },
     {
@@ -5298,11 +5319,6 @@
       "goals": 1
     },
     {
-      "team": "Stride Sports Football Club",
-      "player": "Vikupu P Swu",
-      "goals": 1
-    },
-    {
       "team": "ASC Football Club",
       "player": "Loukrakpam Premson Singh",
       "goals": 1
@@ -5421,7 +5437,12 @@
       "team": "Bengaluru Football Club",
       "player": "Hrishikesh Charan Manavathi",
       "goals": 1
+    },
+    {
+      "player": "Lanchungrei Pamei",
+      "team": "Stride Sports Football Club",
+      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-07T13:07:55.511Z"
+  "updatedAt": "2026-12-07T13:16:37.810Z"
 }
