@@ -283,8 +283,10 @@
       "away": "Chanmari FC",
       "home": "Nagaland United Sports Club",
       "venue": "Chümoukedima Football Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-07T13:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-07T13:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 3
     },
     {
       "id": "aiff-75340",
@@ -426,5 +428,5 @@
       "goals": 2
     }
   ],
-  "updatedAt": "2026-12-07T15:27:11.094Z"
+  "updatedAt": "2026-12-07T15:36:11.066Z"
 }
