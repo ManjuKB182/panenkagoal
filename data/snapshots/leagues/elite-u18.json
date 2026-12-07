@@ -1621,6 +1621,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Football Club Mangalore",
+              "logo": "https://aiff.b-cdn.net/logos/sm_12360-logo_small-1767855249.png",
+              "played": 8,
+              "won": 7,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 33,
+              "ga": 11,
+              "gd": 22,
+              "points": 21
+            },
+            {
+              "pos": 2,
               "team": "Pune Krida Prabhodhini Academy",
               "logo": "https://aiff.b-cdn.net/logos/sm_13798-logo_small-1689603467.png",
               "played": 7,
@@ -1633,7 +1646,7 @@
               "points": 18
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "FC Goa",
               "logo": "https://aiff.b-cdn.net/logos/11041-logo-1516860996.png",
               "played": 8,
@@ -1646,29 +1659,16 @@
               "points": 18
             },
             {
-              "pos": 3,
-              "team": "Football Club Mangalore",
-              "logo": "https://aiff.b-cdn.net/logos/sm_12360-logo_small-1767855249.png",
-              "played": 7,
-              "won": 6,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 31,
-              "ga": 11,
-              "gd": 20,
-              "points": 18
-            },
-            {
               "pos": 4,
               "team": "Pune Pioneers F.C.",
               "logo": "https://aiff.b-cdn.net/uploads/sm_LogoPNGTransparent1_1672215528.png",
-              "played": 5,
+              "played": 6,
               "won": 1,
               "drawn": 0,
-              "lost": 4,
+              "lost": 5,
               "gf": 8,
-              "ga": 19,
-              "gd": -11,
+              "ga": 21,
+              "gd": -13,
               "points": 3
             },
             {
@@ -3009,10 +3009,10 @@
       "goals": 12
     },
     {
-      "player": "SHOURYAJEET PATIL",
-      "team": "Pune Krida Prabhodhini Academy",
+      "player": "MOHAMED NIHAD SINAN",
+      "team": "Football Club Mangalore",
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-07T12:37:28.341Z"
+  "updatedAt": "2026-12-07T12:46:10.467Z"
 }
