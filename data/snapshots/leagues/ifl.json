@@ -11,19 +11,32 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Nagaland United Sports Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_20306-logo_small-1795593358.png",
-              "played": 5,
+              "team": "Chanmari FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8220-logo_small-1795592923.png",
+              "played": 6,
               "won": 4,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 1,
-              "gf": 11,
-              "ga": 5,
-              "gd": 6,
-              "points": 12
+              "gf": 14,
+              "ga": 7,
+              "gd": 7,
+              "points": 13
             },
             {
               "pos": 2,
+              "team": "Nagaland United Sports Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_20306-logo_small-1795593358.png",
+              "played": 6,
+              "won": 4,
+              "drawn": 0,
+              "lost": 2,
+              "gf": 13,
+              "ga": 8,
+              "gd": 5,
+              "points": 12
+            },
+            {
+              "pos": 3,
               "team": "Sreenidi Deccan Football Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_12959-logo_small-1795593529.png",
               "played": 6,
@@ -36,7 +49,7 @@
               "points": 11
             },
             {
-              "pos": 3,
+              "pos": 4,
               "team": "Gokulam Kerala FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11821-logo_small-1795593246.png",
               "played": 4,
@@ -49,7 +62,7 @@
               "points": 9
             },
             {
-              "pos": 4,
+              "pos": 5,
               "team": "Dempo Sports Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_8008-logo_small-1795593147.png",
               "played": 6,
@@ -60,19 +73,6 @@
               "ga": 10,
               "gd": -2,
               "points": 9
-            },
-            {
-              "pos": 5,
-              "team": "Chanmari FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_8220-logo_small-1795592923.png",
-              "played": 4,
-              "won": 2,
-              "drawn": 1,
-              "lost": 1,
-              "gf": 8,
-              "ga": 5,
-              "gd": 3,
-              "points": 7
             },
             {
               "pos": 6,
@@ -426,5 +426,5 @@
       "goals": 2
     }
   ],
-  "updatedAt": "2026-12-07T15:17:08.581Z"
+  "updatedAt": "2026-12-07T15:21:07.264Z"
 }
