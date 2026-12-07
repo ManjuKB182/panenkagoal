@@ -4400,9 +4400,17 @@
       "kickoff": "2026-12-07T16:00:00+05:30",
       "home": "Bangalore City FC",
       "away": "HAL Sports Club",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "Bangalore Football Stadium",
-      "round": "League"
+      "round": "League",
+      "homeScore": 0,
+      "awayScore": 1,
+      "goals": [
+        {
+          "player": "Pramod Kumar Vate",
+          "team": "HAL Sports Club"
+        }
+      ]
     },
     {
       "id": "aiff-76265",
@@ -4644,6 +4652,11 @@
       "goals": 4
     },
     {
+      "player": "Pramod Kumar Vate",
+      "team": "HAL Sports Club",
+      "goals": 3
+    },
+    {
       "team": "HAL Sports Club",
       "player": "Dipankar Hazarika",
       "goals": 3
@@ -4771,11 +4784,6 @@
     {
       "team": "United Stars Football Club",
       "player": "Magesh S",
-      "goals": 2
-    },
-    {
-      "team": "HAL Sports Club",
-      "player": "Pramod Kumar Vate",
       "goals": 2
     },
     {
@@ -5444,5 +5452,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-07T13:17:36.444Z"
+  "updatedAt": "2026-12-07T13:21:34.249Z"
 }
