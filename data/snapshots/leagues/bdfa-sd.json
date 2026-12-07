@@ -4261,28 +4261,28 @@
     },
     {
       "id": "aiff-76290",
-      "kickoff": "2026-12-04T13:30:00+05:30",
-      "home": "Parikrma FC",
       "away": "FC Bengaluru United",
-      "status": "ft",
-      "venue": "Bangalore Football Stadium",
-      "round": "League",
-      "homeScore": 0,
-      "awayScore": 3,
+      "home": "Parikrma FC",
       "goals": [
         {
-          "player": "Akshunna  Tyagi",
-          "team": "FC Bengaluru United"
+          "team": "FC Bengaluru United",
+          "player": "Akshunna  Tyagi"
         },
         {
-          "player": "Ribhav Sardesai",
-          "team": "FC Bengaluru United"
+          "team": "FC Bengaluru United",
+          "player": "Ribhav Sardesai"
         },
         {
-          "player": "Arjun  Gouda M",
-          "team": "FC Bengaluru United"
+          "team": "FC Bengaluru United",
+          "player": "Arjun  Gouda M"
         }
-      ]
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-12-04T13:30:00+05:30",
+      "awayScore": 3,
+      "homeScore": 0
     },
     {
       "id": "aiff-76284",
@@ -4310,71 +4310,71 @@
     },
     {
       "id": "aiff-73518",
-      "kickoff": "2026-12-04T11:00:00+05:30",
-      "home": "United Stars Football Club",
       "away": "MEG & Centre FC",
-      "status": "ft",
-      "venue": "Bangalore Football Stadium",
-      "round": "League",
-      "homeScore": 2,
-      "awayScore": 2,
+      "home": "United Stars Football Club",
       "goals": [
         {
-          "player": "Vinay R",
-          "team": "United Stars Football Club"
+          "team": "United Stars Football Club",
+          "player": "Vinay R"
         },
         {
-          "player": "Vinay R",
-          "team": "United Stars Football Club"
+          "team": "United Stars Football Club",
+          "player": "Vinay R"
         },
         {
-          "player": "Ahmad Asrarul Hug",
-          "team": "MEG & Centre FC"
+          "team": "MEG & Centre FC",
+          "player": "Ahmad Asrarul Hug"
         },
         {
-          "player": "Phanggoulien Singsit",
-          "team": "MEG & Centre FC"
+          "team": "MEG & Centre FC",
+          "player": "Phanggoulien Singsit"
         }
-      ]
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-12-04T11:00:00+05:30",
+      "awayScore": 2,
+      "homeScore": 2
     },
     {
       "id": "aiff-76285",
-      "kickoff": "2026-12-05T09:10:00+05:30",
-      "home": "Bengaluru Football Club",
       "away": "South United FC",
-      "status": "ft",
-      "venue": "HAL SC, Ground",
-      "round": "League",
-      "homeScore": 2,
-      "awayScore": 3,
+      "home": "Bengaluru Football Club",
       "goals": [
         {
-          "player": "Hrishikesh Charan Manavathi",
-          "team": "Bengaluru Football Club"
+          "team": "Bengaluru Football Club",
+          "player": "Hrishikesh Charan Manavathi"
         },
         {
-          "player": "Mustafa Shaikh",
-          "team": "South United FC"
+          "team": "South United FC",
+          "player": "Mustafa Shaikh"
         },
         {
-          "player": "Shogouhou",
-          "team": "South United FC"
+          "team": "South United FC",
+          "player": "Shogouhou"
         },
         {
-          "player": "Ningthoukhongjam Rishi Singh",
-          "team": "Bengaluru Football Club"
+          "team": "Bengaluru Football Club",
+          "player": "Ningthoukhongjam Rishi Singh"
         },
         {
-          "player": "Shogouhou",
-          "team": "South United FC"
+          "team": "South United FC",
+          "player": "Shogouhou"
         }
-      ]
+      ],
+      "round": "League",
+      "venue": "HAL SC, Ground",
+      "status": "ft",
+      "kickoff": "2026-12-05T09:10:00+05:30",
+      "awayScore": 3,
+      "homeScore": 2
     },
     {
-      "id": "aiff-76287",
-      "kickoff": "2026-12-07T16:00:00+05:30",
-      "home": "Bangalore City FC",
-      "away": "HAL Sports Club",
+      "id": "aiff-76291",
+      "kickoff": "2026-12-07T13:30:00+05:30",
+      "home": "Stride Sports Football Club",
+      "away": "Parikrma FC",
       "status": "scheduled",
       "venue": "Bangalore Football Stadium",
       "round": "League"
@@ -4428,13 +4428,13 @@
       "goals": 11
     },
     {
-      "player": "Akshunna  Tyagi",
       "team": "FC Bengaluru United",
+      "player": "Akshunna  Tyagi",
       "goals": 11
     },
     {
-      "player": "Ningthoukhongjam Rishi Singh",
       "team": "Bengaluru Football Club",
+      "player": "Ningthoukhongjam Rishi Singh",
       "goals": 9
     },
     {
@@ -4518,8 +4518,8 @@
       "goals": 5
     },
     {
-      "player": "Mustafa Shaikh",
       "team": "South United FC",
+      "player": "Mustafa Shaikh",
       "goals": 5
     },
     {
@@ -4543,8 +4543,8 @@
       "goals": 5
     },
     {
-      "player": "Ribhav Sardesai",
       "team": "FC Bengaluru United",
+      "player": "Ribhav Sardesai",
       "goals": 4
     },
     {
@@ -4613,8 +4613,8 @@
       "goals": 4
     },
     {
-      "player": "Shogouhou",
       "team": "South United FC",
+      "player": "Shogouhou",
       "goals": 4
     },
     {
@@ -4738,8 +4738,8 @@
       "goals": 3
     },
     {
-      "player": "Vinay R",
       "team": "United Stars Football Club",
+      "player": "Vinay R",
       "goals": 3
     },
     {
@@ -4958,8 +4958,8 @@
       "goals": 2
     },
     {
-      "player": "Arjun  Gouda M",
       "team": "FC Bengaluru United",
+      "player": "Arjun  Gouda M",
       "goals": 2
     },
     {
@@ -5408,20 +5408,20 @@
       "goals": 1
     },
     {
+      "team": "MEG & Centre FC",
       "player": "Ahmad Asrarul Hug",
-      "team": "MEG & Centre FC",
       "goals": 1
     },
     {
+      "team": "MEG & Centre FC",
       "player": "Phanggoulien Singsit",
-      "team": "MEG & Centre FC",
       "goals": 1
     },
     {
-      "player": "Hrishikesh Charan Manavathi",
       "team": "Bengaluru Football Club",
+      "player": "Hrishikesh Charan Manavathi",
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-07T07:46:41.433Z"
+  "updatedAt": "2026-12-07T07:47:47.306Z"
 }
