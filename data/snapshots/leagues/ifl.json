@@ -312,7 +312,7 @@
       "home": "FC Bengaluru United",
       "venue": "Bangalore Football Stadium",
       "status": "scheduled",
-      "kickoff": "2026-12-09T10:30:00.000Z"
+      "kickoff": "2026-12-09T10:00:00.000Z"
     },
     {
       "id": "aiff-75343",
@@ -409,6 +409,30 @@
       "venue": "Rajiv Gandhi Stadium",
       "status": "scheduled",
       "kickoff": "2027-01-02T13:00:00.000Z"
+    },
+    {
+      "id": "aiff-75355",
+      "kickoff": "2027-01-03T10:30:00.000Z",
+      "home": "Sreenidi Deccan Football Club",
+      "away": "Samaleswari SC",
+      "status": "scheduled",
+      "venue": "Deccan Arena"
+    },
+    {
+      "id": "aiff-75356",
+      "kickoff": "2027-01-03T13:00:00.000Z",
+      "home": "FC Bengaluru United",
+      "away": "Gokulam Kerala FC",
+      "status": "scheduled",
+      "venue": "Bangalore Football Stadium"
+    },
+    {
+      "id": "aiff-75358",
+      "kickoff": "2027-01-04T13:00:00.000Z",
+      "home": "Nagaland United Sports Club",
+      "away": "Rajasthan United Football Club",
+      "status": "scheduled",
+      "venue": "Chümoukedima Football Stadium"
     }
   ],
   "scorers": [
@@ -438,5 +462,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-08T15:26:44.236Z"
+  "updatedAt": "2026-12-08T15:31:21.410Z"
 }
