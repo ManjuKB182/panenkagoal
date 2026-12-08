@@ -578,8 +578,10 @@
       "away": "Clube De Salgaocar",
       "home": "Godavari FC",
       "venue": "SSA Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-08T08:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-08T08:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1
     },
     {
       "id": "aiff-77700",
@@ -689,5 +691,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-08T11:06:08.949Z"
+  "updatedAt": "2026-12-08T11:07:19.641Z"
 }
