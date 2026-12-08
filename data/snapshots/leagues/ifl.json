@@ -293,8 +293,10 @@
       "away": "Rajasthan United Football Club",
       "home": "Dempo Sports Club",
       "venue": "PJN Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-08T10:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-08T10:30:00.000Z",
+      "homeScore": 3,
+      "awayScore": 0
     },
     {
       "id": "aiff-75341",
@@ -426,15 +428,15 @@
       "goals": 4
     },
     {
-      "player": "Laximanrao Rane",
-      "team": "Dempo Sports Club",
-      "goals": 3
-    },
-    {
       "player": "Jorge Rolando PEREYRA  DIAZ",
       "team": "SAMALESWARI SPORTING",
       "goals": 3
+    },
+    {
+      "player": "Laximanrao Rane",
+      "team": "Dempo Sports Club",
+      "goals": 3
     }
   ],
-  "updatedAt": "2026-12-08T13:02:10.819Z"
+  "updatedAt": "2026-12-08T13:11:39.558Z"
 }
