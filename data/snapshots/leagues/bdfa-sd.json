@@ -4372,45 +4372,45 @@
     },
     {
       "id": "aiff-76291",
-      "kickoff": "2026-12-07T13:30:00+05:30",
-      "home": "Stride Sports Football Club",
       "away": "Parikrma FC",
-      "status": "ft",
-      "venue": "Bangalore Football Stadium",
-      "round": "League",
-      "homeScore": 2,
-      "awayScore": 1,
+      "home": "Stride Sports Football Club",
       "goals": [
         {
-          "player": "Vikupu P Swu",
-          "team": "Stride Sports Football Club"
+          "team": "Stride Sports Football Club",
+          "player": "Vikupu P Swu"
         },
         {
-          "player": "Lanchungrei Pamei",
-          "team": "Stride Sports Football Club"
+          "team": "Stride Sports Football Club",
+          "player": "Lanchungrei Pamei"
         },
         {
-          "player": "Thangjalen Haokip",
-          "team": "Parikrma FC"
+          "team": "Parikrma FC",
+          "player": "Thangjalen Haokip"
         }
-      ]
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-12-07T13:30:00+05:30",
+      "awayScore": 1,
+      "homeScore": 2
     },
     {
       "id": "aiff-76287",
-      "kickoff": "2026-12-07T16:00:00+05:30",
-      "home": "Bangalore City FC",
       "away": "HAL Sports Club",
-      "status": "ft",
-      "venue": "Bangalore Football Stadium",
-      "round": "League",
-      "homeScore": 0,
-      "awayScore": 1,
+      "home": "Bangalore City FC",
       "goals": [
         {
-          "player": "Pramod Kumar Vate",
-          "team": "HAL Sports Club"
+          "team": "HAL Sports Club",
+          "player": "Pramod Kumar Vate"
         }
-      ]
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-12-07T16:00:00+05:30",
+      "awayScore": 1,
+      "homeScore": 0
     },
     {
       "id": "aiff-76265",
@@ -4567,8 +4567,8 @@
       "goals": 5
     },
     {
-      "player": "Thangjalen Haokip",
       "team": "Parikrma FC",
+      "player": "Thangjalen Haokip",
       "goals": 5
     },
     {
@@ -4652,8 +4652,8 @@
       "goals": 4
     },
     {
-      "player": "Pramod Kumar Vate",
       "team": "HAL Sports Club",
+      "player": "Pramod Kumar Vate",
       "goals": 3
     },
     {
@@ -4962,8 +4962,8 @@
       "goals": 2
     },
     {
-      "player": "Vikupu P Swu",
       "team": "Stride Sports Football Club",
+      "player": "Vikupu P Swu",
       "goals": 2
     },
     {
@@ -5447,10 +5447,10 @@
       "goals": 1
     },
     {
-      "player": "Lanchungrei Pamei",
       "team": "Stride Sports Football Club",
+      "player": "Lanchungrei Pamei",
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-08T08:16:30.551Z"
+  "updatedAt": "2026-12-08T08:17:34.490Z"
 }
