@@ -37,6 +37,19 @@
             },
             {
               "pos": 3,
+              "team": "Gokulam Kerala FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11821-logo_small-1795593246.png",
+              "played": 6,
+              "won": 4,
+              "drawn": 0,
+              "lost": 2,
+              "gf": 11,
+              "ga": 7,
+              "gd": 4,
+              "points": 12
+            },
+            {
+              "pos": 4,
               "team": "Dempo Sports Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_8008-logo_small-1795593147.png",
               "played": 7,
@@ -49,7 +62,7 @@
               "points": 12
             },
             {
-              "pos": 4,
+              "pos": 5,
               "team": "Sreenidi Deccan Football Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_12959-logo_small-1795593529.png",
               "played": 6,
@@ -62,20 +75,20 @@
               "points": 11
             },
             {
-              "pos": 5,
-              "team": "Gokulam Kerala FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11821-logo_small-1795593246.png",
-              "played": 4,
-              "won": 3,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 7,
-              "ga": 5,
-              "gd": 2,
-              "points": 9
+              "pos": 6,
+              "team": "Real Kashmir FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
+              "played": 6,
+              "won": 2,
+              "drawn": 2,
+              "lost": 2,
+              "gf": 9,
+              "ga": 9,
+              "gd": 0,
+              "points": 8
             },
             {
-              "pos": 6,
+              "pos": 7,
               "team": "Rajasthan United Football Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_13472-logo_small-1795593406.png",
               "played": 7,
@@ -86,19 +99,6 @@
               "ga": 10,
               "gd": -2,
               "points": 7
-            },
-            {
-              "pos": 7,
-              "team": "Real Kashmir FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
-              "played": 5,
-              "won": 1,
-              "drawn": 2,
-              "lost": 2,
-              "gf": 8,
-              "ga": 9,
-              "gd": -1,
-              "points": 5
             },
             {
               "pos": 8,
@@ -438,5 +438,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-08T15:07:06.123Z"
+  "updatedAt": "2026-12-08T15:22:04.644Z"
 }
