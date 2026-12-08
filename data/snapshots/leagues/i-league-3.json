@@ -568,8 +568,10 @@
       "away": "Kickstart FC Karnataka",
       "home": "NEROCA FC",
       "venue": "SSA Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-08T03:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-08T03:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 2
     },
     {
       "id": "aiff-77699",
@@ -687,5 +689,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-08T06:01:39.302Z"
+  "updatedAt": "2026-12-08T06:06:10.966Z"
 }
