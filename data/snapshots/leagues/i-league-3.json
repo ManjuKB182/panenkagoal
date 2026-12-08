@@ -588,8 +588,10 @@
       "away": "NONGKSEH SPORT & CULTURAL CLUB",
       "home": "BBFS Garhwal Heroes Football Club",
       "venue": "SSA Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-08T13:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-08T13:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 2
     },
     {
       "id": "aiff-77701",
@@ -691,5 +693,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-08T15:52:08.974Z"
+  "updatedAt": "2026-12-08T16:02:06.808Z"
 }
