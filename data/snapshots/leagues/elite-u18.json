@@ -1992,19 +1992,6 @@
             },
             {
               "pos": 4,
-              "team": "Downtown Heroes Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
-              "played": 1,
-              "won": 0,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 0,
-              "ga": 3,
-              "gd": -3,
-              "points": 0
-            },
-            {
-              "pos": 5,
               "team": "Real Kashmir FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 1,
@@ -2017,9 +2004,22 @@
               "points": 0
             },
             {
-              "pos": 6,
+              "pos": 5,
               "team": "Doon City Football Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
+              "played": 1,
+              "won": 0,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 0,
+              "ga": 3,
+              "gd": -3,
+              "points": 0
+            },
+            {
+              "pos": 6,
+              "team": "Downtown Heroes Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -2906,7 +2906,7 @@
       "id": "aiff-77839",
       "away": "Mohun Bagan Super Giant",
       "home": "FAO ACADEMY",
-      "venue": "CAPITAL GROUND/7th BATALION GROUND",
+      "venue": "BFA, Unit-1 Ground, BBSR",
       "status": "scheduled",
       "kickoff": "2026-12-09T04:30:00.000Z"
     },
@@ -2988,7 +2988,31 @@
       "home": "FC Goa",
       "venue": "FC Goa, Monte De Guirim",
       "status": "scheduled",
-      "kickoff": "2026-12-10T09:30:00.000Z"
+      "kickoff": "2026-12-10T10:15:00.000Z"
+    },
+    {
+      "id": "aiff-76385",
+      "kickoff": "2026-12-10T03:30:00.000Z",
+      "home": "Sports Mania",
+      "away": "City FC Pune",
+      "status": "scheduled",
+      "venue": "City Sports Arena, Moshi, PCMC"
+    },
+    {
+      "id": "aiff-76383",
+      "kickoff": "2026-12-10T10:30:00.000Z",
+      "home": "Football Club Mangalore",
+      "away": "Pune Krida Prabhodhini Academy",
+      "status": "scheduled",
+      "venue": "Yenepoya Soccer Ground, Mangalore"
+    },
+    {
+      "id": "aiff-75928",
+      "kickoff": "2026-12-11T03:00:00.000Z",
+      "home": "Bravo Football",
+      "away": "Community Football Club India ",
+      "status": "scheduled",
+      "venue": "Late. Pramod Mahajan Sports Complex, Shimpoli"
     }
   ],
   "scorers": [
@@ -3018,5 +3042,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-07T16:27:30.393Z"
+  "updatedAt": "2026-12-08T05:16:14.399Z"
 }
