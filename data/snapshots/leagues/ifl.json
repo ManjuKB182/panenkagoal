@@ -303,8 +303,10 @@
       "away": "Real Kashmir FC",
       "home": "Gokulam Kerala FC",
       "venue": "EMS Corporation Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-08T13:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-08T13:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 1
     },
     {
       "id": "aiff-75342",
@@ -462,5 +464,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-08T15:32:14.497Z"
+  "updatedAt": "2026-12-08T15:46:07.624Z"
 }
