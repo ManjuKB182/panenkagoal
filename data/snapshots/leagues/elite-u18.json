@@ -1968,14 +1968,14 @@
               "pos": 2,
               "team": "Punjab FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11135-logo_small-1757679563.png",
-              "played": 1,
-              "won": 1,
+              "played": 2,
+              "won": 2,
               "drawn": 0,
               "lost": 0,
-              "gf": 3,
+              "gf": 6,
               "ga": 1,
-              "gd": 2,
-              "points": 3
+              "gd": 5,
+              "points": 6
             },
             {
               "pos": 3,
@@ -1992,8 +1992,8 @@
             },
             {
               "pos": 4,
-              "team": "Doon City Football Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
+              "team": "Real Kashmir FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -2018,15 +2018,15 @@
             },
             {
               "pos": 6,
-              "team": "Real Kashmir FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
-              "played": 1,
+              "team": "Doon City Football Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
+              "played": 2,
               "won": 0,
               "drawn": 0,
-              "lost": 1,
+              "lost": 2,
               "gf": 0,
-              "ga": 3,
-              "gd": -3,
+              "ga": 6,
+              "gd": -6,
               "points": 0
             }
           ]
@@ -2966,7 +2966,7 @@
       "home": "AIFF FIFA Talent Academy, Odisha",
       "venue": "ODISHA FOOTBALL ACADEMY GROUND, BHUBANESWAR, ODISHA",
       "status": "scheduled",
-      "kickoff": "2026-12-09T08:30:00.000Z"
+      "kickoff": "2026-12-09T09:45:00.000Z"
     },
     {
       "id": "aiff-76568",
@@ -2996,9 +2996,9 @@
       "id": "aiff-76385",
       "away": "City FC Pune",
       "home": "Sports Mania",
-      "venue": "City Sports Arena, Moshi, PCMC",
+      "venue": "Hotfut, Bawdhan",
       "status": "scheduled",
-      "kickoff": "2026-12-10T03:30:00.000Z"
+      "kickoff": "2026-12-10T10:00:00.000Z"
     },
     {
       "id": "aiff-76383",
@@ -3023,6 +3023,14 @@
       "away": "Premier Sporting Football Academy",
       "status": "scheduled",
       "venue": "SUDEVA DELHI FC GROUND"
+    },
+    {
+      "id": "aiff-78210",
+      "kickoff": "2026-12-12T09:30:00.000Z",
+      "home": "Real Kashmir FC",
+      "away": "Downtown Heroes Football Club",
+      "status": "scheduled",
+      "venue": "TRC GROUND, SRINAGAR"
     }
   ],
   "scorers": [
@@ -3052,5 +3060,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-08T11:48:36.890Z"
+  "updatedAt": "2026-12-09T04:16:16.202Z"
 }
