@@ -815,7 +815,9 @@
       "away": "FC Goa",
       "homeShort": "OFC",
       "awayShort": "FCG",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
       "venue": "Kalinga Stadium, Bhubaneswar",
       "round": "Match 46"
     },
@@ -2433,5 +2435,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-07T00:34:35.187Z"
+  "updatedAt": "2026-12-09T11:32:07.357Z"
 }
