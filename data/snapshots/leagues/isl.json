@@ -828,7 +828,9 @@
       "away": "Bengaluru FC",
       "homeShort": "MBSG",
       "awayShort": "BFC",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
       "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
       "round": "Match 47"
     },
@@ -2435,5 +2437,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-09T13:32:07.866Z"
+  "updatedAt": "2026-12-09T14:02:17.178Z"
 }
