@@ -1719,14 +1719,14 @@
               "pos": 2,
               "team": "PFC Kerala",
               "logo": "https://aiff.b-cdn.net/uploads/sm_PFCKeralaPngLogo_1747911403.png",
-              "played": 3,
-              "won": 3,
+              "played": 4,
+              "won": 4,
               "drawn": 0,
               "lost": 0,
-              "gf": 8,
+              "gf": 14,
               "ga": 0,
-              "gd": 8,
-              "points": 9
+              "gd": 14,
+              "points": 12
             },
             {
               "pos": 3,
@@ -1758,13 +1758,13 @@
               "pos": 5,
               "team": "Dream Big Soccer School India, Karur",
               "logo": "https://aiff.b-cdn.net/uploads/sm_6179069582631876666120_1698129099.jpg",
-              "played": 4,
+              "played": 5,
               "won": 1,
               "drawn": 0,
-              "lost": 3,
+              "lost": 4,
               "gf": 5,
-              "ga": 13,
-              "gd": -8,
+              "ga": 19,
+              "gd": -14,
               "points": 3
             },
             {
@@ -2977,8 +2977,10 @@
       "away": "Manbazar Vivekananda Sports Academy",
       "home": "AIFF FIFA Talent Academy, Odisha",
       "venue": "ODISHA FOOTBALL ACADEMY GROUND, BHUBANESWAR, ODISHA",
-      "status": "scheduled",
-      "kickoff": "2026-12-09T09:45:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-09T09:45:00.000Z",
+      "homeScore": 4,
+      "awayScore": 0
     },
     {
       "id": "aiff-76568",
@@ -3072,5 +3074,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-09T12:26:51.372Z"
+  "updatedAt": "2026-12-09T12:31:23.277Z"
 }
