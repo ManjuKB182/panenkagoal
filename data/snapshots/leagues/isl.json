@@ -11,35 +11,35 @@
           "rows": [
             {
               "pos": 1,
-              "prevPos": 8,
-              "team": "Mohun Bagan Super Giant",
-              "short": "MBSG",
-              "logo": "/logos/isl/1874.png",
-              "played": 8,
-              "won": 6,
-              "drawn": 1,
-              "lost": 1,
-              "gf": 13,
-              "ga": 8,
-              "gd": 5,
-              "points": 19,
-              "form": "WWWWD"
-            },
-            {
-              "pos": 2,
               "prevPos": 1,
               "team": "Bengaluru FC",
               "short": "BFC",
               "logo": "/logos/isl/656.png",
-              "played": 6,
-              "won": 5,
+              "played": 7,
+              "won": 6,
               "drawn": 1,
               "lost": 0,
-              "gf": 12,
+              "gf": 13,
               "ga": 5,
-              "gd": 7,
-              "points": 16,
-              "form": "WDWWW"
+              "gd": 8,
+              "points": 19,
+              "form": "DWWWW"
+            },
+            {
+              "pos": 2,
+              "prevPos": 8,
+              "team": "Mohun Bagan Super Giant",
+              "short": "MBSG",
+              "logo": "/logos/isl/1874.png",
+              "played": 9,
+              "won": 6,
+              "drawn": 1,
+              "lost": 2,
+              "gf": 13,
+              "ga": 9,
+              "gd": 4,
+              "points": 19,
+              "form": "WWWDL"
             },
             {
               "pos": 3,
@@ -2437,5 +2437,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-09T16:01:12.956Z"
+  "updatedAt": "2026-12-09T16:02:10.843Z"
 }
