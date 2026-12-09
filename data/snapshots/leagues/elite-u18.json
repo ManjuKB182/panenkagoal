@@ -2917,8 +2917,10 @@
       "away": "Shillong Lajong FC",
       "home": "FOOTBALL 4 CHANGE ACADEMY",
       "venue": "UMBUDA ARTIFICIAL TURF GROUND, NONGPOH, RI-BHOI DISTRICT, MEGHALAYA",
-      "status": "scheduled",
-      "kickoff": "2026-12-09T04:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-09T04:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1
     },
     {
       "id": "aiff-77874",
@@ -2933,8 +2935,10 @@
       "away": "Lushai Corner FA",
       "home": "North East United FC",
       "venue": "KARARA MINI STADIUM, KARARA",
-      "status": "scheduled",
-      "kickoff": "2026-12-09T04:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-09T04:30:00.000Z",
+      "homeScore": 4,
+      "awayScore": 3
     },
     {
       "id": "aiff-77906",
@@ -3060,5 +3064,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-09T07:01:59.604Z"
+  "updatedAt": "2026-12-09T07:06:07.070Z"
 }
