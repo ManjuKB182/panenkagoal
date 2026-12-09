@@ -59,6 +59,22 @@
             },
             {
               "pos": 4,
+              "prevPos": 5,
+              "team": "FC Goa",
+              "short": "FCG",
+              "logo": "/logos/isl/496.png",
+              "played": 8,
+              "won": 4,
+              "drawn": 2,
+              "lost": 2,
+              "gf": 15,
+              "ga": 11,
+              "gd": 4,
+              "points": 14,
+              "form": "LWLWW"
+            },
+            {
+              "pos": 5,
               "prevPos": 2,
               "team": "Chennaiyin FC",
               "short": "CFC",
@@ -74,7 +90,7 @@
               "form": "DWDWW"
             },
             {
-              "pos": 5,
+              "pos": 6,
               "prevPos": 7,
               "team": "Kerala Blasters FC",
               "short": "KBFC",
@@ -88,22 +104,6 @@
               "gd": 3,
               "points": 11,
               "form": "LDDWW"
-            },
-            {
-              "pos": 6,
-              "prevPos": 5,
-              "team": "FC Goa",
-              "short": "FCG",
-              "logo": "/logos/isl/496.png",
-              "played": 7,
-              "won": 3,
-              "drawn": 2,
-              "lost": 2,
-              "gf": 10,
-              "ga": 8,
-              "gd": 2,
-              "points": 11,
-              "form": "WLWLW"
             },
             {
               "pos": 7,
@@ -175,15 +175,15 @@
               "team": "Odisha FC",
               "short": "OFC",
               "logo": "/logos/isl/1499.png",
-              "played": 5,
+              "played": 6,
               "won": 0,
               "drawn": 2,
-              "lost": 3,
-              "gf": 5,
-              "ga": 8,
-              "gd": -3,
+              "lost": 4,
+              "gf": 8,
+              "ga": 13,
+              "gd": -5,
               "points": 2,
-              "form": "LDDLL"
+              "form": "DDLLL"
             },
             {
               "pos": 12,
@@ -2435,5 +2435,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-09T13:27:16.153Z"
+  "updatedAt": "2026-12-09T13:31:10.808Z"
 }
