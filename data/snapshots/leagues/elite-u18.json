@@ -1815,30 +1815,17 @@
               "pos": 3,
               "team": "AIFF FIFA Talent Academy, Odisha",
               "logo": "https://aiff.b-cdn.net/logos/sm_19686-logo_small-1728900749.png",
-              "played": 1,
-              "won": 0,
+              "played": 2,
+              "won": 1,
               "drawn": 1,
               "lost": 0,
-              "gf": 3,
+              "gf": 7,
               "ga": 3,
-              "gd": 0,
-              "points": 1
+              "gd": 4,
+              "points": 4
             },
             {
               "pos": 4,
-              "team": "Manbazar Vivekananda Sports Academy",
-              "logo": "https://aiff.b-cdn.net/logos/sm_20987-logo_small-1750697135.png",
-              "played": 2,
-              "won": 0,
-              "drawn": 1,
-              "lost": 1,
-              "gf": 1,
-              "ga": 4,
-              "gd": -3,
-              "points": 1
-            },
-            {
-              "pos": 5,
               "team": "FAO ACADEMY",
               "logo": "https://aiff.b-cdn.net/logos/12397-Slogo-1576385888.jpeg",
               "played": 2,
@@ -1848,6 +1835,19 @@
               "gf": 1,
               "ga": 5,
               "gd": -4,
+              "points": 1
+            },
+            {
+              "pos": 5,
+              "team": "Manbazar Vivekananda Sports Academy",
+              "logo": "https://aiff.b-cdn.net/logos/sm_20987-logo_small-1750697135.png",
+              "played": 3,
+              "won": 0,
+              "drawn": 1,
+              "lost": 2,
+              "gf": 1,
+              "ga": 8,
+              "gd": -7,
               "points": 1
             },
             {
@@ -3072,5 +3072,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-09T11:42:10.631Z"
+  "updatedAt": "2026-12-09T11:51:37.725Z"
 }
