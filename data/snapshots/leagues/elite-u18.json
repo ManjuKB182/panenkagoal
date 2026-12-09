@@ -2927,8 +2927,10 @@
       "away": "SADAR HILLS FA",
       "home": "PEHLUM LAMHIL LAWM",
       "venue": "DURTLANG FOOTBALL STADIUM",
-      "status": "scheduled",
-      "kickoff": "2026-12-09T05:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-09T05:00:00.000Z",
+      "homeScore": 4,
+      "awayScore": 1
     },
     {
       "id": "aiff-77872",
@@ -3044,13 +3046,13 @@
       "goals": 14
     },
     {
-      "player": "Rajveer Sujit Gurav",
-      "team": "Pune Krida Prabhodhini Academy",
+      "player": "Piyush Bhattarai",
+      "team": "The Sports School",
       "goals": 13
     },
     {
-      "player": "Piyush Bhattarai",
-      "team": "The Sports School",
+      "player": "Rajveer Sujit Gurav",
+      "team": "Pune Krida Prabhodhini Academy",
       "goals": 13
     },
     {
@@ -3064,5 +3066,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-09T07:31:35.096Z"
+  "updatedAt": "2026-12-09T07:36:04.575Z"
 }
