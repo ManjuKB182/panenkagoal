@@ -1787,6 +1787,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Mohun Bagan Super Giant",
+              "logo": "https://aiff.b-cdn.net/logos/sm_14303-logo_small-1688391074.png",
+              "played": 3,
+              "won": 3,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 11,
+              "ga": 2,
+              "gd": 9,
+              "points": 9
+            },
+            {
+              "pos": 2,
               "team": "East Bengal FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_EastBengalFClogowebp1_1680264050.png",
               "played": 3,
@@ -1797,19 +1810,6 @@
               "ga": 4,
               "gd": 7,
               "points": 7
-            },
-            {
-              "pos": 2,
-              "team": "Mohun Bagan Super Giant",
-              "logo": "https://aiff.b-cdn.net/logos/sm_14303-logo_small-1688391074.png",
-              "played": 2,
-              "won": 2,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 7,
-              "ga": 2,
-              "gd": 5,
-              "points": 6
             },
             {
               "pos": 3,
@@ -1826,19 +1826,6 @@
             },
             {
               "pos": 4,
-              "team": "FAO ACADEMY",
-              "logo": "https://aiff.b-cdn.net/logos/12397-Slogo-1576385888.jpeg",
-              "played": 2,
-              "won": 0,
-              "drawn": 1,
-              "lost": 1,
-              "gf": 1,
-              "ga": 5,
-              "gd": -4,
-              "points": 1
-            },
-            {
-              "pos": 5,
               "team": "Manbazar Vivekananda Sports Academy",
               "logo": "https://aiff.b-cdn.net/logos/sm_20987-logo_small-1750697135.png",
               "played": 3,
@@ -1848,6 +1835,19 @@
               "gf": 1,
               "ga": 8,
               "gd": -7,
+              "points": 1
+            },
+            {
+              "pos": 5,
+              "team": "FAO ACADEMY",
+              "logo": "https://aiff.b-cdn.net/logos/12397-Slogo-1576385888.jpeg",
+              "played": 3,
+              "won": 0,
+              "drawn": 1,
+              "lost": 2,
+              "gf": 1,
+              "ga": 9,
+              "gd": -8,
               "points": 1
             },
             {
@@ -3078,5 +3078,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-09T13:37:24.224Z"
+  "updatedAt": "2026-12-09T13:41:16.590Z"
 }
