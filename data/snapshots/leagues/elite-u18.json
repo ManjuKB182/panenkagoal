@@ -2957,16 +2957,20 @@
       "away": "RKM FOOTBALL ACADEMY",
       "home": "East Bengal FC",
       "venue": "EAST BENGAL FOOTBALL GROUND, KOLKATA",
-      "status": "scheduled",
-      "kickoff": "2026-12-09T08:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-09T08:30:00.000Z",
+      "homeScore": 4,
+      "awayScore": 1
     },
     {
       "id": "aiff-75977",
       "away": "Rajasthan United Football Club",
       "home": "Premier Sporting Football Academy",
       "venue": "VIDYADHAR NAGAR STADIUM, JAIPUR",
-      "status": "scheduled",
-      "kickoff": "2026-12-09T08:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-09T08:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 5
     },
     {
       "id": "aiff-77841",
@@ -3068,5 +3072,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-09T11:11:07.010Z"
+  "updatedAt": "2026-12-09T11:11:55.440Z"
 }
