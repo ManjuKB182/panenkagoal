@@ -2997,8 +2997,10 @@
       "away": "New Football Club Kerala",
       "home": "FC Madras",
       "venue": "Scamper Park, FC Madras",
-      "status": "scheduled",
-      "kickoff": "2026-12-09T10:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-09T10:30:00.000Z",
+      "homeScore": 3,
+      "awayScore": 1
     },
     {
       "id": "aiff-76384",
@@ -3076,5 +3078,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-09T13:07:07.619Z"
+  "updatedAt": "2026-12-09T13:16:13.593Z"
 }
