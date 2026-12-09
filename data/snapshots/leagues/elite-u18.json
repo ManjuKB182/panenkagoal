@@ -1730,6 +1730,19 @@
             },
             {
               "pos": 3,
+              "team": "FC Madras",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11396-logo_small-1732536353.png",
+              "played": 2,
+              "won": 2,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 10,
+              "ga": 1,
+              "gd": 9,
+              "points": 6
+            },
+            {
+              "pos": 4,
               "team": "Thadam FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_TFC_1737099591.jpg",
               "played": 5,
@@ -1740,19 +1753,6 @@
               "ga": 13,
               "gd": -9,
               "points": 6
-            },
-            {
-              "pos": 4,
-              "team": "FC Madras",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11396-logo_small-1732536353.png",
-              "played": 1,
-              "won": 1,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 7,
-              "ga": 0,
-              "gd": 7,
-              "points": 3
             },
             {
               "pos": 5,
@@ -1771,13 +1771,13 @@
               "pos": 6,
               "team": "New Football Club Kerala",
               "logo": "https://aiff.b-cdn.net/uploads/sm_FOOTBALLCLUBKERALA11_1749178615.png",
-              "played": 4,
+              "played": 5,
               "won": 0,
               "drawn": 0,
-              "lost": 4,
-              "gf": 6,
-              "ga": 18,
-              "gd": -12,
+              "lost": 5,
+              "gf": 7,
+              "ga": 21,
+              "gd": -14,
               "points": 0
             }
           ]
@@ -1992,8 +1992,8 @@
             },
             {
               "pos": 4,
-              "team": "Downtown Heroes Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
+              "team": "Real Kashmir FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -2005,8 +2005,8 @@
             },
             {
               "pos": 5,
-              "team": "Real Kashmir FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
+              "team": "Downtown Heroes Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -3054,13 +3054,13 @@
       "goals": 14
     },
     {
-      "player": "Piyush Bhattarai",
-      "team": "The Sports School",
+      "player": "Rajveer Sujit Gurav",
+      "team": "Pune Krida Prabhodhini Academy",
       "goals": 13
     },
     {
-      "player": "Rajveer Sujit Gurav",
-      "team": "Pune Krida Prabhodhini Academy",
+      "player": "Piyush Bhattarai",
+      "team": "The Sports School",
       "goals": 13
     },
     {
@@ -3069,10 +3069,10 @@
       "goals": 12
     },
     {
-      "player": "MOHAMED NIHAD SINAN",
+      "player": "TAKHELLAMBAM NEWTON MEITEI",
       "team": "Football Club Mangalore",
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-09T12:32:13.293Z"
+  "updatedAt": "2026-12-09T12:36:11.417Z"
 }

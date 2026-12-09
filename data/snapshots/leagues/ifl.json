@@ -313,8 +313,10 @@
       "away": "Shillong Lajong FC",
       "home": "FC Bengaluru United",
       "venue": "Bangalore Football Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-09T10:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-09T10:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 0
     },
     {
       "id": "aiff-75343",
@@ -480,5 +482,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-09T12:26:51.012Z"
+  "updatedAt": "2026-12-09T12:36:11.007Z"
 }
