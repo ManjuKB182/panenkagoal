@@ -3017,8 +3017,10 @@
       "away": "City FC Pune",
       "home": "Sports Mania",
       "venue": "Hotfut, Bawdhan",
-      "status": "scheduled",
-      "kickoff": "2026-12-10T10:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-10T10:00:00.000Z",
+      "homeScore": 6,
+      "awayScore": 4
     },
     {
       "id": "aiff-76383",
@@ -3160,5 +3162,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-10T12:32:27.898Z"
+  "updatedAt": "2026-12-10T12:41:25.520Z"
 }
