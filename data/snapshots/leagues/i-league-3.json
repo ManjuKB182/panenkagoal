@@ -24,6 +24,19 @@
             },
             {
               "pos": 2,
+              "team": "BBFS Garhwal Heroes Football Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_10929-logo_small-1699437762.png",
+              "played": 3,
+              "won": 1,
+              "drawn": 1,
+              "lost": 1,
+              "gf": 4,
+              "ga": 4,
+              "gd": 0,
+              "points": 4
+            },
+            {
+              "pos": 3,
               "team": "Clube De Salgaocar",
               "logo": "https://aiff.b-cdn.net/uploads/sm_CDSLogoInstagram_1716895626.png",
               "played": 3,
@@ -36,7 +49,7 @@
               "points": 4
             },
             {
-              "pos": 3,
+              "pos": 4,
               "team": "NEROCA FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_8728-logo_small-1645794060.png",
               "played": 3,
@@ -49,30 +62,17 @@
               "points": 4
             },
             {
-              "pos": 4,
+              "pos": 5,
               "team": "Godavari FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_18696-logo_small-1782197047.jpg",
-              "played": 2,
+              "played": 3,
               "won": 0,
               "drawn": 2,
-              "lost": 0,
-              "gf": 1,
-              "ga": 1,
-              "gd": 0,
-              "points": 2
-            },
-            {
-              "pos": 5,
-              "team": "BBFS Garhwal Heroes Football Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_10929-logo_small-1699437762.png",
-              "played": 2,
-              "won": 0,
-              "drawn": 1,
               "lost": 1,
-              "gf": 3,
-              "ga": 4,
+              "gf": 1,
+              "ga": 2,
               "gd": -1,
-              "points": 1
+              "points": 2
             },
             {
               "pos": 6,
@@ -695,5 +695,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-10T10:37:15.266Z"
+  "updatedAt": "2026-12-10T10:46:07.987Z"
 }
