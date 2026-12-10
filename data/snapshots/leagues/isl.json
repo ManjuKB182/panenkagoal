@@ -854,7 +854,9 @@
       "away": "Churchill Brothers SC",
       "homeShort": "CFC",
       "awayShort": "CBSC",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
       "venue": "Jawaharlal Nehru Stadium, Chennai",
       "round": "Match 49"
     },
@@ -2459,5 +2461,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-10T13:32:16.903Z"
+  "updatedAt": "2026-12-10T14:01:11.708Z"
 }
