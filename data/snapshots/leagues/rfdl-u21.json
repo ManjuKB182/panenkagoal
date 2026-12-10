@@ -4935,9 +4935,45 @@
       "kickoff": "2026-12-10T15:45:00+05:30",
       "home": "Maharashtra Oranje FC",
       "away": "Dempo Sports Club",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "Vagator Parish Football Ground",
-      "round": "Zonal Group Stage"
+      "round": "Zonal Group Stage",
+      "homeScore": 0,
+      "awayScore": 8,
+      "goals": [
+        {
+          "player": "Topon  Minj",
+          "team": "Dempo Sports Club"
+        },
+        {
+          "player": "Swavel Cristiano  Furtado",
+          "team": "Dempo Sports Club"
+        },
+        {
+          "player": "Murphy Fernandes",
+          "team": "Dempo Sports Club"
+        },
+        {
+          "player": "Swavel Cristiano  Furtado",
+          "team": "Dempo Sports Club"
+        },
+        {
+          "player": "Topon  Minj",
+          "team": "Dempo Sports Club"
+        },
+        {
+          "player": "Swavel Cristiano  Furtado",
+          "team": "Dempo Sports Club"
+        },
+        {
+          "player": "Swavel Cristiano  Furtado",
+          "team": "Dempo Sports Club"
+        },
+        {
+          "player": "Topon  Minj",
+          "team": "Dempo Sports Club"
+        }
+      ]
     },
     {
       "id": "aiff-78791",
@@ -5266,9 +5302,9 @@
   ],
   "scorers": [
     {
-      "team": "Dempo Sports Club",
       "player": "Swavel Cristiano  Furtado",
-      "goals": 10
+      "team": "Dempo Sports Club",
+      "goals": 14
     },
     {
       "team": "Reliance Foundation Young Champs",
@@ -5276,13 +5312,18 @@
       "goals": 9
     },
     {
+      "player": "Murphy Fernandes",
+      "team": "Dempo Sports Club",
+      "goals": 7
+    },
+    {
       "team": "FC Goa",
       "player": "Kingson  Konthoujam",
       "goals": 6
     },
     {
+      "player": "Topon  Minj",
       "team": "Dempo Sports Club",
-      "player": "Murphy Fernandes",
       "goals": 6
     },
     {
@@ -5443,11 +5484,6 @@
     {
       "team": "Dempo Sports Club",
       "player": "Raunak  Viswas  Volvoikar",
-      "goals": 3
-    },
-    {
-      "team": "Dempo Sports Club",
-      "player": "Topon  Minj",
       "goals": 3
     },
     {
@@ -6746,5 +6782,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-10T12:37:23.799Z"
+  "updatedAt": "2026-12-10T12:46:18.162Z"
 }
