@@ -1096,7 +1096,7 @@
             {
               "pos": 1,
               "team": "Lushai Corner FA",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_LOGOFINAL4x_1782132019.png",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Asset24x_1796889747.png",
               "played": 2,
               "won": 2,
               "drawn": 0,
@@ -1885,14 +1885,14 @@
               "pos": 2,
               "team": "PEHLUM LAMHIL LAWM",
               "logo": "https://aiff.b-cdn.net/uploads/sm_plllogopng_1793293635.png",
-              "played": 3,
-              "won": 2,
+              "played": 4,
+              "won": 3,
               "drawn": 1,
               "lost": 0,
-              "gf": 7,
-              "ga": 5,
-              "gd": 2,
-              "points": 7
+              "gf": 11,
+              "ga": 6,
+              "gd": 5,
+              "points": 10
             },
             {
               "pos": 3,
@@ -1910,7 +1910,7 @@
             {
               "pos": 4,
               "team": "Lushai Corner FA",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_LOGOFINAL4x_1782132019.png",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Asset24x_1796889747.png",
               "played": 4,
               "won": 1,
               "drawn": 1,
@@ -1937,13 +1937,13 @@
               "pos": 6,
               "team": "SADAR HILLS FA",
               "logo": "https://aiff.b-cdn.net/uploads/sm_sfamainlogo_1749720796.png",
-              "played": 3,
+              "played": 4,
               "won": 0,
               "drawn": 0,
-              "lost": 3,
-              "gf": 1,
-              "ga": 10,
-              "gd": -9,
+              "lost": 4,
+              "gf": 2,
+              "ga": 14,
+              "gd": -12,
               "points": 0
             }
           ]
@@ -1992,8 +1992,8 @@
             },
             {
               "pos": 4,
-              "team": "Downtown Heroes Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
+              "team": "Real Kashmir FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -2005,8 +2005,8 @@
             },
             {
               "pos": 5,
-              "team": "Real Kashmir FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
+              "team": "Downtown Heroes Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
               "played": 1,
               "won": 0,
               "drawn": 0,
@@ -3051,6 +3051,86 @@
       "venue": "TRC GROUND, SRINAGAR",
       "status": "scheduled",
       "kickoff": "2026-12-12T09:30:00.000Z"
+    },
+    {
+      "id": "aiff-77875",
+      "kickoff": "2026-12-12T05:00:00.000Z",
+      "home": "Lushai Corner FA",
+      "away": "FOOTBALL 4 CHANGE ACADEMY",
+      "status": "scheduled",
+      "venue": "DURTLANG FOOTBALL STADIUM, AIZAWL."
+    },
+    {
+      "id": "aiff-76571",
+      "kickoff": "2026-12-12T10:00:00.000Z",
+      "home": "Thadam FC",
+      "away": "New Football Club Kerala",
+      "status": "scheduled",
+      "venue": "VINYAKA MISSION FOUNDATION"
+    },
+    {
+      "id": "aiff-76031",
+      "kickoff": "2026-12-12T12:30:00.000Z",
+      "home": "Stadium Football Club",
+      "away": "Roots Football Club",
+      "status": "scheduled",
+      "venue": "CSE Phase 2"
+    },
+    {
+      "id": "aiff-77877",
+      "kickoff": "2026-12-13T03:30:00.000Z",
+      "home": "Shillong Lajong FC",
+      "away": "SADAR HILLS FA",
+      "status": "scheduled",
+      "venue": "MEGHALAYA FOOTBALL ASSOCIATION (MFA) GROUND SHILLONG"
+    },
+    {
+      "id": "aiff-77842",
+      "kickoff": "2026-12-13T05:00:00.000Z",
+      "home": "Mohun Bagan Super Giant",
+      "away": "East Bengal FC",
+      "status": "scheduled",
+      "venue": "MOHUN BAGAN CLUB GROUND, KOLKATA"
+    },
+    {
+      "id": "aiff-77909",
+      "kickoff": "2026-12-13T07:30:00.000Z",
+      "home": "REGULAR FOOTBALL COACHING CENTER",
+      "away": "IMA FOOTBALL ACADEMY",
+      "status": "scheduled",
+      "venue": "SAI, TAKYEL, TURF GROUND"
+    },
+    {
+      "id": "aiff-75971",
+      "kickoff": "2026-12-13T09:30:00.000Z",
+      "home": "Zinc Football Academy",
+      "away": "Juba Sangha FC",
+      "status": "scheduled",
+      "venue": "MOHAN KUMAR MANGALAM, JHAWAR"
+    },
+    {
+      "id": "aiff-76001",
+      "kickoff": "2026-12-13T10:00:00.000Z",
+      "home": "Bengaluru Football Club",
+      "away": "Kickstart FC Karnataka",
+      "status": "scheduled",
+      "venue": "CES PHASE 3"
+    },
+    {
+      "id": "aiff-76029",
+      "kickoff": "2026-12-13T10:00:00.000Z",
+      "home": "The Sports School",
+      "away": "Muthoot Football Academy",
+      "status": "scheduled",
+      "venue": "THE SPORTS SCHOOL, KANAKPURA RD."
+    },
+    {
+      "id": "aiff-76572",
+      "kickoff": "2026-12-13T10:30:00.000Z",
+      "home": "FC Madras",
+      "away": "PFC Kerala",
+      "status": "scheduled",
+      "venue": "Scamper Park, FC Madras"
     }
   ],
   "scorers": [
@@ -3060,13 +3140,13 @@
       "goals": 14
     },
     {
-      "player": "Piyush Bhattarai",
-      "team": "The Sports School",
+      "player": "Rajveer Sujit Gurav",
+      "team": "Pune Krida Prabhodhini Academy",
       "goals": 13
     },
     {
-      "player": "Rajveer Sujit Gurav",
-      "team": "Pune Krida Prabhodhini Academy",
+      "player": "Piyush Bhattarai",
+      "team": "The Sports School",
       "goals": 13
     },
     {
@@ -3075,10 +3155,10 @@
       "goals": 12
     },
     {
-      "player": "MOHAMED NIHAD SINAN",
+      "player": "TAKHELLAMBAM NEWTON MEITEI",
       "team": "Football Club Mangalore",
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-09T15:22:07.763Z"
+  "updatedAt": "2026-12-10T09:46:07.619Z"
 }
