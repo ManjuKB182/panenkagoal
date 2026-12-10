@@ -55,7 +55,6 @@ export async function serveArticle(
   const firstPara = ((p.body.find((b) => b.t === 'p') as { txt: string } | undefined)?.txt ?? '').replace(/\s+/g, ' ').trim().slice(0, 200);
   const imgKey = p.cover_key ?? (p.body.find((b) => b.t === 'img') as { key: string } | undefined)?.key ?? null; // cover, else first inline photo
   const img = imgKey ? new URL(`/api/write/photo/${imgKey}`, request.url).href : null;
-  const tw = (name: string, content: string) => `<meta name="${name}" content="${esc(content)}">`;
   const canonical = new URL(pagePath, request.url).href;
   const article = locale === 'kn' ? renderArticleHtmlKn(p, locale, canonical) : renderArticleHtml(p, { url: canonical });
   const res = new HTMLRewriter()
@@ -68,7 +67,9 @@ export async function serveArticle(
     .on('meta[property="og:url"]', { element(e: any) { e.setAttribute('content', canonical); } })
     .on('meta[property="og:type"]', { element(e: any) { e.setAttribute('content', 'article'); } })
     .on('meta[property="og:image"]', { element(e: any) { if (img) e.setAttribute('content', img); } })
-    .on('meta[name="twitter:card"]', { element(e: any) { e.after(tw('twitter:title', title) + tw('twitter:description', firstPara) + (img ? tw('twitter:image', img) : ''), { html: true }); } })
+    .on('meta[name="twitter:title"]', { element(e: any) { e.setAttribute('content', title); } })
+    .on('meta[name="twitter:description"]', { element(e: any) { e.setAttribute('content', firstPara); } })
+    .on('meta[name="twitter:image"]', { element(e: any) { if (img) e.setAttribute('content', img); } })
     .on('#post-root', { element(e: any) { e.setInnerContent(article, { html: true }); } })
     .transform(new Response(shell.body, { status: 200, headers }));
   res.headers.set('cache-control', 'public, max-age=60, stale-while-revalidate=300');
