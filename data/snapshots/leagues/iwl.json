@@ -11,16 +11,16 @@
           "rows": [
             {
               "pos": 1,
-              "team": "NITA FOOTBALL ACADEMY",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_LOGONFBA_1711611548.jpeg",
-              "played": 4,
-              "won": 3,
+              "team": "East Bengal FC",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_EastBengalFClogowebp1_1680264050.png",
+              "played": 5,
+              "won": 4,
               "drawn": 1,
               "lost": 0,
-              "gf": 13,
-              "ga": 2,
-              "gd": 11,
-              "points": 10
+              "gf": 7,
+              "ga": 0,
+              "gd": 7,
+              "points": 13
             },
             {
               "pos": 2,
@@ -37,15 +37,15 @@
             },
             {
               "pos": 3,
-              "team": "East Bengal FC",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_EastBengalFClogowebp1_1680264050.png",
+              "team": "NITA FOOTBALL ACADEMY",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_LOGONFBA_1711611548.jpeg",
               "played": 4,
               "won": 3,
               "drawn": 1,
               "lost": 0,
-              "gf": 4,
-              "ga": 0,
-              "gd": 4,
+              "gf": 13,
+              "ga": 2,
+              "gd": 11,
               "points": 10
             },
             {
@@ -104,13 +104,13 @@
               "pos": 8,
               "team": "HOPS Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_0001_1616604252.jpg",
-              "played": 4,
+              "played": 5,
               "won": 0,
               "drawn": 0,
-              "lost": 4,
+              "lost": 5,
               "gf": 2,
-              "ga": 15,
-              "gd": -13,
+              "ga": 18,
+              "gd": -16,
               "points": 0
             }
           ]
@@ -465,5 +465,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-10T15:47:02.809Z"
+  "updatedAt": "2026-12-10T16:01:16.485Z"
 }
