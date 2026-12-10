@@ -3009,8 +3009,10 @@
       "away": "Pune Pioneers F.C.",
       "home": "FC Goa",
       "venue": "FC Goa, Monte De Guirim",
-      "status": "scheduled",
-      "kickoff": "2026-12-10T10:15:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-10T10:15:00.000Z",
+      "homeScore": 6,
+      "awayScore": 2
     },
     {
       "id": "aiff-76385",
@@ -3162,5 +3164,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-10T12:52:21.650Z"
+  "updatedAt": "2026-12-10T12:56:21.313Z"
 }
