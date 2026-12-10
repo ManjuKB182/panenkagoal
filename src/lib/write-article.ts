@@ -1,5 +1,5 @@
 import { digits, getLocale, localePath, t, type Locale } from '../i18n';
-import { esc, getSql, readMinutes, renderArticleHtml, RESERVED_SLUGS, shareBar, viewsHtml, type Block, type Env } from './write';
+import { esc, getSql, readMinutes, renderArticleHtml, RESERVED_SLUGS, shareBar, textBlockHtml, viewsHtml, type Block, type Env } from './write';
 
 declare const HTMLRewriter: any;
 
@@ -19,7 +19,7 @@ function renderArticleHtmlKn(p: ArticleRow, locale: Locale, url: string): string
     `<div class="wr-by"><span class="wr-tag${p.kind === 'analyst' ? ' an' : ''}">${esc(kind)}</span> ${esc(p.author_name)} · ${minutes} · ${date}${viewsHtml(p.views, locale)}</div>` +
     shareBar(url, p.title, locale, 'top') +
     (p.cover_key ? fig(p.cover_key, '', p.photo_credit, true) : '') +
-    p.body.map((b) => (b.t === 'p' ? `<p>${esc(b.txt)}</p>` : fig(b.key, b.cap, b.credit))).join('') +
+    p.body.map((b) => (b.t === 'img' ? fig(b.key, b.cap, b.credit) : textBlockHtml(b))).join('') +
     shareBar(url, p.title, locale, 'end') +
     `<p class="wr-note">${esc(t(locale, 'write.article.photosRemain'))}</p>` +
     `<div class="wr-card" style="display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap"><span><b>${esc(t(locale, 'write.article.ctaTitle'))}</b><br><span class="wr-note">${esc(t(locale, 'write.article.ctaNote'))}</span></span><a class="btn" href="${localePath(locale, '/armchair-gaffers/write/submit')}">${esc(t(locale, 'write.submit.title'))}</a></div></article>`;

@@ -47,7 +47,7 @@ const ui = {
 <script type="application/json" id="wr-i18n" set:html={JSON.stringify(ui)} />
 
 <script>
-  type B = { t: 'p'; txt: string } | { t: 'img'; key: string; cap: string; credit: string };
+  type B = { t: 'p' | 'h'; txt: string } | { t: 'img'; key: string; cap: string; credit: string };
   type Post = { id: number; slug: string; title: string; kind: 'fan' | 'analyst'; cover_key: string | null; body: B[]; status: 'pending' | 'published' | 'sent_back'; editor_note: string | null; created_at: string };
   const ui = JSON.parse(document.getElementById('wr-i18n')!.textContent!) as {
     base: string; intl: string; status: Record<string, string>; kindFan: string; kindAnalyst: string; remove: string; cancel: string;
@@ -74,8 +74,8 @@ const ui = {
     const kind = el('select'); for (const k of ['fan', 'analyst']) { const o = el('option', '', k === 'fan' ? ui.kindFan : ui.kindAnalyst); o.value = k; kind.append(o); } kind.value = p.kind;
     form.append(title, kind);
     const fields = p.body.map((b) => {
-      const f = el(b.t === 'p' ? 'textarea' : 'input') as HTMLTextAreaElement | HTMLInputElement;
-      if (b.t === 'p') { (f as HTMLTextAreaElement).rows = 6; f.value = b.txt; } else {
+      const f = el(b.t !== 'img' ? 'textarea' : 'input') as HTMLTextAreaElement | HTMLInputElement;
+      if (b.t !== 'img') { (f as HTMLTextAreaElement).rows = 6; f.value = b.txt; } else {
         f.value = b.cap; f.placeholder = ui.caption;
         const im = el('img'); im.src = `/api/write/photo/${b.key}`; im.alt = ''; im.style.maxHeight = '160px'; im.style.objectFit = 'contain'; form.append(im);
       }
@@ -86,7 +86,7 @@ const ui = {
     const row = el('div', 'wr-row');
     row.append(
       btn(ui.sendAgain, async () => {
-        const body = p.body.map((b, i) => (b.t === 'p' ? { t: 'p', txt: fields[i].value } : { ...b, cap: fields[i].value }));
+        const body = p.body.map((b, i) => (b.t !== 'img' ? { t: b.t, txt: fields[i].value } : { ...b, cap: fields[i].value }));
         msg.textContent = ui.sending;
         const r = await fetch(`/api/write/mine/${p.id}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ title: title.value, kind: kind.value, body }) });
         const d = await r.json().catch(() => ({}));
