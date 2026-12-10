@@ -1621,6 +1621,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "FC Goa",
+              "logo": "https://aiff.b-cdn.net/logos/11041-logo-1516860996.png",
+              "played": 9,
+              "won": 7,
+              "drawn": 0,
+              "lost": 2,
+              "gf": 33,
+              "ga": 8,
+              "gd": 25,
+              "points": 21
+            },
+            {
+              "pos": 2,
               "team": "Football Club Mangalore",
               "logo": "https://aiff.b-cdn.net/logos/sm_12360-logo_small-1767855249.png",
               "played": 8,
@@ -1633,7 +1646,7 @@
               "points": 21
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "Pune Krida Prabhodhini Academy",
               "logo": "https://aiff.b-cdn.net/logos/sm_13798-logo_small-1689603467.png",
               "played": 7,
@@ -1646,29 +1659,16 @@
               "points": 18
             },
             {
-              "pos": 3,
-              "team": "FC Goa",
-              "logo": "https://aiff.b-cdn.net/logos/11041-logo-1516860996.png",
-              "played": 8,
-              "won": 6,
-              "drawn": 0,
-              "lost": 2,
-              "gf": 27,
-              "ga": 6,
-              "gd": 21,
-              "points": 18
-            },
-            {
               "pos": 4,
               "team": "Pune Pioneers F.C.",
               "logo": "https://aiff.b-cdn.net/uploads/sm_LogoPNGTransparent1_1672215528.png",
-              "played": 6,
+              "played": 7,
               "won": 1,
               "drawn": 0,
-              "lost": 5,
-              "gf": 8,
-              "ga": 21,
-              "gd": -13,
+              "lost": 6,
+              "gf": 10,
+              "ga": 27,
+              "gd": -17,
               "points": 3
             },
             {
@@ -3140,13 +3140,13 @@
       "goals": 14
     },
     {
-      "player": "Piyush Bhattarai",
-      "team": "The Sports School",
+      "player": "Rajveer Sujit Gurav",
+      "team": "Pune Krida Prabhodhini Academy",
       "goals": 13
     },
     {
-      "player": "Rajveer Sujit Gurav",
-      "team": "Pune Krida Prabhodhini Academy",
+      "player": "Piyush Bhattarai",
+      "team": "The Sports School",
       "goals": 13
     },
     {
@@ -3155,10 +3155,10 @@
       "goals": 12
     },
     {
-      "player": "MOHAMED NIHAD SINAN",
+      "player": "TAKHELLAMBAM NEWTON MEITEI",
       "team": "Football Club Mangalore",
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-10T12:12:33.193Z"
+  "updatedAt": "2026-12-10T12:21:24.667Z"
 }
