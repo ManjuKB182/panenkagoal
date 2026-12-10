@@ -4897,9 +4897,29 @@
       "kickoff": "2026-12-10T08:30:00+05:30",
       "home": "Reliance Foundation Young Champs",
       "away": "FC Goa",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "Sesa Football Academy, Thivim",
-      "round": "Zonal Group Stage"
+      "round": "Zonal Group Stage",
+      "homeScore": 3,
+      "awayScore": 1,
+      "goals": [
+        {
+          "player": "Skhemborlang Nongkynrih",
+          "team": "Reliance Foundation Young Champs"
+        },
+        {
+          "player": "Shawn Franxer Fernandes",
+          "team": "FC Goa"
+        },
+        {
+          "player": "Vanlalthazuala .",
+          "team": "Reliance Foundation Young Champs"
+        },
+        {
+          "player": "Pritom Brahma",
+          "team": "Reliance Foundation Young Champs"
+        }
+      ]
     },
     {
       "id": "aiff-78784",
@@ -5271,6 +5291,11 @@
       "goals": 6
     },
     {
+      "player": "Vanlalthazuala .",
+      "team": "Reliance Foundation Young Champs",
+      "goals": 5
+    },
+    {
       "team": "Shillong Lajong FC",
       "player": "Hamingbert Nongbet",
       "goals": 5
@@ -5307,11 +5332,6 @@
     },
     {
       "team": "Reliance Foundation Young Champs",
-      "player": "Vanlalthazuala .",
-      "goals": 4
-    },
-    {
-      "team": "Reliance Foundation Young Champs",
       "player": "Ayush  Sihag",
       "goals": 4
     },
@@ -5338,6 +5358,11 @@
     {
       "team": "Imphal Youth Football Club",
       "player": "Khutleibam Sultan",
+      "goals": 4
+    },
+    {
+      "player": "Shawn Franxer Fernandes",
+      "team": "FC Goa",
       "goals": 4
     },
     {
@@ -5403,11 +5428,6 @@
     {
       "team": "FC Goa",
       "player": "Freden Mendes",
-      "goals": 3
-    },
-    {
-      "team": "FC Goa",
-      "player": "Shawn Franxer Fernandes",
       "goals": 3
     },
     {
@@ -6714,7 +6734,17 @@
       "team": "Reliance Foundation Young Champs",
       "player": "Atul B Pulipra",
       "goals": 1
+    },
+    {
+      "player": "Skhemborlang Nongkynrih",
+      "team": "Reliance Foundation Young Champs",
+      "goals": 1
+    },
+    {
+      "player": "Pritom Brahma",
+      "team": "Reliance Foundation Young Champs",
+      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-10T05:27:11.822Z"
+  "updatedAt": "2026-12-10T05:32:18.742Z"
 }
