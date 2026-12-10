@@ -841,7 +841,9 @@
       "away": "Sporting Club Delhi",
       "homeShort": "KBFC",
       "awayShort": "SCD",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
       "venue": "Jawaharlal Nehru Stadium, Kochi",
       "round": "Match 48"
     },
@@ -2457,5 +2459,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-09T17:27:14.280Z"
+  "updatedAt": "2026-12-10T11:31:15.218Z"
 }
