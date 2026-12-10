@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { blocksFor, renderArticleHtml, sniffImage, slugify, validateEditedBlocks, validateSubmission, verifyAccess, writerIdentity, RESERVED_SLUGS } from '../src/lib/write';
+import { blocksFor, inlineHtml, renderArticleHtml, sniffImage, slugify, validateEditedBlocks, validateSubmission, verifyAccess, writerIdentity, RESERVED_SLUGS } from '../src/lib/write';
 
 const base = { title: 'Press', kind: 'fan', name: 'Asha', email: 'a@b.co', ownership: 'mine', credit: '', confirm: true, cover: null, blocks: [{ t: 'p', txt: 'Hello' }] };
 const jpg = { type: 'image/jpeg', size: 5000 };
@@ -33,6 +33,18 @@ describe('helpers', () => {
     const key = 'abcdefghij0123456789.jpg';
     expect(validateEditedBlocks([{ t: 'p', txt: 'a' }, { t: 'img', key, cap: '', credit: '' }], new Set([key]))).not.toBeNull();
     expect(validateEditedBlocks([{ t: 'p', txt: 'a' }, { t: 'img', key, cap: '', credit: '' }], new Set())).toBeNull();
+  });
+  it('accepts headings in edited pieces', () => {
+    expect(validateEditedBlocks([{ t: 'h', txt: 'Tactics' }, { t: 'p', txt: 'a' }], new Set())).toEqual([{ t: 'h', txt: 'Tactics' }, { t: 'p', txt: 'a' }]);
+  });
+  it('renders headings, bold and links, and blocks unsafe links', () => {
+    const h = inlineHtml('**Big** see [the story](https://example.com/a?x=1&y=2) and [bad](javascript:alert(1)) <i>');
+    expect(h).toContain('<strong>Big</strong>');
+    expect(h).toContain('<a href="https://example.com/a?x=1&amp;y=2" target="_blank" rel="noopener nofollow">the story</a>');
+    expect(h).not.toContain('<a href="javascript');
+    expect(h).not.toContain('<i>');
+    const art = renderArticleHtml({ title: 'x', kind: 'fan', author_name: 'A', cover_key: null, body: [{ t: 'h', txt: 'Hd' }, { t: 'p', txt: 'Hi' }], photo_credit: '', published_at: new Date().toISOString() }, { url: 'https://p/x' });
+    expect(art).toContain('<h2>Hd</h2>');
   });
   it('sniffs image bytes and slugs', () => {
     expect(sniffImage(new Uint8Array([0xff, 0xd8, 0xff, 0]))?.ext).toBe('jpg');

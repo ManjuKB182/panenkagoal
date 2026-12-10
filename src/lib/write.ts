@@ -13,6 +13,7 @@ export type PostKind = 'fan' | 'analyst';
 export type PostStatus = 'pending' | 'published' | 'sent_back';
 export type Block =
   | { t: 'p'; txt: string }
+  | { t: 'h'; txt: string } // subheading (editor only)
   | { t: 'img'; key: string; cap: string; credit: string };
 
 export interface Env {
@@ -58,7 +59,7 @@ export function photoKey(ext: string): string {
 }
 export const PHOTO_KEY_RE = /^[a-z0-9]{20}\.(jpg|webp|png)$/;
 export function readMinutes(blocks: Block[]): number {
-  const words = blocks.filter((b) => b.t === 'p').map((b) => (b as any).txt.split(/\s+/).filter(Boolean).length).reduce((a, b) => a + b, 0);
+  const words = blocks.filter((b) => b.t === 'p' || b.t === 'h').map((b) => (b as any).txt.split(/\s+/).filter(Boolean).length).reduce((a, b) => a + b, 0);
   return Math.max(1, Math.round(words / 200));
 }
 export function esc(s: string): string {
@@ -134,9 +135,9 @@ export function validateEditedBlocks(raw: unknown, allowedKeys: Set<string>): Bl
   if (!Array.isArray(raw) || raw.length > LIMITS.blocks) return null;
   const out: Block[] = [];
   for (const b of raw as any[]) {
-    if (b?.t === 'p') {
+    if (b?.t === 'p' || b?.t === 'h') {
       const txt = clean(b.txt, LIMITS.para);
-      if (txt) out.push({ t: 'p', txt });
+      if (txt) out.push({ t: b.t, txt });
     } else if (b?.t === 'img') {
       if (typeof b.key !== 'string' || !PHOTO_KEY_RE.test(b.key) || !allowedKeys.has(b.key)) return null;
       out.push({ t: 'img', key: b.key, cap: clean(b.cap, LIMITS.cap), credit: clean(b.credit, LIMITS.credit) });
@@ -145,6 +146,20 @@ export function validateEditedBlocks(raw: unknown, allowedKeys: Set<string>): Bl
   return out.some((b) => b.t === 'p') ? out : null;
 }
 export const cleanText = clean;
+
+/**
+ * Inline markup for article text: **bold** and [label](https://url). The text is escaped first, so the only tags
+ * that can appear are the ones made here. Links are limited to http(s) addresses.
+ */
+export function inlineHtml(txt: string): string {
+  return esc(txt)
+    .replace(/\*\*([^*\n]+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\[([^\]\n]+)\]\((https?:\/\/[^\s()<>"']+)\)/g, (_, label, url) => `<a href="${url}" target="_blank" rel="noopener nofollow">${label}</a>`);
+}
+/** One article text block as HTML. */
+export function textBlockHtml(b: { t: 'p' | 'h'; txt: string }): string {
+  return b.t === 'h' ? `<h2>${inlineHtml(b.txt)}</h2>` : `<p>${inlineHtml(b.txt)}</p>`;
+}
 
 export function blocksFor(sub: SubmissionInput, keys: string[]): { blocks: Block[]; cover_key: string | null; credit: string } {
   const credit = sub.ownership === 'credit' ? sub.credit : `Photo: ${sub.name}`;
@@ -191,7 +206,7 @@ export function renderArticleHtml(p: ArticleView, opts: { url: string; locale?: 
     `<div class="wr-by"><span class="wr-tag${p.kind === 'analyst' ? ' an' : ''}">${esc(KIND_LABEL[p.kind] ?? 'Fan')}</span> ${esc(p.author_name)} · ${readMinutes(p.body)} min read · ${fmtDate(p.published_at)}${viewsHtml(p.views ?? 0, locale)}</div>` +
     shareBar(opts.url, p.title, locale, 'top') +
     (p.cover_key ? fig(p.cover_key, '', p.photo_credit, true) : '') +
-    p.body.map((b) => (b.t === 'p' ? `<p>${esc(b.txt)}</p>` : fig(b.key, b.cap, b.credit))).join('') +
+    p.body.map((b) => (b.t === 'img' ? fig(b.key, b.cap, b.credit) : textBlockHtml(b))).join('') +
     shareBar(opts.url, p.title, locale, 'end') +
     `<p class="wr-note">Photos remain the property of their owner.</p>` +
     `<div class="wr-card" style="display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap"><span><b>Write for Outfield Talks</b><br><span class="wr-note">Send your own breakdown. Photos welcome.</span></span><a class="btn" href="/armchair-gaffers/write/submit">Submit your piece</a></div></article>`;
