@@ -598,8 +598,10 @@
       "away": "Clube De Salgaocar",
       "home": "NEROCA FC",
       "venue": "SSA Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-10T03:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-10T03:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 0
     },
     {
       "id": "aiff-77702",
@@ -693,5 +695,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-10T06:07:24.445Z"
+  "updatedAt": "2026-12-10T06:11:10.103Z"
 }
