@@ -1152,16 +1152,20 @@
       "away": "SESA Football Academy",
       "home": "Dempo Sports Club",
       "venue": "Dempo Academy Ground, Ella Old Goa",
-      "status": "scheduled",
-      "kickoff": "2026-12-11T10:15:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-11T10:15:00.000Z",
+      "homeScore": 1,
+      "awayScore": 4
     },
     {
       "id": "aiff-79023",
       "away": "Mumbai Soccer Prodigies",
       "home": "MUM - Dsouza Football Academy",
       "venue": "Neville Dsouza Bandra West",
-      "status": "scheduled",
-      "kickoff": "2026-12-11T10:15:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-11T10:15:00.000Z",
+      "homeScore": 6,
+      "awayScore": 0
     },
     {
       "id": "aiff-79035",
@@ -1279,5 +1283,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-11T12:46:12.491Z"
+  "updatedAt": "2026-12-11T12:47:30.772Z"
 }
