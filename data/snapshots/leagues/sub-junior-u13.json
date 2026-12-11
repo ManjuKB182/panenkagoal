@@ -1020,34 +1020,34 @@
           "rows": [
             {
               "pos": 1,
-              "team": "BBFS Shillong",
-              "logo": "https://aiff.b-cdn.net/logos/sm_19106-logo_small-1732173293.png",
-              "played": 0,
-              "won": 0,
+              "team": "Shillong Lajong FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8012-logo_small-1795593490.png",
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gf": 3,
+              "ga": 2,
+              "gd": 1,
+              "points": 3
             },
             {
               "pos": 2,
               "team": "North East United FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11042-logo_small-1576475847.png",
-              "played": 0,
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "lost": 1,
+              "gf": 2,
+              "ga": 3,
+              "gd": -1,
               "points": 0
             },
             {
               "pos": 3,
-              "team": "Shillong Lajong FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_8012-logo_small-1795593490.png",
+              "team": "BBFS Shillong",
+              "logo": "https://aiff.b-cdn.net/logos/sm_19106-logo_small-1732173293.png",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -1113,139 +1113,139 @@
   "fixtures": [
     {
       "id": "aiff-78931",
-      "kickoff": "2026-12-13T10:00:00.000Z",
-      "home": "Sports Mania",
       "away": "Young Steps Academy",
+      "home": "Sports Mania",
+      "venue": "Hotfut Ground, Bavdhan",
       "status": "scheduled",
-      "venue": "Hotfut Ground, Bavdhan"
+      "kickoff": "2026-12-13T10:00:00.000Z"
     },
     {
       "id": "aiff-78932",
-      "kickoff": "2026-12-16T09:30:00.000Z",
-      "home": "Young Steps Academy",
       "away": "Adrenaline New Era",
+      "home": "Young Steps Academy",
+      "venue": "YSA Ground, SRPF",
       "status": "scheduled",
-      "venue": "YSA Ground, SRPF"
+      "kickoff": "2026-12-16T09:30:00.000Z"
     },
     {
       "id": "aiff-79032",
-      "kickoff": "2026-12-11T05:30:00.000Z",
-      "home": "North East United FC",
       "away": "Shillong Lajong FC",
+      "home": "North East United FC",
+      "venue": "Karara Mini Stadium, Karara ",
       "status": "scheduled",
-      "venue": "Karara Mini Stadium, Karara "
+      "kickoff": "2026-12-11T05:30:00.000Z"
     },
     {
       "id": "aiff-79038",
-      "kickoff": "2026-12-11T07:00:00.000Z",
-      "home": "Bravo Football",
       "away": "Conscient Football Mumbai",
+      "home": "Bravo Football",
+      "venue": "Pramod Mahajan Sports Complex, Borivali",
       "status": "scheduled",
-      "venue": "Pramod Mahajan Sports Complex, Borivali"
+      "kickoff": "2026-12-11T07:00:00.000Z"
     },
     {
       "id": "aiff-79026",
-      "kickoff": "2026-12-11T10:15:00.000Z",
-      "home": "Dempo Sports Club",
       "away": "SESA Football Academy",
+      "home": "Dempo Sports Club",
+      "venue": "Dempo Academy Ground, Ella Old Goa",
       "status": "scheduled",
-      "venue": "Dempo Academy Ground, Ella Old Goa"
+      "kickoff": "2026-12-11T10:15:00.000Z"
     },
     {
       "id": "aiff-79023",
-      "kickoff": "2026-12-11T10:15:00.000Z",
-      "home": "MUM - Dsouza Football Academy",
       "away": "Mumbai Soccer Prodigies",
+      "home": "MUM - Dsouza Football Academy",
+      "venue": "Neville Dsouza Bandra West",
       "status": "scheduled",
-      "venue": "Neville Dsouza Bandra West"
+      "kickoff": "2026-12-11T10:15:00.000Z"
     },
     {
       "id": "aiff-79035",
-      "kickoff": "2026-12-12T02:00:00.000Z",
-      "home": "Community Football Club India ",
       "away": "Maharashtra Oranje FC",
+      "home": "Community Football Club India ",
+      "venue": "Neville D'Souza Ground",
       "status": "scheduled",
-      "venue": "Neville D'Souza Ground"
+      "kickoff": "2026-12-12T02:00:00.000Z"
     },
     {
       "id": "aiff-79052",
-      "kickoff": "2026-12-12T06:30:00.000Z",
-      "home": "Rangdajied United Football Club",
       "away": "PAY FOR RIGHT YOUTH AND CULTURAL CLUB SHILLONG",
+      "home": "Rangdajied United Football Club",
+      "venue": "Madan Syiem Ground, Mylliem , Shillong",
       "status": "scheduled",
-      "venue": "Madan Syiem Ground, Mylliem , Shillong"
+      "kickoff": "2026-12-12T06:30:00.000Z"
     },
     {
       "id": "aiff-79044",
-      "kickoff": "2026-12-12T10:00:00.000Z",
-      "home": "Baroda Football Academy",
       "away": "ARA FC",
+      "home": "Baroda Football Academy",
+      "venue": "BFA BHAVANS BARODA",
       "status": "scheduled",
-      "venue": "BFA BHAVANS BARODA"
+      "kickoff": "2026-12-12T10:00:00.000Z"
     },
     {
       "id": "aiff-79067",
-      "kickoff": "2026-12-13T14:00:00.000Z",
-      "home": "Roots Football Club",
       "away": "Conscient Football Bangalore",
+      "home": "Roots Football Club",
+      "venue": "HAL FOOTBALL GROUND",
       "status": "scheduled",
-      "venue": "HAL FOOTBALL GROUND"
+      "kickoff": "2026-12-13T14:00:00.000Z"
     },
     {
       "id": "aiff-79033",
-      "kickoff": "2026-12-14T04:00:00.000Z",
-      "home": "Shillong Lajong FC",
       "away": "BBFS Shillong",
+      "home": "Shillong Lajong FC",
+      "venue": "Nongkrem Football Ground",
       "status": "scheduled",
-      "venue": "Nongkrem Football Ground"
+      "kickoff": "2026-12-14T04:00:00.000Z"
     },
     {
       "id": "aiff-79024",
-      "kickoff": "2026-12-14T04:30:00.000Z",
-      "home": "Mumbai Soccer Prodigies",
       "away": "Thane City FC",
+      "home": "Mumbai Soccer Prodigies",
+      "venue": "Cooperage Stadium",
       "status": "scheduled",
-      "venue": "Cooperage Stadium"
+      "kickoff": "2026-12-14T04:30:00.000Z"
     },
     {
       "id": "aiff-79068",
-      "kickoff": "2026-12-14T05:00:00.000Z",
-      "home": "South United FC",
       "away": "The Sports School",
+      "home": "South United FC",
+      "venue": "SUFC ULSOOR",
       "status": "scheduled",
-      "venue": "SUFC ULSOOR"
+      "kickoff": "2026-12-14T05:00:00.000Z"
     },
     {
       "id": "aiff-79041",
-      "kickoff": "2026-12-14T10:30:00.000Z",
-      "home": "Rising Pune F.C.",
       "away": "City FC Pune",
+      "home": "Rising Pune F.C.",
+      "venue": "HOTFUT, BAVDHAN",
       "status": "scheduled",
-      "venue": "HOTFUT, BAVDHAN"
+      "kickoff": "2026-12-14T10:30:00.000Z"
     },
     {
       "id": "aiff-79036",
-      "kickoff": "2026-12-15T05:30:00.000Z",
-      "home": "Maharashtra Oranje FC",
       "away": "MUM -Somaiya Sports Academy",
+      "home": "Maharashtra Oranje FC",
+      "venue": "Cooperage Ground",
       "status": "scheduled",
-      "venue": "Cooperage Ground"
+      "kickoff": "2026-12-15T05:30:00.000Z"
     },
     {
       "id": "aiff-79027",
-      "kickoff": "2026-12-15T10:15:00.000Z",
-      "home": "SESA Football Academy",
       "away": "FC Goa",
+      "home": "SESA Football Academy",
+      "venue": "Sesa Academy Ground, Sirsaim",
       "status": "scheduled",
-      "venue": "Sesa Academy Ground, Sirsaim"
+      "kickoff": "2026-12-15T10:15:00.000Z"
     },
     {
       "id": "aiff-79159",
-      "kickoff": "2026-12-13T04:30:00.000Z",
-      "home": "Kickstart FC Karnataka",
       "away": "Snipers Football Club",
+      "home": "Kickstart FC Karnataka",
+      "venue": "Kickstart Kannur ",
       "status": "scheduled",
-      "venue": "Kickstart Kannur "
+      "kickoff": "2026-12-13T04:30:00.000Z"
     }
   ],
   "scorers": [
@@ -1275,5 +1275,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-11T07:46:27.082Z"
+  "updatedAt": "2026-12-11T07:47:55.483Z"
 }
