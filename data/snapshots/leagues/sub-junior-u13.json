@@ -215,26 +215,26 @@
               "pos": 1,
               "team": "MUM - Dsouza Football Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_DFALogoNew012Copy_1750333655.png",
-              "played": 0,
-              "won": 0,
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
+              "gf": 6,
               "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gd": 6,
+              "points": 3
             },
             {
               "pos": 2,
               "team": "Mumbai Soccer Prodigies",
               "logo": "https://aiff.b-cdn.net/uploads/sm_MSPFINALLOGO_1782219330.png",
-              "played": 0,
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 6,
+              "gd": -6,
               "points": 0
             },
             {
@@ -1279,5 +1279,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-11T12:22:36.429Z"
+  "updatedAt": "2026-12-11T12:31:15.070Z"
 }
