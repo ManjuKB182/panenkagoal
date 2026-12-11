@@ -5009,9 +5009,41 @@
       "kickoff": "2026-12-11T10:00:00+05:30",
       "home": "Rangdajied United Football Club",
       "away": "Asufii Fa",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "SAI Ground",
-      "round": "Zonal Group Stage"
+      "round": "Zonal Group Stage",
+      "homeScore": 4,
+      "awayScore": 4,
+      "goals": [
+        {
+          "player": "Mickypoul Marwein",
+          "team": "Rangdajied United Football Club"
+        },
+        {
+          "player": "Aris Khan",
+          "team": "Asufii Fa"
+        },
+        {
+          "player": "Wangkheirakpam John Singh",
+          "team": "Asufii Fa"
+        },
+        {
+          "player": "Wangkheirakpam John Singh",
+          "team": "Asufii Fa"
+        },
+        {
+          "player": "Mebannangkiew Thabah",
+          "team": "Rangdajied United Football Club"
+        },
+        {
+          "player": "Mebatskehm Lyngdoh Lyngkhoi",
+          "team": "Rangdajied United Football Club"
+        },
+        {
+          "player": "Ngairangbam Jarish Singh",
+          "team": "Asufii Fa"
+        }
+      ]
     },
     {
       "id": "aiff-78786",
@@ -5357,6 +5389,11 @@
       "goals": 5
     },
     {
+      "player": "Wangkheirakpam John Singh",
+      "team": "Asufii Fa",
+      "goals": 5
+    },
+    {
       "team": "Shillong Lajong FC",
       "player": "Hamingbert Nongbet",
       "goals": 5
@@ -5417,6 +5454,11 @@
       "goals": 4
     },
     {
+      "player": "Mebannangkiew Thabah",
+      "team": "Rangdajied United Football Club",
+      "goals": 4
+    },
+    {
       "team": "Langsning FC",
       "player": "Kyrmenskhem Mukhim",
       "goals": 4
@@ -5467,16 +5509,6 @@
       "goals": 3
     },
     {
-      "team": "Asufii Fa",
-      "player": "Wangkheirakpam John Singh",
-      "goals": 3
-    },
-    {
-      "team": "Rangdajied United Football Club",
-      "player": "Mebannangkiew Thabah",
-      "goals": 3
-    },
-    {
       "team": "Mawlai Sport Club",
       "player": "Mewan Rasmut",
       "goals": 3
@@ -5484,6 +5516,11 @@
     {
       "team": "Asufii Fa",
       "player": "Alvish Keidongbam Singh",
+      "goals": 3
+    },
+    {
+      "player": "Ngairangbam Jarish Singh",
+      "team": "Asufii Fa",
       "goals": 3
     },
     {
@@ -5649,11 +5686,6 @@
     {
       "team": "Asufii Fa",
       "player": "Naorem Raj Singh",
-      "goals": 2
-    },
-    {
-      "team": "Asufii Fa",
-      "player": "Ngairangbam Jarish Singh",
       "goals": 2
     },
     {
@@ -6805,7 +6837,22 @@
       "team": "Reliance Foundation Young Champs",
       "player": "Pritom Brahma",
       "goals": 1
+    },
+    {
+      "player": "Mickypoul Marwein",
+      "team": "Rangdajied United Football Club",
+      "goals": 1
+    },
+    {
+      "player": "Aris Khan",
+      "team": "Asufii Fa",
+      "goals": 1
+    },
+    {
+      "player": "Mebatskehm Lyngdoh Lyngkhoi",
+      "team": "Rangdajied United Football Club",
+      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-11T07:02:53.875Z"
+  "updatedAt": "2026-12-11T07:11:17.149Z"
 }
