@@ -301,34 +301,34 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Dempo Sports Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_8008-logo_small-1795593147.png",
-              "played": 0,
-              "won": 0,
+              "team": "SESA Football Academy",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_SFANewLogo_1658138240.png",
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gf": 4,
+              "ga": 1,
+              "gd": 3,
+              "points": 3
             },
             {
               "pos": 2,
-              "team": "FC Goa",
-              "logo": "https://aiff.b-cdn.net/logos/11041-logo-1516860996.png",
-              "played": 0,
+              "team": "Dempo Sports Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8008-logo_small-1795593147.png",
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "lost": 1,
+              "gf": 1,
+              "ga": 4,
+              "gd": -3,
               "points": 0
             },
             {
               "pos": 3,
-              "team": "SESA Football Academy",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_SFANewLogo_1658138240.png",
+              "team": "FC Goa",
+              "logo": "https://aiff.b-cdn.net/logos/11041-logo-1516860996.png",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -1279,5 +1279,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-11T12:12:31.158Z"
+  "updatedAt": "2026-12-11T12:21:09.458Z"
 }
