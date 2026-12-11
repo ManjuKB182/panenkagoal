@@ -4414,28 +4414,28 @@
     },
     {
       "id": "aiff-76265",
-      "kickoff": "2026-12-08T14:00:00+05:30",
-      "home": "Bengaluru Football Club",
       "away": "United Stars Football Club",
-      "status": "ft",
-      "venue": "Bangalore Football Stadium",
-      "round": "League",
-      "homeScore": 3,
-      "awayScore": 0,
+      "home": "Bengaluru Football Club",
       "goals": [
         {
-          "player": "Surya Ragish",
-          "team": "Bengaluru Football Club"
+          "team": "Bengaluru Football Club",
+          "player": "Surya Ragish"
         },
         {
-          "player": "Md Arbash",
-          "team": "Bengaluru Football Club"
+          "team": "Bengaluru Football Club",
+          "player": "Md Arbash"
         },
         {
-          "player": "Hrishikesh Charan Manavathi",
-          "team": "Bengaluru Football Club"
+          "team": "Bengaluru Football Club",
+          "player": "Hrishikesh Charan Manavathi"
         }
-      ]
+      ],
+      "round": "League",
+      "venue": "Bangalore Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-12-08T14:00:00+05:30",
+      "awayScore": 0,
+      "homeScore": 3
     },
     {
       "id": "aiff-76263",
@@ -4503,8 +4503,8 @@
       "goals": 7
     },
     {
-      "player": "Md Arbash",
       "team": "Bengaluru Football Club",
+      "player": "Md Arbash",
       "goals": 7
     },
     {
@@ -4713,8 +4713,8 @@
       "goals": 3
     },
     {
-      "player": "Surya Ragish",
       "team": "Bengaluru Football Club",
+      "player": "Surya Ragish",
       "goals": 3
     },
     {
@@ -5008,8 +5008,8 @@
       "goals": 2
     },
     {
-      "player": "Hrishikesh Charan Manavathi",
       "team": "Bengaluru Football Club",
+      "player": "Hrishikesh Charan Manavathi",
       "goals": 2
     },
     {
@@ -5468,5 +5468,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-11T06:16:52.594Z"
+  "updatedAt": "2026-12-11T06:18:05.497Z"
 }
