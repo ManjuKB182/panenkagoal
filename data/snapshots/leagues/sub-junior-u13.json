@@ -1132,8 +1132,10 @@
       "away": "Shillong Lajong FC",
       "home": "North East United FC",
       "venue": "Karara Mini Stadium, Karara ",
-      "status": "scheduled",
-      "kickoff": "2026-12-11T05:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-11T05:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 3
     },
     {
       "id": "aiff-79038",
@@ -1275,5 +1277,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-11T07:47:55.483Z"
+  "updatedAt": "2026-12-11T08:01:32.929Z"
 }
