@@ -272,14 +272,14 @@
               "pos": 1,
               "team": "MUM - Dsouza Football Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_DFALogoNew012Copy_1750333655.png",
-              "played": 0,
+              "played": 1,
               "won": 0,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 0,
-              "gf": 0,
-              "ga": 0,
+              "gf": 2,
+              "ga": 2,
               "gd": 0,
-              "points": 0
+              "points": 1
             },
             {
               "pos": 2,
@@ -1342,6 +1342,22 @@
       "homeScore": 5
     }
   ],
-  "scorers": [],
-  "updatedAt": "2026-12-10T15:18:24.461Z"
+  "scorers": [
+    {
+      "player": "Virat Ganesh Musale",
+      "team": "Bravo Football",
+      "goals": 2
+    },
+    {
+      "player": "Aarav Singh",
+      "team": "MUM - Dsouza Football Academy",
+      "goals": 1
+    },
+    {
+      "player": "Ayush Ajay  Gupta",
+      "team": "MUM - Dsouza Football Academy",
+      "goals": 1
+    }
+  ],
+  "updatedAt": "2026-12-11T16:18:55.958Z"
 }
