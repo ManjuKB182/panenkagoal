@@ -1108,6 +1108,23 @@
       "homeScore": 1
     },
     {
+      "id": "aiff-75804",
+      "away": "Reliance Foundation Young Champs",
+      "home": "MUM - Young Guns F.C.",
+      "goals": [
+        {
+          "team": "Reliance Foundation Young Champs",
+          "player": "Arjun Devendra Singh"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Reliance Corporate Park, Ghansoli",
+      "status": "ft",
+      "kickoff": "2026-10-27T08:00:00+05:30",
+      "awayScore": 2,
+      "homeScore": 0
+    },
+    {
       "id": "aiff-75806",
       "away": "Mumbai City FC",
       "home": "Community Football Club India",
@@ -1178,21 +1195,25 @@
       "homeScore": 1
     },
     {
-      "id": "aiff-75804",
-      "away": "Reliance Foundation Young Champs",
-      "home": "MUM - Young Guns F.C.",
+      "id": "aiff-76434",
+      "away": "Langsning FC",
+      "home": "Rangdajied United Football Club",
       "goals": [
         {
-          "team": "Reliance Foundation Young Champs",
-          "player": "Arjun Devendra Singh"
+          "team": "Rangdajied United Football Club",
+          "player": "Menangpyndap Khongjee"
+        },
+        {
+          "team": "Rangdajied United Football Club",
+          "player": "Bantiplang Khongnoh"
         }
       ],
       "round": "Regional Qualifiers",
-      "venue": "Reliance Corporate Park, Ghansoli",
+      "venue": "MFA Ground",
       "status": "ft",
-      "kickoff": "2026-10-27T08:00:00+05:30",
-      "awayScore": 2,
-      "homeScore": 0
+      "kickoff": "2026-11-03T11:45:00+05:30",
+      "awayScore": 1,
+      "homeScore": 2
     },
     {
       "id": "aiff-76435",
@@ -1228,25 +1249,54 @@
       "homeScore": 5
     },
     {
-      "id": "aiff-76434",
-      "away": "Langsning FC",
-      "home": "Rangdajied United Football Club",
+      "id": "aiff-76445",
+      "away": "Sai-Rc",
+      "home": "Kshetri Iril Mapal Youth Club",
       "goals": [
         {
-          "team": "Rangdajied United Football Club",
-          "player": "Menangpyndap Khongjee"
+          "team": "Sai-Rc",
+          "player": "Md Harun Rasid"
         },
         {
-          "team": "Rangdajied United Football Club",
-          "player": "Bantiplang Khongnoh"
+          "team": "Kshetri Iril Mapal Youth Club",
+          "player": "Thao Thaokunghoi Chothe"
+        },
+        {
+          "team": "Sai-Rc",
+          "player": "Md Harun Rasid"
+        },
+        {
+          "team": "Sai-Rc",
+          "player": "Md Sajad"
         }
       ],
       "round": "Regional Qualifiers",
-      "venue": "MFA Ground",
+      "venue": "SAI Ground",
       "status": "ft",
-      "kickoff": "2026-11-03T11:45:00+05:30",
+      "kickoff": "2026-11-04T11:00:00+05:30",
+      "awayScore": 3,
+      "homeScore": 1
+    },
+    {
+      "id": "aiff-76444",
+      "away": "Imphal Youth Football Club",
+      "home": "Classic Football Academy",
+      "goals": [
+        {
+          "team": "Classic Football Academy",
+          "player": "Kshetrimayum Langamba Singh"
+        },
+        {
+          "team": "Imphal Youth Football Club",
+          "player": "Taj Khan"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "SAI Ground",
+      "status": "ft",
+      "kickoff": "2026-11-04T08:00:00+05:30",
       "awayScore": 1,
-      "homeScore": 2
+      "homeScore": 1
     },
     {
       "id": "aiff-76446",
@@ -1307,54 +1357,33 @@
       "homeScore": 1
     },
     {
-      "id": "aiff-76445",
-      "away": "Sai-Rc",
-      "home": "Kshetri Iril Mapal Youth Club",
+      "id": "aiff-76641",
+      "away": "North East United FC",
+      "home": "Rangdajied United Football Club",
       "goals": [
         {
-          "team": "Sai-Rc",
-          "player": "Md Harun Rasid"
+          "team": "Rangdajied United Football Club",
+          "player": "Mebannangkiew Thabah"
         },
         {
-          "team": "Kshetri Iril Mapal Youth Club",
-          "player": "Thao Thaokunghoi Chothe"
+          "team": "Rangdajied United Football Club",
+          "player": "Pasborlang Khonglikong"
         },
         {
-          "team": "Sai-Rc",
-          "player": "Md Harun Rasid"
+          "team": "North East United FC",
+          "player": "Laishram Danny Meitei"
         },
         {
-          "team": "Sai-Rc",
-          "player": "Md Sajad"
+          "team": "North East United FC",
+          "player": "Laishram Danny Meitei"
         }
       ],
       "round": "Regional Qualifiers",
-      "venue": "SAI Ground",
+      "venue": "MFA Ground",
       "status": "ft",
-      "kickoff": "2026-11-04T11:00:00+05:30",
-      "awayScore": 3,
-      "homeScore": 1
-    },
-    {
-      "id": "aiff-76444",
-      "away": "Imphal Youth Football Club",
-      "home": "Classic Football Academy",
-      "goals": [
-        {
-          "team": "Classic Football Academy",
-          "player": "Kshetrimayum Langamba Singh"
-        },
-        {
-          "team": "Imphal Youth Football Club",
-          "player": "Taj Khan"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "SAI Ground",
-      "status": "ft",
-      "kickoff": "2026-11-04T08:00:00+05:30",
-      "awayScore": 1,
-      "homeScore": 1
+      "kickoff": "2026-11-06T11:45:00+05:30",
+      "awayScore": 2,
+      "homeScore": 2
     },
     {
       "id": "aiff-76642",
@@ -1388,35 +1417,6 @@
       "kickoff": "2026-11-06T14:30:00+05:30",
       "awayScore": 1,
       "homeScore": 4
-    },
-    {
-      "id": "aiff-76641",
-      "away": "North East United FC",
-      "home": "Rangdajied United Football Club",
-      "goals": [
-        {
-          "team": "Rangdajied United Football Club",
-          "player": "Mebannangkiew Thabah"
-        },
-        {
-          "team": "Rangdajied United Football Club",
-          "player": "Pasborlang Khonglikong"
-        },
-        {
-          "team": "North East United FC",
-          "player": "Laishram Danny Meitei"
-        },
-        {
-          "team": "North East United FC",
-          "player": "Laishram Danny Meitei"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "MFA Ground",
-      "status": "ft",
-      "kickoff": "2026-11-06T11:45:00+05:30",
-      "awayScore": 2,
-      "homeScore": 2
     },
     {
       "id": "aiff-76448",
@@ -1539,6 +1539,31 @@
       "homeScore": 2
     },
     {
+      "id": "aiff-76644",
+      "away": "Mawlai Sport Club",
+      "home": "Rangdajied United Football Club",
+      "goals": [
+        {
+          "team": "Rangdajied United Football Club",
+          "player": "Mebannangkiew Thabah"
+        },
+        {
+          "team": "Mawlai Sport Club",
+          "player": "Mewan Rasmut"
+        },
+        {
+          "team": "Mawlai Sport Club",
+          "player": "Lovingstar Suting"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "MFA Ground",
+      "status": "ft",
+      "kickoff": "2026-11-09T11:45:00+05:30",
+      "awayScore": 2,
+      "homeScore": 1
+    },
+    {
       "id": "aiff-76645",
       "away": "North East United FC",
       "home": "Langsning FC",
@@ -1582,31 +1607,6 @@
       "kickoff": "2026-11-09T14:30:00+05:30",
       "awayScore": 4,
       "homeScore": 4
-    },
-    {
-      "id": "aiff-76644",
-      "away": "Mawlai Sport Club",
-      "home": "Rangdajied United Football Club",
-      "goals": [
-        {
-          "team": "Rangdajied United Football Club",
-          "player": "Mebannangkiew Thabah"
-        },
-        {
-          "team": "Mawlai Sport Club",
-          "player": "Mewan Rasmut"
-        },
-        {
-          "team": "Mawlai Sport Club",
-          "player": "Lovingstar Suting"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "MFA Ground",
-      "status": "ft",
-      "kickoff": "2026-11-09T11:45:00+05:30",
-      "awayScore": 2,
-      "homeScore": 1
     },
     {
       "id": "aiff-76452",
@@ -1721,6 +1721,97 @@
       "homeScore": 4
     },
     {
+      "id": "aiff-76647",
+      "away": "Mawlai Sport Club",
+      "home": "North East United FC",
+      "goals": [
+        {
+          "team": "North East United FC",
+          "player": "Kh. Azlaan Shah"
+        },
+        {
+          "team": "Mawlai Sport Club",
+          "player": "Lovingstar Suting"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "MFA Ground",
+      "status": "ft",
+      "kickoff": "2026-11-12T11:45:00+05:30",
+      "awayScore": 1,
+      "homeScore": 1
+    },
+    {
+      "id": "aiff-76496",
+      "away": "Dempo Sports Club",
+      "home": "Sporting Clube de Goa",
+      "goals": [
+        {
+          "team": "Dempo Sports Club",
+          "player": "Murphy Fernandes"
+        },
+        {
+          "team": "Sporting Clube de Goa",
+          "player": "Prince  Figueiredo"
+        },
+        {
+          "team": "Dempo Sports Club",
+          "player": "Swavel Cristiano  Furtado"
+        },
+        {
+          "team": "Dempo Sports Club",
+          "player": "Murphy Fernandes"
+        },
+        {
+          "team": "Dempo Sports Club",
+          "player": "Swavel Cristiano  Furtado"
+        },
+        {
+          "team": "Dempo Sports Club",
+          "player": "Swavel Cristiano  Furtado"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Dhuler Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-11-12T08:30:00+05:30",
+      "awayScore": 5,
+      "homeScore": 1
+    },
+    {
+      "id": "aiff-76648",
+      "away": "Pay For Right Youth And Cultural Club Shillong",
+      "home": "Langsning FC",
+      "goals": [
+        {
+          "team": "Langsning FC",
+          "player": "Banjiedlang Khongsit"
+        },
+        {
+          "team": "Langsning FC",
+          "player": "Bankitlyngkor Diengdoh"
+        },
+        {
+          "team": "Pay For Right Youth And Cultural Club Shillong",
+          "player": "Rishan Muktieh"
+        },
+        {
+          "team": "Langsning FC",
+          "player": "Kyrmenskhem Mukhim"
+        },
+        {
+          "team": "Langsning FC",
+          "player": "Kyrmenskhem Mukhim"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "MFA Ground",
+      "status": "ft",
+      "kickoff": "2026-11-12T14:30:00+05:30",
+      "awayScore": 1,
+      "homeScore": 4
+    },
+    {
       "id": "aiff-76785",
       "away": "Goa Police",
       "home": "FC Goa",
@@ -1811,95 +1902,46 @@
       "homeScore": 2
     },
     {
-      "id": "aiff-76647",
-      "away": "Mawlai Sport Club",
-      "home": "North East United FC",
+      "id": "aiff-76649",
+      "away": "Rangdajied United Football Club",
+      "home": "Shillong Lajong FC",
       "goals": [
         {
-          "team": "North East United FC",
-          "player": "Kh. Azlaan Shah"
-        },
-        {
-          "team": "Mawlai Sport Club",
-          "player": "Lovingstar Suting"
+          "team": "Rangdajied United Football Club",
+          "player": "Pasborlang Khonglikong"
         }
       ],
       "round": "Regional Qualifiers",
       "venue": "MFA Ground",
       "status": "ft",
-      "kickoff": "2026-11-12T11:45:00+05:30",
+      "kickoff": "2026-11-13T11:45:00+05:30",
       "awayScore": 1,
-      "homeScore": 1
+      "homeScore": 0
     },
     {
-      "id": "aiff-76496",
-      "away": "Dempo Sports Club",
-      "home": "Sporting Clube de Goa",
+      "id": "aiff-76453",
+      "away": "Classic Football Academy",
+      "home": "Regular Football Coaching Center",
       "goals": [
         {
-          "team": "Dempo Sports Club",
-          "player": "Murphy Fernandes"
+          "team": "Classic Football Academy",
+          "player": "Maisongthonbou Thiumai"
         },
         {
-          "team": "Sporting Clube de Goa",
-          "player": "Prince  Figueiredo"
+          "team": "Regular Football Coaching Center",
+          "player": "Thoiba Konthoujam"
         },
         {
-          "team": "Dempo Sports Club",
-          "player": "Swavel Cristiano  Furtado"
-        },
-        {
-          "team": "Dempo Sports Club",
-          "player": "Murphy Fernandes"
-        },
-        {
-          "team": "Dempo Sports Club",
-          "player": "Swavel Cristiano  Furtado"
-        },
-        {
-          "team": "Dempo Sports Club",
-          "player": "Swavel Cristiano  Furtado"
+          "team": "Classic Football Academy",
+          "player": "Chingangbam Reevaldo Singh"
         }
       ],
       "round": "Regional Qualifiers",
-      "venue": "Dhuler Football Stadium",
+      "venue": "SAI Ground",
       "status": "ft",
-      "kickoff": "2026-11-12T08:30:00+05:30",
-      "awayScore": 5,
+      "kickoff": "2026-11-13T08:00:00+05:30",
+      "awayScore": 2,
       "homeScore": 1
-    },
-    {
-      "id": "aiff-76648",
-      "away": "Pay For Right Youth And Cultural Club Shillong",
-      "home": "Langsning FC",
-      "goals": [
-        {
-          "team": "Langsning FC",
-          "player": "Banjiedlang Khongsit"
-        },
-        {
-          "team": "Langsning FC",
-          "player": "Bankitlyngkor Diengdoh"
-        },
-        {
-          "team": "Pay For Right Youth And Cultural Club Shillong",
-          "player": "Rishan Muktieh"
-        },
-        {
-          "team": "Langsning FC",
-          "player": "Kyrmenskhem Mukhim"
-        },
-        {
-          "team": "Langsning FC",
-          "player": "Kyrmenskhem Mukhim"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "MFA Ground",
-      "status": "ft",
-      "kickoff": "2026-11-12T14:30:00+05:30",
-      "awayScore": 1,
-      "homeScore": 4
     },
     {
       "id": "aiff-76460",
@@ -2026,46 +2068,25 @@
       "homeScore": 5
     },
     {
-      "id": "aiff-76649",
-      "away": "Rangdajied United Football Club",
-      "home": "Shillong Lajong FC",
+      "id": "aiff-76654",
+      "away": "Clube De Salgaocar",
+      "home": "FC Goa",
       "goals": [
         {
-          "team": "Rangdajied United Football Club",
-          "player": "Pasborlang Khonglikong"
+          "team": "FC Goa",
+          "player": "Asher Franz Rodrigues"
+        },
+        {
+          "team": "FC Goa",
+          "player": "Shawn Franxer Fernandes"
         }
       ],
       "round": "Regional Qualifiers",
-      "venue": "MFA Ground",
+      "venue": "Poriat Football Ground",
       "status": "ft",
-      "kickoff": "2026-11-13T11:45:00+05:30",
-      "awayScore": 1,
-      "homeScore": 0
-    },
-    {
-      "id": "aiff-76453",
-      "away": "Classic Football Academy",
-      "home": "Regular Football Coaching Center",
-      "goals": [
-        {
-          "team": "Classic Football Academy",
-          "player": "Maisongthonbou Thiumai"
-        },
-        {
-          "team": "Regular Football Coaching Center",
-          "player": "Thoiba Konthoujam"
-        },
-        {
-          "team": "Classic Football Academy",
-          "player": "Chingangbam Reevaldo Singh"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "SAI Ground",
-      "status": "ft",
-      "kickoff": "2026-11-13T08:00:00+05:30",
-      "awayScore": 2,
-      "homeScore": 1
+      "kickoff": "2026-11-15T15:45:00+05:30",
+      "awayScore": 0,
+      "homeScore": 2
     },
     {
       "id": "aiff-76786",
@@ -2194,25 +2215,37 @@
       "homeScore": 1
     },
     {
-      "id": "aiff-76654",
-      "away": "Clube De Salgaocar",
-      "home": "FC Goa",
+      "id": "aiff-76463",
+      "away": "Rajasthan United Football Club",
+      "home": "BBFS Garhwal Heroes Football Club",
       "goals": [
         {
-          "team": "FC Goa",
-          "player": "Asher Franz Rodrigues"
+          "team": "BBFS Garhwal Heroes Football Club",
+          "player": "Phermanbha Lyngdoh"
         },
         {
-          "team": "FC Goa",
-          "player": "Shawn Franxer Fernandes"
+          "team": "BBFS Garhwal Heroes Football Club",
+          "player": "Hemgoulal Lupho"
+        },
+        {
+          "team": "BBFS Garhwal Heroes Football Club",
+          "player": "Wankmen Lyngdoh"
+        },
+        {
+          "team": "BBFS Garhwal Heroes Football Club",
+          "player": "Iminstar Mawlong"
+        },
+        {
+          "team": "BBFS Garhwal Heroes Football Club",
+          "player": "Gaurav Singh Bohara"
         }
       ],
       "round": "Regional Qualifiers",
-      "venue": "Poriat Football Ground",
+      "venue": "Frontier FC Ground",
       "status": "ft",
-      "kickoff": "2026-11-15T15:45:00+05:30",
+      "kickoff": "2026-11-16T11:00:00+05:30",
       "awayScore": 0,
-      "homeScore": 2
+      "homeScore": 5
     },
     {
       "id": "aiff-76650",
@@ -2339,130 +2372,6 @@
       "homeScore": 3
     },
     {
-      "id": "aiff-76463",
-      "away": "Rajasthan United Football Club",
-      "home": "BBFS Garhwal Heroes Football Club",
-      "goals": [
-        {
-          "team": "BBFS Garhwal Heroes Football Club",
-          "player": "Phermanbha Lyngdoh"
-        },
-        {
-          "team": "BBFS Garhwal Heroes Football Club",
-          "player": "Hemgoulal Lupho"
-        },
-        {
-          "team": "BBFS Garhwal Heroes Football Club",
-          "player": "Wankmen Lyngdoh"
-        },
-        {
-          "team": "BBFS Garhwal Heroes Football Club",
-          "player": "Iminstar Mawlong"
-        },
-        {
-          "team": "BBFS Garhwal Heroes Football Club",
-          "player": "Gaurav Singh Bohara"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "Frontier FC Ground",
-      "status": "ft",
-      "kickoff": "2026-11-16T11:00:00+05:30",
-      "awayScore": 0,
-      "homeScore": 5
-    },
-    {
-      "id": "aiff-76457",
-      "away": "Regular Football Coaching Center",
-      "home": "Kshetri Iril Mapal Youth Club",
-      "goals": [
-        {
-          "team": "Regular Football Coaching Center",
-          "player": "Laishram Phalguni Singh"
-        },
-        {
-          "team": "Regular Football Coaching Center",
-          "player": "Yumnam Abungo Meitei"
-        },
-        {
-          "team": "Kshetri Iril Mapal Youth Club",
-          "player": "Md Gurfan"
-        },
-        {
-          "team": "Kshetri Iril Mapal Youth Club",
-          "player": "Mutum Samson Singh"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "SAI Ground",
-      "status": "ft",
-      "kickoff": "2026-11-17T11:00:00+05:30",
-      "awayScore": 2,
-      "homeScore": 2
-    },
-    {
-      "id": "aiff-76476",
-      "away": "Kerala Blasters Football Club",
-      "home": "Sportto Soccer Club",
-      "goals": [
-        {
-          "team": "Kerala Blasters Football Club",
-          "player": "Aviraj Singh Kapur"
-        },
-        {
-          "team": "Kerala Blasters Football Club",
-          "player": "Aviraj Singh Kapur"
-        },
-        {
-          "team": "Kerala Blasters Football Club",
-          "player": "Ngamgouhou Mate"
-        },
-        {
-          "team": "Kerala Blasters Football Club",
-          "player": "Sujin S"
-        },
-        {
-          "team": "Kerala Blasters Football Club",
-          "player": "Kishor Tiwari"
-        },
-        {
-          "team": "Kerala Blasters Football Club",
-          "player": "Sujin S"
-        },
-        {
-          "team": "Kerala Blasters Football Club",
-          "player": "Kishor Tiwari"
-        },
-        {
-          "team": "Kerala Blasters Football Club",
-          "player": "Sujin S"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "TMK Arena",
-      "status": "ft",
-      "kickoff": "2026-11-17T15:30:00+05:30",
-      "awayScore": 8,
-      "homeScore": 0
-    },
-    {
-      "id": "aiff-76456",
-      "away": "Asufii Fa",
-      "home": "Classic Football Academy",
-      "goals": [
-        {
-          "team": "Classic Football Academy",
-          "player": "Benson Konthoujam"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "SAI Ground",
-      "status": "ft",
-      "kickoff": "2026-11-17T08:00:00+05:30",
-      "awayScore": 0,
-      "homeScore": 1
-    },
-    {
       "id": "aiff-76475",
       "away": "Luca Soccer Club",
       "home": "PFC Kerala",
@@ -2559,49 +2468,94 @@
       "homeScore": 3
     },
     {
-      "id": "aiff-76926",
-      "away": "Vels Football Club",
-      "home": "Sports Odisha",
+      "id": "aiff-76457",
+      "away": "Regular Football Coaching Center",
+      "home": "Kshetri Iril Mapal Youth Club",
       "goals": [
         {
-          "team": "Sports Odisha",
-          "player": "Dewasish Ram Marndi"
+          "team": "Regular Football Coaching Center",
+          "player": "Laishram Phalguni Singh"
         },
         {
-          "team": "Sports Odisha",
-          "player": "Ronik Majhi"
+          "team": "Regular Football Coaching Center",
+          "player": "Yumnam Abungo Meitei"
+        },
+        {
+          "team": "Kshetri Iril Mapal Youth Club",
+          "player": "Md Gurfan"
+        },
+        {
+          "team": "Kshetri Iril Mapal Youth Club",
+          "player": "Mutum Samson Singh"
         }
       ],
       "round": "Regional Qualifiers",
-      "venue": "Bhubaneswar FA",
+      "venue": "SAI Ground",
       "status": "ft",
-      "kickoff": "2026-11-18T08:00:00+05:30",
-      "awayScore": 0,
+      "kickoff": "2026-11-17T11:00:00+05:30",
+      "awayScore": 2,
       "homeScore": 2
     },
     {
-      "id": "aiff-76928",
-      "away": "Blg- The Diamond Rock F.C.",
-      "home": "Football 4 Change Academy",
+      "id": "aiff-76476",
+      "away": "Kerala Blasters Football Club",
+      "home": "Sportto Soccer Club",
       "goals": [
         {
-          "team": "Blg- The Diamond Rock F.C.",
-          "player": "Sumo Murmu"
+          "team": "Kerala Blasters Football Club",
+          "player": "Aviraj Singh Kapur"
         },
         {
-          "team": "Football 4 Change Academy",
-          "player": "Kamgoumin"
+          "team": "Kerala Blasters Football Club",
+          "player": "Aviraj Singh Kapur"
         },
         {
-          "team": "Blg- The Diamond Rock F.C.",
-          "player": "Animesh Roy"
+          "team": "Kerala Blasters Football Club",
+          "player": "Ngamgouhou Mate"
+        },
+        {
+          "team": "Kerala Blasters Football Club",
+          "player": "Sujin S"
+        },
+        {
+          "team": "Kerala Blasters Football Club",
+          "player": "Kishor Tiwari"
+        },
+        {
+          "team": "Kerala Blasters Football Club",
+          "player": "Sujin S"
+        },
+        {
+          "team": "Kerala Blasters Football Club",
+          "player": "Kishor Tiwari"
+        },
+        {
+          "team": "Kerala Blasters Football Club",
+          "player": "Sujin S"
         }
       ],
       "round": "Regional Qualifiers",
-      "venue": "Bhubaneswar FA",
+      "venue": "TMK Arena",
       "status": "ft",
-      "kickoff": "2026-11-18T15:00:00+05:30",
-      "awayScore": 2,
+      "kickoff": "2026-11-17T15:30:00+05:30",
+      "awayScore": 8,
+      "homeScore": 0
+    },
+    {
+      "id": "aiff-76456",
+      "away": "Asufii Fa",
+      "home": "Classic Football Academy",
+      "goals": [
+        {
+          "team": "Classic Football Academy",
+          "player": "Benson Konthoujam"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "SAI Ground",
+      "status": "ft",
+      "kickoff": "2026-11-17T08:00:00+05:30",
+      "awayScore": 0,
       "homeScore": 1
     },
     {
@@ -2737,70 +2691,49 @@
       "homeScore": 6
     },
     {
-      "id": "aiff-76466",
-      "away": "Sudeva Delhi FC",
-      "home": "BBFS Garhwal Heroes Football Club",
+      "id": "aiff-76926",
+      "away": "Vels Football Club",
+      "home": "Sports Odisha",
       "goals": [
         {
-          "team": "BBFS Garhwal Heroes Football Club",
-          "player": "Siddharth Khichi"
+          "team": "Sports Odisha",
+          "player": "Dewasish Ram Marndi"
+        },
+        {
+          "team": "Sports Odisha",
+          "player": "Ronik Majhi"
         }
       ],
       "round": "Regional Qualifiers",
-      "venue": "Frontier FC Ground",
+      "venue": "Bhubaneswar FA",
       "status": "ft",
-      "kickoff": "2026-11-19T11:00:00+05:30",
+      "kickoff": "2026-11-18T08:00:00+05:30",
       "awayScore": 0,
-      "homeScore": 1
+      "homeScore": 2
     },
     {
-      "id": "aiff-76941",
-      "away": "Sreenidhi Sports Academy",
-      "home": "HAL Sports Club",
+      "id": "aiff-76928",
+      "away": "Blg- The Diamond Rock F.C.",
+      "home": "Football 4 Change Academy",
       "goals": [
         {
-          "team": "Sreenidhi Sports Academy",
-          "player": "Jay Paominlal Singson"
+          "team": "Blg- The Diamond Rock F.C.",
+          "player": "Sumo Murmu"
         },
         {
-          "team": "HAL Sports Club",
-          "player": "Johnstar M Marak"
+          "team": "Football 4 Change Academy",
+          "player": "Kamgoumin"
+        },
+        {
+          "team": "Blg- The Diamond Rock F.C.",
+          "player": "Animesh Roy"
         }
       ],
       "round": "Regional Qualifiers",
-      "venue": "SUFC Ground",
+      "venue": "Bhubaneswar FA",
       "status": "ft",
-      "kickoff": "2026-11-19T08:00:00+05:30",
-      "awayScore": 1,
-      "homeScore": 1
-    },
-    {
-      "id": "aiff-76467",
-      "away": "Punjab FC",
-      "home": "Rajasthan United Football Club",
-      "goals": [
-        {
-          "team": "Punjab FC",
-          "player": "Subham Gurung"
-        },
-        {
-          "team": "Punjab FC",
-          "player": "Aniket Yadav"
-        },
-        {
-          "team": "Punjab FC",
-          "player": "James Kumar"
-        },
-        {
-          "team": "Rajasthan United Football Club",
-          "player": "Kamrul Hoda"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "Frontier FC Ground",
-      "status": "ft",
-      "kickoff": "2026-11-19T15:00:00+05:30",
-      "awayScore": 3,
+      "kickoff": "2026-11-18T15:00:00+05:30",
+      "awayScore": 2,
       "homeScore": 1
     },
     {
@@ -2899,37 +2832,71 @@
       "homeScore": 1
     },
     {
-      "id": "aiff-76477",
-      "away": "Altius International Football Academy - AIFA",
-      "home": "Kerala Blasters Football Club",
+      "id": "aiff-76466",
+      "away": "Sudeva Delhi FC",
+      "home": "BBFS Garhwal Heroes Football Club",
       "goals": [
         {
-          "team": "Kerala Blasters Football Club",
-          "player": "Yumkhaibam Indranath Singh"
-        },
-        {
-          "team": "Kerala Blasters Football Club",
-          "player": "Heeranganba Seram"
-        },
-        {
-          "team": "Kerala Blasters Football Club",
-          "player": "Joel Lalramengmawia"
-        },
-        {
-          "team": "Kerala Blasters Football Club",
-          "player": "Sujin S"
-        },
-        {
-          "team": "Kerala Blasters Football Club",
-          "player": "Joel Lalramengmawia"
+          "team": "BBFS Garhwal Heroes Football Club",
+          "player": "Siddharth Khichi"
         }
       ],
       "round": "Regional Qualifiers",
-      "venue": "TMK Arena",
+      "venue": "Frontier FC Ground",
       "status": "ft",
-      "kickoff": "2026-11-20T19:30:00+05:30",
+      "kickoff": "2026-11-19T11:00:00+05:30",
       "awayScore": 0,
-      "homeScore": 5
+      "homeScore": 1
+    },
+    {
+      "id": "aiff-76941",
+      "away": "Sreenidhi Sports Academy",
+      "home": "HAL Sports Club",
+      "goals": [
+        {
+          "team": "Sreenidhi Sports Academy",
+          "player": "Jay Paominlal Singson"
+        },
+        {
+          "team": "HAL Sports Club",
+          "player": "Johnstar M Marak"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "SUFC Ground",
+      "status": "ft",
+      "kickoff": "2026-11-19T08:00:00+05:30",
+      "awayScore": 1,
+      "homeScore": 1
+    },
+    {
+      "id": "aiff-76467",
+      "away": "Punjab FC",
+      "home": "Rajasthan United Football Club",
+      "goals": [
+        {
+          "team": "Punjab FC",
+          "player": "Subham Gurung"
+        },
+        {
+          "team": "Punjab FC",
+          "player": "Aniket Yadav"
+        },
+        {
+          "team": "Punjab FC",
+          "player": "James Kumar"
+        },
+        {
+          "team": "Rajasthan United Football Club",
+          "player": "Kamrul Hoda"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Frontier FC Ground",
+      "status": "ft",
+      "kickoff": "2026-11-19T15:00:00+05:30",
+      "awayScore": 3,
+      "homeScore": 1
     },
     {
       "id": "aiff-76479",
@@ -2996,6 +2963,72 @@
       "kickoff": "2026-11-20T10:00:00+05:30",
       "awayScore": 0,
       "homeScore": 8
+    },
+    {
+      "id": "aiff-76477",
+      "away": "Altius International Football Academy - AIFA",
+      "home": "Kerala Blasters Football Club",
+      "goals": [
+        {
+          "team": "Kerala Blasters Football Club",
+          "player": "Yumkhaibam Indranath Singh"
+        },
+        {
+          "team": "Kerala Blasters Football Club",
+          "player": "Heeranganba Seram"
+        },
+        {
+          "team": "Kerala Blasters Football Club",
+          "player": "Joel Lalramengmawia"
+        },
+        {
+          "team": "Kerala Blasters Football Club",
+          "player": "Sujin S"
+        },
+        {
+          "team": "Kerala Blasters Football Club",
+          "player": "Joel Lalramengmawia"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "TMK Arena",
+      "status": "ft",
+      "kickoff": "2026-11-20T19:30:00+05:30",
+      "awayScore": 0,
+      "homeScore": 5
+    },
+    {
+      "id": "aiff-75808",
+      "away": "MUM - Young Guns F.C.",
+      "home": "Community Football Club India",
+      "goals": [
+        {
+          "team": "MUM - Young Guns F.C.",
+          "player": "Kevin Coutinho"
+        },
+        {
+          "team": "MUM - Young Guns F.C.",
+          "player": "Kevin Coutinho"
+        },
+        {
+          "team": "MUM - Young Guns F.C.",
+          "player": "Prameet Prakash Irde"
+        },
+        {
+          "team": "MUM - Young Guns F.C.",
+          "player": "Kevin Coutinho"
+        },
+        {
+          "team": "Community Football Club India",
+          "player": "Nirvaan Bhatt"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Reliance Corporate Park, Ghansoli",
+      "status": "ft",
+      "kickoff": "2026-11-21T11:00:00+05:30",
+      "awayScore": 4,
+      "homeScore": 1
     },
     {
       "id": "aiff-75807",
@@ -3217,160 +3250,6 @@
       "homeScore": 0
     },
     {
-      "id": "aiff-75808",
-      "away": "MUM - Young Guns F.C.",
-      "home": "Community Football Club India",
-      "goals": [
-        {
-          "team": "MUM - Young Guns F.C.",
-          "player": "Kevin Coutinho"
-        },
-        {
-          "team": "MUM - Young Guns F.C.",
-          "player": "Kevin Coutinho"
-        },
-        {
-          "team": "MUM - Young Guns F.C.",
-          "player": "Prameet Prakash Irde"
-        },
-        {
-          "team": "MUM - Young Guns F.C.",
-          "player": "Kevin Coutinho"
-        },
-        {
-          "team": "Community Football Club India",
-          "player": "Nirvaan Bhatt"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "Reliance Corporate Park, Ghansoli",
-      "status": "ft",
-      "kickoff": "2026-11-21T11:00:00+05:30",
-      "awayScore": 4,
-      "homeScore": 1
-    },
-    {
-      "id": "aiff-76944",
-      "away": "HAL Sports Club",
-      "home": "South United FC",
-      "goals": [
-        {
-          "team": "South United FC",
-          "player": "Makakmayum Daniyal"
-        },
-        {
-          "team": "South United FC",
-          "player": "Makakmayum Daniyal"
-        },
-        {
-          "team": "HAL Sports Club",
-          "player": "Mohamed Rishan Rasheed"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "SUFC Ground",
-      "status": "ft",
-      "kickoff": "2026-11-23T08:00:00+05:30",
-      "awayScore": 1,
-      "homeScore": 3
-    },
-    {
-      "id": "aiff-77793",
-      "away": "United Sports Club",
-      "home": "Bidhannagar Municipal Sports Academy",
-      "goals": [
-        {
-          "team": "Bidhannagar Municipal Sports Academy",
-          "player": "Saidul Biswas"
-        },
-        {
-          "team": "United Sports Club",
-          "player": "Debasish Haldar"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "Bidhannagar MSA Ground",
-      "status": "ft",
-      "kickoff": "2026-11-23T10:30:00+05:30",
-      "awayScore": 2,
-      "homeScore": 1
-    },
-    {
-      "id": "aiff-77794",
-      "away": "Sp One Foundation",
-      "home": "Maden Football Academy",
-      "goals": [
-        {
-          "team": "Maden Football Academy",
-          "player": "Surya Sarkar"
-        },
-        {
-          "team": "Sp One Foundation",
-          "player": "Mohammed Rishal P"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "Bidhannagar MSA Ground",
-      "status": "ft",
-      "kickoff": "2026-11-23T14:30:00+05:30",
-      "awayScore": 1,
-      "homeScore": 1
-    },
-    {
-      "id": "aiff-76481",
-      "away": "Kerala United FC",
-      "home": "Kerala Blasters Football Club",
-      "goals": [
-        {
-          "team": "Kerala United FC",
-          "player": "Karthik  K"
-        },
-        {
-          "team": "Kerala Blasters Football Club",
-          "player": "Vaishak A"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "TMK Arena",
-      "status": "ft",
-      "kickoff": "2026-11-23T10:00:00+05:30",
-      "awayScore": 1,
-      "homeScore": 1
-    },
-    {
-      "id": "aiff-76482",
-      "away": "Altius International Football Academy - AIFA",
-      "home": "Luca Soccer Club",
-      "goals": [
-        {
-          "team": "Altius International Football Academy - AIFA",
-          "player": "Sayanth Tk"
-        },
-        {
-          "team": "Altius International Football Academy - AIFA",
-          "player": "Akashraj . R"
-        },
-        {
-          "team": "Luca Soccer Club",
-          "player": "Muhammed Sinan"
-        },
-        {
-          "team": "Luca Soccer Club",
-          "player": "Muhammed Sinan"
-        },
-        {
-          "team": "Luca Soccer Club",
-          "player": "Muhammed Ilham Mp"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "TMK Arena",
-      "status": "ft",
-      "kickoff": "2026-11-23T15:30:00+05:30",
-      "awayScore": 3,
-      "homeScore": 3
-    },
-    {
       "id": "aiff-76470",
       "away": "BBFS Garhwal Heroes Football Club",
       "home": "Namdhari Sports Academy",
@@ -3552,6 +3431,194 @@
       "kickoff": "2026-11-23T14:00:00+05:30",
       "awayScore": 4,
       "homeScore": 0
+    },
+    {
+      "id": "aiff-76944",
+      "away": "HAL Sports Club",
+      "home": "South United FC",
+      "goals": [
+        {
+          "team": "South United FC",
+          "player": "Makakmayum Daniyal"
+        },
+        {
+          "team": "South United FC",
+          "player": "Makakmayum Daniyal"
+        },
+        {
+          "team": "HAL Sports Club",
+          "player": "Mohamed Rishan Rasheed"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "SUFC Ground",
+      "status": "ft",
+      "kickoff": "2026-11-23T08:00:00+05:30",
+      "awayScore": 1,
+      "homeScore": 3
+    },
+    {
+      "id": "aiff-77793",
+      "away": "United Sports Club",
+      "home": "Bidhannagar Municipal Sports Academy",
+      "goals": [
+        {
+          "team": "Bidhannagar Municipal Sports Academy",
+          "player": "Saidul Biswas"
+        },
+        {
+          "team": "United Sports Club",
+          "player": "Debasish Haldar"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Bidhannagar MSA Ground",
+      "status": "ft",
+      "kickoff": "2026-11-23T10:30:00+05:30",
+      "awayScore": 2,
+      "homeScore": 1
+    },
+    {
+      "id": "aiff-77794",
+      "away": "Sp One Foundation",
+      "home": "Maden Football Academy",
+      "goals": [
+        {
+          "team": "Maden Football Academy",
+          "player": "Surya Sarkar"
+        },
+        {
+          "team": "Sp One Foundation",
+          "player": "Mohammed Rishal P"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Bidhannagar MSA Ground",
+      "status": "ft",
+      "kickoff": "2026-11-23T14:30:00+05:30",
+      "awayScore": 1,
+      "homeScore": 1
+    },
+    {
+      "id": "aiff-76481",
+      "away": "Kerala United FC",
+      "home": "Kerala Blasters Football Club",
+      "goals": [
+        {
+          "team": "Kerala United FC",
+          "player": "Karthik  K"
+        },
+        {
+          "team": "Kerala Blasters Football Club",
+          "player": "Vaishak A"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "TMK Arena",
+      "status": "ft",
+      "kickoff": "2026-11-23T10:00:00+05:30",
+      "awayScore": 1,
+      "homeScore": 1
+    },
+    {
+      "id": "aiff-76482",
+      "away": "Altius International Football Academy - AIFA",
+      "home": "Luca Soccer Club",
+      "goals": [
+        {
+          "team": "Altius International Football Academy - AIFA",
+          "player": "Sayanth Tk"
+        },
+        {
+          "team": "Altius International Football Academy - AIFA",
+          "player": "Akashraj . R"
+        },
+        {
+          "team": "Luca Soccer Club",
+          "player": "Muhammed Sinan"
+        },
+        {
+          "team": "Luca Soccer Club",
+          "player": "Muhammed Sinan"
+        },
+        {
+          "team": "Luca Soccer Club",
+          "player": "Muhammed Ilham Mp"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "TMK Arena",
+      "status": "ft",
+      "kickoff": "2026-11-23T15:30:00+05:30",
+      "awayScore": 3,
+      "homeScore": 3
+    },
+    {
+      "id": "aiff-76933",
+      "away": "Blg- The Diamond Rock F.C.",
+      "home": "Sports Odisha",
+      "goals": [
+        {
+          "team": "Sports Odisha",
+          "player": "Shankha Shekhar Hembram"
+        },
+        {
+          "team": "Blg- The Diamond Rock F.C.",
+          "player": "Narayan Mahato"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Bhubaneswar FA",
+      "status": "ft",
+      "kickoff": "2026-11-24T11:30:00+05:30",
+      "awayScore": 1,
+      "homeScore": 1
+    },
+    {
+      "id": "aiff-76934",
+      "away": "Sirukalathur Galatipet Football Club",
+      "home": "Vels Football Club",
+      "goals": [
+        {
+          "team": "Vels Football Club",
+          "player": "Amal Shinaj"
+        },
+        {
+          "team": "Vels Football Club",
+          "player": "J Thamizhk Kanal"
+        },
+        {
+          "team": "Vels Football Club",
+          "player": "Amal Shinaj"
+        },
+        {
+          "team": "Sirukalathur Galatipet Football Club",
+          "player": "Madhan Kumar J"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Bhubaneswar FA",
+      "status": "ft",
+      "kickoff": "2026-11-24T15:00:00+05:30",
+      "awayScore": 1,
+      "homeScore": 3
+    },
+    {
+      "id": "aiff-76508",
+      "away": "FC Goa",
+      "home": "Dempo Sports Club",
+      "goals": [
+        {
+          "team": "Dempo Sports Club",
+          "player": "Dalwin Coelho"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Dhuler Football Stadium",
+      "status": "ft",
+      "kickoff": "2026-11-24T08:30:00+05:30",
+      "awayScore": 0,
+      "homeScore": 1
     },
     {
       "id": "aiff-76932",
@@ -3756,71 +3823,41 @@
       "homeScore": 2
     },
     {
-      "id": "aiff-76933",
-      "away": "Blg- The Diamond Rock F.C.",
-      "home": "Sports Odisha",
-      "goals": [
-        {
-          "team": "Sports Odisha",
-          "player": "Shankha Shekhar Hembram"
-        },
-        {
-          "team": "Blg- The Diamond Rock F.C.",
-          "player": "Narayan Mahato"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "Bhubaneswar FA",
+      "id": "aiff-77797",
+      "kickoff": "2026-11-26T10:30:00+05:30",
+      "home": "Sp One Foundation",
+      "away": "Bidhannagar Municipal Sports Academy",
       "status": "ft",
-      "kickoff": "2026-11-24T11:30:00+05:30",
-      "awayScore": 1,
-      "homeScore": 1
-    },
-    {
-      "id": "aiff-76934",
-      "away": "Sirukalathur Galatipet Football Club",
-      "home": "Vels Football Club",
-      "goals": [
-        {
-          "team": "Vels Football Club",
-          "player": "Amal Shinaj"
-        },
-        {
-          "team": "Vels Football Club",
-          "player": "J Thamizhk Kanal"
-        },
-        {
-          "team": "Vels Football Club",
-          "player": "Amal Shinaj"
-        },
-        {
-          "team": "Sirukalathur Galatipet Football Club",
-          "player": "Madhan Kumar J"
-        }
-      ],
+      "venue": "Bidhannagar MSA Ground",
       "round": "Regional Qualifiers",
-      "venue": "Bhubaneswar FA",
-      "status": "ft",
-      "kickoff": "2026-11-24T15:00:00+05:30",
-      "awayScore": 1,
-      "homeScore": 3
-    },
-    {
-      "id": "aiff-76508",
-      "away": "FC Goa",
-      "home": "Dempo Sports Club",
-      "goals": [
-        {
-          "team": "Dempo Sports Club",
-          "player": "Dalwin Coelho"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "Dhuler Football Stadium",
-      "status": "ft",
-      "kickoff": "2026-11-24T08:30:00+05:30",
+      "homeScore": 0,
       "awayScore": 0,
-      "homeScore": 1
+      "goals": []
+    },
+    {
+      "id": "aiff-76485",
+      "away": "Luca Soccer Club",
+      "home": "Kerala Blasters Football Club",
+      "goals": [
+        {
+          "team": "Kerala Blasters Football Club",
+          "player": "Vaishak A"
+        },
+        {
+          "team": "Kerala Blasters Football Club",
+          "player": "Joel Lalramengmawia"
+        },
+        {
+          "team": "Kerala Blasters Football Club",
+          "player": "Vaishak A"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "TMK Arena",
+      "status": "ft",
+      "kickoff": "2026-11-26T15:30:00+05:30",
+      "awayScore": 0,
+      "homeScore": 4
     },
     {
       "id": "aiff-76947",
@@ -3939,39 +3976,6 @@
       "homeScore": 4
     },
     {
-      "id": "aiff-76484",
-      "away": "Altius International Football Academy - AIFA",
-      "home": "PFC Kerala",
-      "goals": [
-        {
-          "team": "PFC Kerala",
-          "player": "Shifan K M"
-        },
-        {
-          "team": "PFC Kerala",
-          "player": "Niranjan T S"
-        },
-        {
-          "team": "Altius International Football Academy - AIFA",
-          "player": "Sayanth Tk"
-        },
-        {
-          "team": "PFC Kerala",
-          "player": "Adwaith M A"
-        },
-        {
-          "team": "PFC Kerala",
-          "player": "Shifan K M"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "TMK Arena",
-      "status": "ft",
-      "kickoff": "2026-11-26T10:00:00+05:30",
-      "awayScore": 2,
-      "homeScore": 4
-    },
-    {
       "id": "aiff-76483",
       "away": "Sportto Soccer Club",
       "home": "Kerala United FC",
@@ -4007,6 +4011,39 @@
       "kickoff": "2026-11-26T19:30:00+05:30",
       "awayScore": 0,
       "homeScore": 6
+    },
+    {
+      "id": "aiff-76484",
+      "away": "Altius International Football Academy - AIFA",
+      "home": "PFC Kerala",
+      "goals": [
+        {
+          "team": "PFC Kerala",
+          "player": "Shifan K M"
+        },
+        {
+          "team": "PFC Kerala",
+          "player": "Niranjan T S"
+        },
+        {
+          "team": "Altius International Football Academy - AIFA",
+          "player": "Sayanth Tk"
+        },
+        {
+          "team": "PFC Kerala",
+          "player": "Adwaith M A"
+        },
+        {
+          "team": "PFC Kerala",
+          "player": "Shifan K M"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "TMK Arena",
+      "status": "ft",
+      "kickoff": "2026-11-26T10:00:00+05:30",
+      "awayScore": 2,
+      "homeScore": 4
     },
     {
       "id": "aiff-76948",
@@ -4105,41 +4142,63 @@
       "homeScore": 2
     },
     {
-      "id": "aiff-77797",
-      "kickoff": "2026-11-26T10:30:00+05:30",
-      "home": "Sp One Foundation",
-      "away": "Bidhannagar Municipal Sports Academy",
-      "status": "ft",
-      "venue": "Bidhannagar MSA Ground",
-      "round": "Regional Qualifiers",
-      "homeScore": 0,
-      "awayScore": 0,
-      "goals": []
-    },
-    {
-      "id": "aiff-76485",
-      "away": "Luca Soccer Club",
-      "home": "Kerala Blasters Football Club",
+      "id": "aiff-75814",
+      "away": "Mumbai City FC",
+      "home": "Reliance Foundation Young Champs",
       "goals": [
         {
-          "team": "Kerala Blasters Football Club",
-          "player": "Vaishak A"
+          "team": "Reliance Foundation Young Champs",
+          "player": "Faris A"
         },
         {
-          "team": "Kerala Blasters Football Club",
-          "player": "Joel Lalramengmawia"
+          "team": "Mumbai City FC",
+          "player": "Ryan Pereira"
         },
         {
-          "team": "Kerala Blasters Football Club",
-          "player": "Vaishak A"
+          "team": "Reliance Foundation Young Champs",
+          "player": "Arjun Devendra Singh"
         }
       ],
       "round": "Regional Qualifiers",
-      "venue": "TMK Arena",
+      "venue": "Reliance Corporate Park, Ghansoli",
       "status": "ft",
-      "kickoff": "2026-11-26T15:30:00+05:30",
+      "kickoff": "2026-11-27T11:00:00+05:30",
+      "awayScore": 1,
+      "homeScore": 2
+    },
+    {
+      "id": "aiff-76937",
+      "away": "Sports Odisha",
+      "home": "Football 4 Change Academy",
+      "goals": [
+        {
+          "team": "Sports Odisha",
+          "player": "Bhenketeswar Oram"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Bhubaneswar FA",
+      "status": "ft",
+      "kickoff": "2026-11-27T15:00:00+05:30",
+      "awayScore": 1,
+      "homeScore": 0
+    },
+    {
+      "id": "aiff-75813",
+      "away": "MUM - Young Guns F.C.",
+      "home": "Maharashtra Oranje FC",
+      "goals": [
+        {
+          "team": "Maharashtra Oranje FC",
+          "player": "Kshitij Maral"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Reliance Corporate Park, Ghansoli",
+      "status": "ft",
+      "kickoff": "2026-11-27T08:00:00+05:30",
       "awayScore": 0,
-      "homeScore": 4
+      "homeScore": 1
     },
     {
       "id": "aiff-76935",
@@ -4229,63 +4288,41 @@
       "homeScore": 1
     },
     {
-      "id": "aiff-75814",
-      "away": "Mumbai City FC",
-      "home": "Reliance Foundation Young Champs",
-      "goals": [
-        {
-          "team": "Reliance Foundation Young Champs",
-          "player": "Faris A"
-        },
-        {
-          "team": "Mumbai City FC",
-          "player": "Ryan Pereira"
-        },
-        {
-          "team": "Reliance Foundation Young Champs",
-          "player": "Arjun Devendra Singh"
-        }
-      ],
+      "id": "aiff-76486",
+      "away": "Kerala United FC",
+      "home": "Luca Soccer Club",
+      "goals": [],
       "round": "Regional Qualifiers",
-      "venue": "Reliance Corporate Park, Ghansoli",
+      "venue": "TMK Arena",
       "status": "ft",
-      "kickoff": "2026-11-27T11:00:00+05:30",
+      "kickoff": "2026-11-29T19:30:00+05:30",
       "awayScore": 1,
-      "homeScore": 2
-    },
-    {
-      "id": "aiff-76937",
-      "away": "Sports Odisha",
-      "home": "Football 4 Change Academy",
-      "goals": [
-        {
-          "team": "Sports Odisha",
-          "player": "Bhenketeswar Oram"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "Bhubaneswar FA",
-      "status": "ft",
-      "kickoff": "2026-11-27T15:00:00+05:30",
-      "awayScore": 1,
-      "homeScore": 0
-    },
-    {
-      "id": "aiff-75813",
-      "away": "MUM - Young Guns F.C.",
-      "home": "Maharashtra Oranje FC",
-      "goals": [
-        {
-          "team": "Maharashtra Oranje FC",
-          "player": "Kshitij Maral"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "Reliance Corporate Park, Ghansoli",
-      "status": "ft",
-      "kickoff": "2026-11-27T08:00:00+05:30",
-      "awayScore": 0,
       "homeScore": 1
+    },
+    {
+      "id": "aiff-77799",
+      "away": "Maden Football Academy",
+      "home": "Bidhannagar Municipal Sports Academy",
+      "goals": [
+        {
+          "team": "Bidhannagar Municipal Sports Academy",
+          "player": "Suraj Marjit"
+        },
+        {
+          "team": "Bidhannagar Municipal Sports Academy",
+          "player": "Suraj Marjit"
+        },
+        {
+          "team": "Bidhannagar Municipal Sports Academy",
+          "player": "Gourab Rajbanshi"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Bidhannagar MSA Ground",
+      "status": "ft",
+      "kickoff": "2026-11-29T10:30:00+05:30",
+      "awayScore": 0,
+      "homeScore": 3
     },
     {
       "id": "aiff-77801",
@@ -4380,41 +4417,21 @@
       "homeScore": 0
     },
     {
-      "id": "aiff-76486",
-      "away": "Kerala United FC",
-      "home": "Luca Soccer Club",
-      "goals": [],
-      "round": "Regional Qualifiers",
-      "venue": "TMK Arena",
-      "status": "ft",
-      "kickoff": "2026-11-29T19:30:00+05:30",
-      "awayScore": 1,
-      "homeScore": 1
-    },
-    {
-      "id": "aiff-77799",
-      "away": "Maden Football Academy",
-      "home": "Bidhannagar Municipal Sports Academy",
+      "id": "aiff-76952",
+      "away": "Bengaluru Football Club",
+      "home": "Sreenidhi Sports Academy",
       "goals": [
         {
-          "team": "Bidhannagar Municipal Sports Academy",
-          "player": "Suraj Marjit"
-        },
-        {
-          "team": "Bidhannagar Municipal Sports Academy",
-          "player": "Suraj Marjit"
-        },
-        {
-          "team": "Bidhannagar Municipal Sports Academy",
-          "player": "Gourab Rajbanshi"
+          "team": "Bengaluru Football Club",
+          "player": "Hrishikesh Charan Manavathi"
         }
       ],
       "round": "Regional Qualifiers",
-      "venue": "Bidhannagar MSA Ground",
+      "venue": "SUFC Ground",
       "status": "ft",
-      "kickoff": "2026-11-29T10:30:00+05:30",
-      "awayScore": 0,
-      "homeScore": 3
+      "kickoff": "2026-11-30T14:00:00+05:30",
+      "awayScore": 1,
+      "homeScore": 0
     },
     {
       "id": "aiff-76951",
@@ -4571,23 +4588,6 @@
       "homeScore": 0
     },
     {
-      "id": "aiff-76952",
-      "away": "Bengaluru Football Club",
-      "home": "Sreenidhi Sports Academy",
-      "goals": [
-        {
-          "team": "Bengaluru Football Club",
-          "player": "Hrishikesh Charan Manavathi"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "SUFC Ground",
-      "status": "ft",
-      "kickoff": "2026-11-30T14:00:00+05:30",
-      "awayScore": 1,
-      "homeScore": 0
-    },
-    {
       "id": "aiff-78475",
       "away": "Maharashtra Oranje FC",
       "home": "Mumbai City FC",
@@ -4610,6 +4610,31 @@
       "status": "ft",
       "kickoff": "2026-12-01T08:00:00+05:30",
       "awayScore": 0,
+      "homeScore": 3
+    },
+    {
+      "id": "aiff-77802",
+      "away": "Sp One Foundation",
+      "home": "United Sports Club",
+      "goals": [
+        {
+          "team": "United Sports Club",
+          "player": "Debasish Haldar"
+        },
+        {
+          "team": "United Sports Club",
+          "player": "Roushan Kumar"
+        },
+        {
+          "team": "Sp One Foundation",
+          "player": "Arit Dutta"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Bidhannagar MSA Ground",
+      "status": "ft",
+      "kickoff": "2026-12-02T10:30:00+05:30",
+      "awayScore": 2,
       "homeScore": 3
     },
     {
@@ -4647,29 +4672,21 @@
       "homeScore": 1
     },
     {
-      "id": "aiff-77802",
-      "away": "Sp One Foundation",
-      "home": "United Sports Club",
+      "id": "aiff-76953",
+      "away": "South United FC",
+      "home": "Sreenidhi Sports Academy",
       "goals": [
         {
-          "team": "United Sports Club",
-          "player": "Debasish Haldar"
-        },
-        {
-          "team": "United Sports Club",
-          "player": "Roushan Kumar"
-        },
-        {
-          "team": "Sp One Foundation",
-          "player": "Arit Dutta"
+          "team": "Sreenidhi Sports Academy",
+          "player": "Jaydev Sharma"
         }
       ],
       "round": "Regional Qualifiers",
-      "venue": "Bidhannagar MSA Ground",
+      "venue": "SUFC Ground",
       "status": "ft",
-      "kickoff": "2026-12-02T10:30:00+05:30",
-      "awayScore": 2,
-      "homeScore": 3
+      "kickoff": "2026-12-03T08:00:00+05:30",
+      "awayScore": 0,
+      "homeScore": 1
     },
     {
       "id": "aiff-76955",
@@ -4732,23 +4749,6 @@
       "kickoff": "2026-12-03T11:00:00+05:30",
       "awayScore": 1,
       "homeScore": 4
-    },
-    {
-      "id": "aiff-76953",
-      "away": "South United FC",
-      "home": "Sreenidhi Sports Academy",
-      "goals": [
-        {
-          "team": "Sreenidhi Sports Academy",
-          "player": "Jaydev Sharma"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "SUFC Ground",
-      "status": "ft",
-      "kickoff": "2026-12-03T08:00:00+05:30",
-      "awayScore": 0,
-      "homeScore": 1
     },
     {
       "id": "aiff-78605",
@@ -4893,6 +4893,35 @@
       "homeScore": 3
     },
     {
+      "id": "aiff-78782",
+      "away": "FC Goa",
+      "home": "Reliance Foundation Young Champs",
+      "goals": [
+        {
+          "team": "Reliance Foundation Young Champs",
+          "player": "Skhemborlang Nongkynrih"
+        },
+        {
+          "team": "FC Goa",
+          "player": "Shawn Franxer Fernandes"
+        },
+        {
+          "team": "Reliance Foundation Young Champs",
+          "player": "Vanlalthazuala ."
+        },
+        {
+          "team": "Reliance Foundation Young Champs",
+          "player": "Pritom Brahma"
+        }
+      ],
+      "round": "Zonal Group Stage",
+      "venue": "Sesa Football Academy, Thivim",
+      "status": "ft",
+      "kickoff": "2026-12-10T08:30:00+05:30",
+      "awayScore": 1,
+      "homeScore": 3
+    },
+    {
       "id": "aiff-78784",
       "away": "SESA Football Academy",
       "home": "Mumbai City FC",
@@ -4967,35 +4996,6 @@
       "homeScore": 0
     },
     {
-      "id": "aiff-78782",
-      "away": "FC Goa",
-      "home": "Reliance Foundation Young Champs",
-      "goals": [
-        {
-          "team": "Reliance Foundation Young Champs",
-          "player": "Skhemborlang Nongkynrih"
-        },
-        {
-          "team": "FC Goa",
-          "player": "Shawn Franxer Fernandes"
-        },
-        {
-          "team": "Reliance Foundation Young Champs",
-          "player": "Vanlalthazuala ."
-        },
-        {
-          "team": "Reliance Foundation Young Champs",
-          "player": "Pritom Brahma"
-        }
-      ],
-      "round": "Zonal Group Stage",
-      "venue": "Sesa Football Academy, Thivim",
-      "status": "ft",
-      "kickoff": "2026-12-10T08:30:00+05:30",
-      "awayScore": 1,
-      "homeScore": 3
-    },
-    {
       "id": "aiff-78792",
       "kickoff": "2026-12-11T13:30:00+05:30",
       "home": "Shillong Lajong FC",
@@ -5046,6 +5046,15 @@
       ]
     },
     {
+      "id": "aiff-78787",
+      "kickoff": "2026-12-13T15:45:00+05:30",
+      "home": "Mumbai City FC",
+      "away": "Dempo Sports Club",
+      "status": "scheduled",
+      "venue": "Sesa Football Academy, Thivim",
+      "round": "Zonal Group Stage"
+    },
+    {
       "id": "aiff-78785",
       "kickoff": "2026-12-13T08:30:00+05:30",
       "home": "Reliance Foundation Young Champs",
@@ -5061,15 +5070,6 @@
       "away": "FC Goa",
       "status": "scheduled",
       "venue": "Vagator Parish Football Ground",
-      "round": "Zonal Group Stage"
-    },
-    {
-      "id": "aiff-78787",
-      "kickoff": "2026-12-13T15:45:00+05:30",
-      "home": "Mumbai City FC",
-      "away": "Dempo Sports Club",
-      "status": "scheduled",
-      "venue": "Sesa Football Academy, Thivim",
       "round": "Zonal Group Stage"
     },
     {
@@ -5100,15 +5100,6 @@
       "round": "Zonal Group Stage"
     },
     {
-      "id": "aiff-78808",
-      "kickoff": "2026-12-15T15:30:00+05:30",
-      "home": "Bengaluru Football Club",
-      "away": "Kerala United FC",
-      "status": "scheduled",
-      "venue": "TMK Arena, Vadakkencherry",
-      "round": "Zonal Group Stage"
-    },
-    {
       "id": "aiff-78807",
       "kickoff": "2026-12-15T10:00:00+05:30",
       "home": "PFC Kerala",
@@ -5127,12 +5118,12 @@
       "round": "Zonal Group Stage"
     },
     {
-      "id": "aiff-78789",
-      "kickoff": "2026-12-16T15:45:00+05:30",
-      "home": "Maharashtra Oranje FC",
-      "away": "SESA Football Academy",
+      "id": "aiff-78808",
+      "kickoff": "2026-12-15T15:30:00+05:30",
+      "home": "Bengaluru Football Club",
+      "away": "Kerala United FC",
       "status": "scheduled",
-      "venue": "Vagator Parish Football Ground",
+      "venue": "TMK Arena, Vadakkencherry",
       "round": "Zonal Group Stage"
     },
     {
@@ -5154,6 +5145,24 @@
       "round": "Zonal Group Stage"
     },
     {
+      "id": "aiff-78789",
+      "kickoff": "2026-12-16T15:45:00+05:30",
+      "home": "Maharashtra Oranje FC",
+      "away": "SESA Football Academy",
+      "status": "scheduled",
+      "venue": "Vagator Parish Football Ground",
+      "round": "Zonal Group Stage"
+    },
+    {
+      "id": "aiff-78797",
+      "kickoff": "2026-12-17T10:30:00+05:30",
+      "home": "Classic Football Academy",
+      "away": "Asufii Fa",
+      "status": "scheduled",
+      "venue": "MFA Ground",
+      "round": "Zonal Group Stage"
+    },
+    {
       "id": "aiff-78798",
       "kickoff": "2026-12-17T14:00:00+05:30",
       "home": "Shillong Lajong FC",
@@ -5167,15 +5176,6 @@
       "kickoff": "2026-12-17T19:00:00+05:30",
       "home": "Rangdajied United Football Club",
       "away": "BBFS Garhwal Heroes Football Club",
-      "status": "scheduled",
-      "venue": "MFA Ground",
-      "round": "Zonal Group Stage"
-    },
-    {
-      "id": "aiff-78797",
-      "kickoff": "2026-12-17T10:30:00+05:30",
-      "home": "Classic Football Academy",
-      "away": "Asufii Fa",
       "status": "scheduled",
       "venue": "MFA Ground",
       "round": "Zonal Group Stage"
@@ -5262,6 +5262,15 @@
       "round": "Zonal Group Stage"
     },
     {
+      "id": "aiff-78817",
+      "kickoff": "2026-12-23T15:30:00+05:30",
+      "home": "Kerala United FC",
+      "away": "Sreenidhi Sports Academy",
+      "status": "scheduled",
+      "venue": "TMK Arena, Vadakkencherry",
+      "round": "Zonal Group Stage"
+    },
+    {
       "id": "aiff-78803",
       "kickoff": "2026-12-23T10:30:00+05:30",
       "home": "Classic Football Academy",
@@ -5307,15 +5316,6 @@
       "round": "Zonal Group Stage"
     },
     {
-      "id": "aiff-78817",
-      "kickoff": "2026-12-23T15:30:00+05:30",
-      "home": "Kerala United FC",
-      "away": "Sreenidhi Sports Academy",
-      "status": "scheduled",
-      "venue": "TMK Arena, Vadakkencherry",
-      "round": "Zonal Group Stage"
-    },
-    {
       "id": "aiff-79226",
       "kickoff": "2026-12-27T15:30:00+05:30",
       "home": "Bengaluru Football Club",
@@ -5343,15 +5343,6 @@
       "round": "Zonal Group Stage"
     },
     {
-      "id": "aiff-79228",
-      "kickoff": "2026-12-28T14:00:00+05:30",
-      "home": "Sports Odisha",
-      "away": "Blg- The Diamond Rock F.C.",
-      "status": "scheduled",
-      "venue": "Bidhannagar MSA Ground",
-      "round": "Zonal Group Stage"
-    },
-    {
       "id": "aiff-79229",
       "kickoff": "2026-12-28T14:00:00+05:30",
       "home": "Adamas United Sports Academy",
@@ -5370,12 +5361,30 @@
       "round": "Zonal Group Stage"
     },
     {
+      "id": "aiff-79228",
+      "kickoff": "2026-12-28T14:00:00+05:30",
+      "home": "Sports Odisha",
+      "away": "Blg- The Diamond Rock F.C.",
+      "status": "scheduled",
+      "venue": "Bidhannagar MSA Ground",
+      "round": "Zonal Group Stage"
+    },
+    {
       "id": "aiff-78805",
       "kickoff": "2026-12-30T12:00:00+05:30",
       "home": "BBFS Garhwal Heroes Football Club",
       "away": "Sudeva Delhi FC",
       "status": "scheduled",
       "venue": "Frontier FC Ground",
+      "round": "Zonal Group Stage"
+    },
+    {
+      "id": "aiff-79230",
+      "kickoff": "2026-12-31T10:00:00+05:30",
+      "home": "Bidhannagar Municipal Sports Academy",
+      "away": "Punjab FC",
+      "status": "scheduled",
+      "venue": "Bidhannagar MSA Ground",
       "round": "Zonal Group Stage"
     },
     {
@@ -5394,15 +5403,6 @@
       "away": "Blg- The Diamond Rock F.C.",
       "status": "scheduled",
       "venue": "Barrackpore Stadium",
-      "round": "Zonal Group Stage"
-    },
-    {
-      "id": "aiff-79230",
-      "kickoff": "2026-12-31T10:00:00+05:30",
-      "home": "Bidhannagar Municipal Sports Academy",
-      "away": "Punjab FC",
-      "status": "scheduled",
-      "venue": "Bidhannagar MSA Ground",
       "round": "Zonal Group Stage"
     },
     {
@@ -5433,6 +5433,15 @@
       "round": "Zonal Group Stage"
     },
     {
+      "id": "aiff-79236",
+      "kickoff": "2027-01-06T10:00:00+05:30",
+      "home": "Adamas United Sports Academy",
+      "away": "United Sports Club",
+      "status": "scheduled",
+      "venue": "Barrackpore Stadium",
+      "round": "Zonal Group Stage"
+    },
+    {
       "id": "aiff-79237",
       "kickoff": "2027-01-06T10:00:00+05:30",
       "home": "Bidhannagar Municipal Sports Academy",
@@ -5451,24 +5460,6 @@
       "round": "Zonal Group Stage"
     },
     {
-      "id": "aiff-79236",
-      "kickoff": "2027-01-06T10:00:00+05:30",
-      "home": "Adamas United Sports Academy",
-      "away": "United Sports Club",
-      "status": "scheduled",
-      "venue": "Barrackpore Stadium",
-      "round": "Zonal Group Stage"
-    },
-    {
-      "id": "aiff-79239",
-      "kickoff": "2027-01-09T10:00:00+05:30",
-      "home": "Bidhannagar Municipal Sports Academy",
-      "away": "Blg- The Diamond Rock F.C.",
-      "status": "scheduled",
-      "venue": "Barrackpore Stadium",
-      "round": "Zonal Group Stage"
-    },
-    {
       "id": "aiff-79240",
       "kickoff": "2027-01-09T10:00:00+05:30",
       "home": "United Sports Club",
@@ -5484,6 +5475,15 @@
       "away": "Punjab FC",
       "status": "scheduled",
       "venue": "Bidhannagar MSA Ground",
+      "round": "Zonal Group Stage"
+    },
+    {
+      "id": "aiff-79239",
+      "kickoff": "2027-01-09T10:00:00+05:30",
+      "home": "Bidhannagar Municipal Sports Academy",
+      "away": "Blg- The Diamond Rock F.C.",
+      "status": "scheduled",
+      "venue": "Barrackpore Stadium",
       "round": "Zonal Group Stage"
     }
   ],
@@ -5684,6 +5684,11 @@
       "goals": 3
     },
     {
+      "team": "BBFS Garhwal Heroes Football Club",
+      "player": "Phermanbha Lyngdoh",
+      "goals": 3
+    },
+    {
       "team": "Punjab FC",
       "player": "Suraj Murmu",
       "goals": 3
@@ -5691,16 +5696,6 @@
     {
       "team": "Punjab FC",
       "player": "Benjamin Lallawmawma",
-      "goals": 3
-    },
-    {
-      "team": "BBFS Garhwal Heroes Football Club",
-      "player": "Phermanbha Lyngdoh",
-      "goals": 3
-    },
-    {
-      "team": "Punjab FC",
-      "player": "James Kumar",
       "goals": 3
     },
     {
@@ -5714,6 +5709,11 @@
       "goals": 3
     },
     {
+      "team": "Punjab FC",
+      "player": "James Kumar",
+      "goals": 3
+    },
+    {
       "team": "Luca Soccer Club",
       "player": "Nibrash Rahman Pk",
       "goals": 3
@@ -5721,16 +5721,6 @@
     {
       "team": "Sporting Clube de Goa",
       "player": "Anish Kholkar",
-      "goals": 3
-    },
-    {
-      "team": "Kerala United FC",
-      "player": "Karthik  K",
-      "goals": 3
-    },
-    {
-      "team": "Kerala Blasters Football Club",
-      "player": "Vaishak A",
       "goals": 3
     },
     {
@@ -5751,6 +5741,16 @@
     {
       "team": "Bengaluru Football Club",
       "player": "Hrishikesh Charan Manavathi",
+      "goals": 3
+    },
+    {
+      "team": "Kerala United FC",
+      "player": "Karthik  K",
+      "goals": 3
+    },
+    {
+      "team": "Kerala Blasters Football Club",
+      "player": "Vaishak A",
       "goals": 3
     },
     {
@@ -5784,18 +5784,13 @@
       "goals": 2
     },
     {
-      "team": "North East United FC",
-      "player": "Gunleiba Wangkheirakpam",
-      "goals": 2
-    },
-    {
       "team": "Rangdajied United Football Club",
       "player": "Menangpyndap Khongjee",
       "goals": 2
     },
     {
-      "team": "Regular Football Coaching Center",
-      "player": "R.k. Mangalsana Singh",
+      "team": "North East United FC",
+      "player": "Gunleiba Wangkheirakpam",
       "goals": 2
     },
     {
@@ -5814,6 +5809,11 @@
       "goals": 2
     },
     {
+      "team": "Regular Football Coaching Center",
+      "player": "R.k. Mangalsana Singh",
+      "goals": 2
+    },
+    {
       "team": "Rangdajied United Football Club",
       "player": "Pasborlang Khonglikong",
       "goals": 2
@@ -5829,6 +5829,11 @@
       "goals": 2
     },
     {
+      "team": "Mawlai Sport Club",
+      "player": "Lovingstar Suting",
+      "goals": 2
+    },
+    {
       "team": "Langsning FC",
       "player": "Bankitlyngkor Diengdoh",
       "goals": 2
@@ -5836,11 +5841,6 @@
     {
       "team": "North East United FC",
       "player": "Tanbir Dey",
-      "goals": 2
-    },
-    {
-      "team": "Mawlai Sport Club",
-      "player": "Lovingstar Suting",
       "goals": 2
     },
     {
@@ -5874,6 +5874,11 @@
       "goals": 2
     },
     {
+      "team": "BBFS Garhwal Heroes Football Club",
+      "player": "Iminstar Mawlong",
+      "goals": 2
+    },
+    {
       "team": "Punjab FC",
       "player": "Muhammed Shahil C K",
       "goals": 2
@@ -5884,11 +5889,6 @@
       "goals": 2
     },
     {
-      "team": "BBFS Garhwal Heroes Football Club",
-      "player": "Iminstar Mawlong",
-      "goals": 2
-    },
-    {
       "team": "Kerala Blasters Football Club",
       "player": "Aviraj Singh Kapur",
       "goals": 2
@@ -5896,11 +5896,6 @@
     {
       "team": "Kerala Blasters Football Club",
       "player": "Kishor Tiwari",
-      "goals": 2
-    },
-    {
-      "team": "Blg- The Diamond Rock F.C.",
-      "player": "Sumo Murmu",
       "goals": 2
     },
     {
@@ -5934,8 +5929,8 @@
       "goals": 2
     },
     {
-      "team": "Rajasthan United Football Club",
-      "player": "Kamrul Hoda",
+      "team": "Blg- The Diamond Rock F.C.",
+      "player": "Sumo Murmu",
       "goals": 2
     },
     {
@@ -5951,6 +5946,11 @@
     {
       "team": "Namdhari Sports Academy",
       "player": "Aatma Singh",
+      "goals": 2
+    },
+    {
+      "team": "Rajasthan United Football Club",
+      "player": "Kamrul Hoda",
       "goals": 2
     },
     {
@@ -5979,6 +5979,21 @@
       "goals": 2
     },
     {
+      "team": "Sudeva Delhi FC",
+      "player": "Mahmad  Sami",
+      "goals": 2
+    },
+    {
+      "team": "PFC Kerala",
+      "player": "Adwaith M A",
+      "goals": 2
+    },
+    {
+      "team": "PFC Kerala",
+      "player": "Niranjan T S",
+      "goals": 2
+    },
+    {
       "team": "United Sports Club",
       "player": "Debasish Haldar",
       "goals": 2
@@ -5994,18 +6009,18 @@
       "goals": 2
     },
     {
-      "team": "Sudeva Delhi FC",
-      "player": "Mahmad  Sami",
+      "team": "Sports Odisha",
+      "player": "Shankha Shekhar Hembram",
       "goals": 2
     },
     {
-      "team": "PFC Kerala",
-      "player": "Adwaith M A",
+      "team": "Blg- The Diamond Rock F.C.",
+      "player": "Narayan Mahato",
       "goals": 2
     },
     {
-      "team": "PFC Kerala",
-      "player": "Niranjan T S",
+      "team": "Vels Football Club",
+      "player": "Amal Shinaj",
       "goals": 2
     },
     {
@@ -6029,21 +6044,6 @@
       "goals": 2
     },
     {
-      "team": "Sports Odisha",
-      "player": "Shankha Shekhar Hembram",
-      "goals": 2
-    },
-    {
-      "team": "Blg- The Diamond Rock F.C.",
-      "player": "Narayan Mahato",
-      "goals": 2
-    },
-    {
-      "team": "Vels Football Club",
-      "player": "Amal Shinaj",
-      "goals": 2
-    },
-    {
       "team": "FC Madras",
       "player": "Thangjam Digbijoy Singh",
       "goals": 2
@@ -6054,13 +6054,13 @@
       "goals": 2
     },
     {
-      "team": "Sirukalathur Galatipet Football Club",
-      "player": "Edison K",
+      "team": "Sports Odisha",
+      "player": "Bhenketeswar Oram",
       "goals": 2
     },
     {
-      "team": "Sports Odisha",
-      "player": "Bhenketeswar Oram",
+      "team": "Sirukalathur Galatipet Football Club",
+      "player": "Edison K",
       "goals": 2
     },
     {
@@ -6104,6 +6104,11 @@
       "goals": 1
     },
     {
+      "team": "Rangdajied United Football Club",
+      "player": "Bantiplang Khongnoh",
+      "goals": 1
+    },
+    {
       "team": "North East United FC",
       "player": "Korimayum Soyet",
       "goals": 1
@@ -6114,8 +6119,13 @@
       "goals": 1
     },
     {
-      "team": "Rangdajied United Football Club",
-      "player": "Bantiplang Khongnoh",
+      "team": "Sai-Rc",
+      "player": "Md Sajad",
+      "goals": 1
+    },
+    {
+      "team": "Imphal Youth Football Club",
+      "player": "Taj Khan",
       "goals": 1
     },
     {
@@ -6131,16 +6141,6 @@
     {
       "team": "Shillong Lajong FC",
       "player": "Riborlang Lyngdoh Lyngkhoi",
-      "goals": 1
-    },
-    {
-      "team": "Sai-Rc",
-      "player": "Md Sajad",
-      "goals": 1
-    },
-    {
-      "team": "Imphal Youth Football Club",
-      "player": "Taj Khan",
       "goals": 1
     },
     {
@@ -6219,6 +6219,21 @@
       "goals": 1
     },
     {
+      "team": "Sporting Clube de Goa",
+      "player": "Prince  Figueiredo",
+      "goals": 1
+    },
+    {
+      "team": "Langsning FC",
+      "player": "Banjiedlang Khongsit",
+      "goals": 1
+    },
+    {
+      "team": "Pay For Right Youth And Cultural Club Shillong",
+      "player": "Rishan Muktieh",
+      "goals": 1
+    },
+    {
       "team": "FC Goa",
       "player": "Tanish Simoes",
       "goals": 1
@@ -6249,18 +6264,13 @@
       "goals": 1
     },
     {
-      "team": "Sporting Clube de Goa",
-      "player": "Prince  Figueiredo",
+      "team": "Classic Football Academy",
+      "player": "Maisongthonbou Thiumai",
       "goals": 1
     },
     {
-      "team": "Langsning FC",
-      "player": "Banjiedlang Khongsit",
-      "goals": 1
-    },
-    {
-      "team": "Pay For Right Youth And Cultural Club Shillong",
-      "player": "Rishan Muktieh",
+      "team": "Classic Football Academy",
+      "player": "Chingangbam Reevaldo Singh",
       "goals": 1
     },
     {
@@ -6289,16 +6299,6 @@
       "goals": 1
     },
     {
-      "team": "Classic Football Academy",
-      "player": "Maisongthonbou Thiumai",
-      "goals": 1
-    },
-    {
-      "team": "Classic Football Academy",
-      "player": "Chingangbam Reevaldo Singh",
-      "goals": 1
-    },
-    {
       "team": "Dempo Sports Club",
       "player": "Favio Martins",
       "goals": 1
@@ -6311,6 +6311,21 @@
     {
       "team": "Sporting Clube de Goa",
       "player": "Samuel Francis Colaco",
+      "goals": 1
+    },
+    {
+      "team": "BBFS Garhwal Heroes Football Club",
+      "player": "Hemgoulal Lupho",
+      "goals": 1
+    },
+    {
+      "team": "BBFS Garhwal Heroes Football Club",
+      "player": "Wankmen Lyngdoh",
+      "goals": 1
+    },
+    {
+      "team": "BBFS Garhwal Heroes Football Club",
+      "player": "Gaurav Singh Bohara",
       "goals": 1
     },
     {
@@ -6346,51 +6361,6 @@
     {
       "team": "Shillong Lajong FC",
       "player": "Freddy Banteilang Jyrwa",
-      "goals": 1
-    },
-    {
-      "team": "BBFS Garhwal Heroes Football Club",
-      "player": "Hemgoulal Lupho",
-      "goals": 1
-    },
-    {
-      "team": "BBFS Garhwal Heroes Football Club",
-      "player": "Wankmen Lyngdoh",
-      "goals": 1
-    },
-    {
-      "team": "BBFS Garhwal Heroes Football Club",
-      "player": "Gaurav Singh Bohara",
-      "goals": 1
-    },
-    {
-      "team": "Regular Football Coaching Center",
-      "player": "Laishram Phalguni Singh",
-      "goals": 1
-    },
-    {
-      "team": "Regular Football Coaching Center",
-      "player": "Yumnam Abungo Meitei",
-      "goals": 1
-    },
-    {
-      "team": "Kshetri Iril Mapal Youth Club",
-      "player": "Md Gurfan",
-      "goals": 1
-    },
-    {
-      "team": "Kshetri Iril Mapal Youth Club",
-      "player": "Mutum Samson Singh",
-      "goals": 1
-    },
-    {
-      "team": "Kerala Blasters Football Club",
-      "player": "Ngamgouhou Mate",
-      "goals": 1
-    },
-    {
-      "team": "Classic Football Academy",
-      "player": "Benson Konthoujam",
       "goals": 1
     },
     {
@@ -6439,18 +6409,33 @@
       "goals": 1
     },
     {
-      "team": "Sports Odisha",
-      "player": "Ronik Majhi",
+      "team": "Regular Football Coaching Center",
+      "player": "Laishram Phalguni Singh",
       "goals": 1
     },
     {
-      "team": "Football 4 Change Academy",
-      "player": "Kamgoumin",
+      "team": "Regular Football Coaching Center",
+      "player": "Yumnam Abungo Meitei",
       "goals": 1
     },
     {
-      "team": "Blg- The Diamond Rock F.C.",
-      "player": "Animesh Roy",
+      "team": "Kshetri Iril Mapal Youth Club",
+      "player": "Md Gurfan",
+      "goals": 1
+    },
+    {
+      "team": "Kshetri Iril Mapal Youth Club",
+      "player": "Mutum Samson Singh",
+      "goals": 1
+    },
+    {
+      "team": "Kerala Blasters Football Club",
+      "player": "Ngamgouhou Mate",
+      "goals": 1
+    },
+    {
+      "team": "Classic Football Academy",
+      "player": "Benson Konthoujam",
       "goals": 1
     },
     {
@@ -6484,23 +6469,18 @@
       "goals": 1
     },
     {
-      "team": "BBFS Garhwal Heroes Football Club",
-      "player": "Siddharth Khichi",
+      "team": "Sports Odisha",
+      "player": "Ronik Majhi",
       "goals": 1
     },
     {
-      "team": "Sreenidhi Sports Academy",
-      "player": "Jay Paominlal Singson",
+      "team": "Football 4 Change Academy",
+      "player": "Kamgoumin",
       "goals": 1
     },
     {
-      "team": "HAL Sports Club",
-      "player": "Johnstar M Marak",
-      "goals": 1
-    },
-    {
-      "team": "Punjab FC",
-      "player": "Aniket Yadav",
+      "team": "Blg- The Diamond Rock F.C.",
+      "player": "Animesh Roy",
       "goals": 1
     },
     {
@@ -6534,13 +6514,23 @@
       "goals": 1
     },
     {
-      "team": "Kerala Blasters Football Club",
-      "player": "Yumkhaibam Indranath Singh",
+      "team": "BBFS Garhwal Heroes Football Club",
+      "player": "Siddharth Khichi",
       "goals": 1
     },
     {
-      "team": "Kerala Blasters Football Club",
-      "player": "Heeranganba Seram",
+      "team": "Sreenidhi Sports Academy",
+      "player": "Jay Paominlal Singson",
+      "goals": 1
+    },
+    {
+      "team": "HAL Sports Club",
+      "player": "Johnstar M Marak",
+      "goals": 1
+    },
+    {
+      "team": "Punjab FC",
+      "player": "Aniket Yadav",
       "goals": 1
     },
     {
@@ -6566,6 +6556,21 @@
     {
       "team": "Luca Soccer Club",
       "player": "Adwaith M",
+      "goals": 1
+    },
+    {
+      "team": "Kerala Blasters Football Club",
+      "player": "Yumkhaibam Indranath Singh",
+      "goals": 1
+    },
+    {
+      "team": "Kerala Blasters Football Club",
+      "player": "Heeranganba Seram",
+      "goals": 1
+    },
+    {
+      "team": "MUM - Young Guns F.C.",
+      "player": "Prameet Prakash Irde",
       "goals": 1
     },
     {
@@ -6596,41 +6601,6 @@
     {
       "team": "Sporting Clube de Goa",
       "player": "Joshua Anthony Leitao",
-      "goals": 1
-    },
-    {
-      "team": "MUM - Young Guns F.C.",
-      "player": "Prameet Prakash Irde",
-      "goals": 1
-    },
-    {
-      "team": "HAL Sports Club",
-      "player": "Mohamed Rishan Rasheed",
-      "goals": 1
-    },
-    {
-      "team": "Bidhannagar Municipal Sports Academy",
-      "player": "Saidul Biswas",
-      "goals": 1
-    },
-    {
-      "team": "Maden Football Academy",
-      "player": "Surya Sarkar",
-      "goals": 1
-    },
-    {
-      "team": "Sp One Foundation",
-      "player": "Mohammed Rishal P",
-      "goals": 1
-    },
-    {
-      "team": "Altius International Football Academy - AIFA",
-      "player": "Akashraj . R",
-      "goals": 1
-    },
-    {
-      "team": "Luca Soccer Club",
-      "player": "Muhammed Ilham Mp",
       "goals": 1
     },
     {
@@ -6671,6 +6641,41 @@
     {
       "team": "Bengaluru Football Club",
       "player": "Lalrinfela Ralte",
+      "goals": 1
+    },
+    {
+      "team": "HAL Sports Club",
+      "player": "Mohamed Rishan Rasheed",
+      "goals": 1
+    },
+    {
+      "team": "Bidhannagar Municipal Sports Academy",
+      "player": "Saidul Biswas",
+      "goals": 1
+    },
+    {
+      "team": "Maden Football Academy",
+      "player": "Surya Sarkar",
+      "goals": 1
+    },
+    {
+      "team": "Sp One Foundation",
+      "player": "Mohammed Rishal P",
+      "goals": 1
+    },
+    {
+      "team": "Altius International Football Academy - AIFA",
+      "player": "Akashraj . R",
+      "goals": 1
+    },
+    {
+      "team": "Luca Soccer Club",
+      "player": "Muhammed Ilham Mp",
+      "goals": 1
+    },
+    {
+      "team": "Vels Football Club",
+      "player": "J Thamizhk Kanal",
       "goals": 1
     },
     {
@@ -6731,11 +6736,6 @@
     {
       "team": "Maharashtra Oranje FC",
       "player": "Tanvir Shaikh",
-      "goals": 1
-    },
-    {
-      "team": "Vels Football Club",
-      "player": "J Thamizhk Kanal",
       "goals": 1
     },
     {
@@ -6819,6 +6819,11 @@
       "goals": 1
     },
     {
+      "team": "Reliance Foundation Young Champs",
+      "player": "Faris A",
+      "goals": 1
+    },
+    {
       "team": "Mumbai Ultras FC",
       "player": "Reiden Braganza",
       "goals": 1
@@ -6836,11 +6841,6 @@
     {
       "team": "Mumbai Ultras FC",
       "player": "Om Wadekar",
-      "goals": 1
-    },
-    {
-      "team": "Reliance Foundation Young Champs",
-      "player": "Faris A",
       "goals": 1
     },
     {
@@ -6889,11 +6889,6 @@
       "goals": 1
     },
     {
-      "team": "Peerless Sports Club",
-      "player": "Sk Anamul  Haque",
-      "goals": 1
-    },
-    {
       "team": "United Sports Club",
       "player": "Roushan Kumar",
       "goals": 1
@@ -6901,6 +6896,16 @@
     {
       "team": "Sp One Foundation",
       "player": "Arit Dutta",
+      "goals": 1
+    },
+    {
+      "team": "Peerless Sports Club",
+      "player": "Sk Anamul  Haque",
+      "goals": 1
+    },
+    {
+      "team": "Sreenidhi Sports Academy",
+      "player": "Jaydev Sharma",
       "goals": 1
     },
     {
@@ -6916,11 +6921,6 @@
     {
       "team": "HAL Sports Club",
       "player": "Themngam H R",
-      "goals": 1
-    },
-    {
-      "team": "Sreenidhi Sports Academy",
-      "player": "Jaydev Sharma",
       "goals": 1
     },
     {
@@ -6959,11 +6959,6 @@
       "goals": 1
     },
     {
-      "team": "SESA Football Academy",
-      "player": "Aizaan Nurmohammad Shaikh",
-      "goals": 1
-    },
-    {
       "team": "Reliance Foundation Young Champs",
       "player": "Skhemborlang Nongkynrih",
       "goals": 1
@@ -6971,6 +6966,11 @@
     {
       "team": "Reliance Foundation Young Champs",
       "player": "Pritom Brahma",
+      "goals": 1
+    },
+    {
+      "team": "SESA Football Academy",
+      "player": "Aizaan Nurmohammad Shaikh",
       "goals": 1
     },
     {
@@ -6989,5 +6989,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-11T10:22:26.333Z"
+  "updatedAt": "2026-12-11T10:26:22.425Z"
 }
