@@ -259,26 +259,26 @@
               "pos": 1,
               "team": "Bravo Football",
               "logo": "https://aiff.b-cdn.net/uploads/sm_BravoFootballLogo_1707119780.png",
-              "played": 0,
-              "won": 0,
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
+              "gf": 2,
               "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gd": 2,
+              "points": 3
             },
             {
               "pos": 2,
               "team": "Conscient Football Mumbai",
               "logo": "https://aiff.b-cdn.net/uploads/sm_WhatsAppImage20240722at121331AM1_1721823594.jpeg",
-              "played": 0,
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 2,
+              "gd": -2,
               "points": 0
             },
             {
@@ -1277,5 +1277,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-11T09:21:18.685Z"
+  "updatedAt": "2026-12-11T09:22:43.131Z"
 }
