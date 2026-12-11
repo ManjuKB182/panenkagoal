@@ -1142,8 +1142,10 @@
       "away": "Conscient Football Mumbai",
       "home": "Bravo Football",
       "venue": "Pramod Mahajan Sports Complex, Borivali",
-      "status": "scheduled",
-      "kickoff": "2026-12-11T07:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-11T07:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 0
     },
     {
       "id": "aiff-79026",
@@ -1277,5 +1279,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-11T09:22:43.131Z"
+  "updatedAt": "2026-12-11T09:36:22.978Z"
 }
