@@ -4451,21 +4451,41 @@
       "kickoff": "2026-12-11T15:00:00+05:30",
       "home": "South United FC",
       "away": "Kodagu FC",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "Bangalore Football Stadium",
-      "round": "League"
+      "round": "League",
+      "homeScore": 4,
+      "awayScore": 1,
+      "goals": [
+        {
+          "player": "Md Altab Hussain",
+          "team": "South United FC"
+        },
+        {
+          "player": "Makakmayum Daniyal",
+          "team": "South United FC"
+        },
+        {
+          "player": "Makakmayum Daniyal",
+          "team": "South United FC"
+        },
+        {
+          "player": "Samphrangshai Rani",
+          "team": "Kodagu FC"
+        }
+      ]
     }
   ],
   "scorers": [
     {
-      "team": "Kodagu FC",
-      "player": "Jithu",
+      "player": "Makakmayum Daniyal",
+      "team": "South United FC",
       "goals": 13
     },
     {
-      "team": "South United FC",
-      "player": "Makakmayum Daniyal",
-      "goals": 11
+      "team": "Kodagu FC",
+      "player": "Jithu",
+      "goals": 13
     },
     {
       "team": "FC Bengaluru United",
@@ -4563,6 +4583,11 @@
       "goals": 5
     },
     {
+      "player": "Samphrangshai Rani",
+      "team": "Kodagu FC",
+      "goals": 5
+    },
+    {
       "team": "Stride Sports Football Club",
       "player": "Ginneithang Gangte",
       "goals": 5
@@ -4628,11 +4653,6 @@
       "goals": 4
     },
     {
-      "team": "Kodagu FC",
-      "player": "Samphrangshai Rani",
-      "goals": 4
-    },
-    {
       "team": "Bengaluru Football Club",
       "player": "S Chinmay",
       "goals": 4
@@ -4666,6 +4686,11 @@
       "team": "Sporting Club Bengaluru",
       "player": "V Vignesh",
       "goals": 4
+    },
+    {
+      "player": "Md Altab Hussain",
+      "team": "South United FC",
+      "goals": 3
     },
     {
       "team": "HAL Sports Club",
@@ -4791,11 +4816,6 @@
       "team": "United Stars Football Club",
       "player": "Vinay R",
       "goals": 3
-    },
-    {
-      "team": "South United FC",
-      "player": "Md Altab Hussain",
-      "goals": 2
     },
     {
       "team": "FC Agniputhra",
@@ -5468,5 +5488,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-11T12:02:57.980Z"
+  "updatedAt": "2026-12-11T12:11:33.088Z"
 }
