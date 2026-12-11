@@ -11,7 +11,7 @@
           "rows": [
             {
               "pos": 1,
-              "team": "FC Bengaluru United (CHAMPIONS)",
+              "team": "FC Bengaluru United",
               "logo": "https://aiff.b-cdn.net/logos/sm_12681-logo_small-1795593199.png",
               "played": 18,
               "won": 16,
@@ -4469,7 +4469,7 @@
     {
       "id": "aiff-76296",
       "kickoff": "2026-12-11T12:00:00+05:30",
-      "home": "FC Bengaluru United (CHAMPIONS)",
+      "home": "FC Bengaluru United",
       "away": "Bengaluru Football Club",
       "status": "ft",
       "venue": "Bangalore Football Stadium",
@@ -4479,7 +4479,7 @@
       "goals": [
         {
           "player": "Akshunna  Tyagi",
-          "team": "FC Bengaluru United (CHAMPIONS)"
+          "team": "FC Bengaluru United"
         },
         {
           "player": "Surya Ragish",
@@ -4487,7 +4487,7 @@
         },
         {
           "player": "Jakob Vanlalhimpuia",
-          "team": "FC Bengaluru United (CHAMPIONS)"
+          "team": "FC Bengaluru United"
         }
       ]
     }
@@ -4504,9 +4504,9 @@
       "goals": 13
     },
     {
-      "team": "FC Bengaluru United",
       "player": "Akshunna  Tyagi",
-      "goals": 11
+      "team": "FC Bengaluru United",
+      "goals": 12
     },
     {
       "team": "Bengaluru Football Club",
@@ -4584,6 +4584,11 @@
       "goals": 6
     },
     {
+      "player": "Jakob Vanlalhimpuia",
+      "team": "FC Bengaluru United",
+      "goals": 5
+    },
+    {
       "team": "Technico Football Foundation",
       "player": "Akshay Tyagi",
       "goals": 5
@@ -4631,11 +4636,6 @@
     {
       "team": "FC Bengaluru United",
       "player": "Ribhav Sardesai",
-      "goals": 4
-    },
-    {
-      "team": "FC Bengaluru United",
-      "player": "Jakob Vanlalhimpuia",
       "goals": 4
     },
     {
@@ -5502,17 +5502,7 @@
       "team": "Stride Sports Football Club",
       "player": "Lanchungrei Pamei",
       "goals": 1
-    },
-    {
-      "player": "Akshunna  Tyagi",
-      "team": "FC Bengaluru United (CHAMPIONS)",
-      "goals": 1
-    },
-    {
-      "player": "Jakob Vanlalhimpuia",
-      "team": "FC Bengaluru United (CHAMPIONS)",
-      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-11T12:47:45.296Z"
+  "updatedAt": "2026-12-11T12:56:38.374Z"
 }
