@@ -1400,14 +1400,14 @@
               "pos": 3,
               "team": "Sudeva Delhi FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11400-logo_small-1635259548.png",
-              "played": 5,
-              "won": 3,
+              "played": 6,
+              "won": 4,
               "drawn": 0,
               "lost": 2,
-              "gf": 11,
+              "gf": 17,
               "ga": 5,
-              "gd": 6,
-              "points": 9
+              "gd": 12,
+              "points": 12
             },
             {
               "pos": 4,
@@ -1424,19 +1424,6 @@
             },
             {
               "pos": 5,
-              "team": "Premier Sporting Football Academy",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_footballacadmey1_1642750650.png",
-              "played": 4,
-              "won": 0,
-              "drawn": 0,
-              "lost": 4,
-              "gf": 2,
-              "ga": 14,
-              "gd": -12,
-              "points": 0
-            },
-            {
-              "pos": 6,
               "team": "Awadh Mutineers Sports Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_21827-logo_small-1784141193.png",
               "played": 3,
@@ -1446,6 +1433,19 @@
               "gf": 1,
               "ga": 15,
               "gd": -14,
+              "points": 0
+            },
+            {
+              "pos": 6,
+              "team": "Premier Sporting Football Academy",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_footballacadmey1_1642750650.png",
+              "played": 5,
+              "won": 0,
+              "drawn": 0,
+              "lost": 5,
+              "gf": 2,
+              "ga": 20,
+              "gd": -18,
               "points": 0
             }
           ]
@@ -1992,34 +1992,34 @@
             },
             {
               "pos": 4,
-              "team": "Real Kashmir FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
-              "played": 1,
-              "won": 0,
+              "team": "Downtown Heroes Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
+              "played": 2,
+              "won": 1,
               "drawn": 0,
               "lost": 1,
-              "gf": 0,
+              "gf": 3,
               "ga": 3,
-              "gd": -3,
-              "points": 0
+              "gd": 0,
+              "points": 3
             },
             {
               "pos": 5,
-              "team": "Downtown Heroes Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
-              "played": 1,
+              "team": "Doon City Football Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
+              "played": 2,
               "won": 0,
               "drawn": 0,
-              "lost": 1,
+              "lost": 2,
               "gf": 0,
-              "ga": 3,
-              "gd": -3,
+              "ga": 6,
+              "gd": -6,
               "points": 0
             },
             {
               "pos": 6,
-              "team": "Doon City Football Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
+              "team": "Real Kashmir FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 2,
               "won": 0,
               "drawn": 0,
@@ -3200,5 +3200,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-12T11:36:57.531Z"
+  "updatedAt": "2026-12-12T11:41:17.208Z"
 }
