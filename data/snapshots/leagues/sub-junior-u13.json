@@ -1192,8 +1192,10 @@
       "away": "ARA FC",
       "home": "Baroda Football Academy",
       "venue": "BFA BHAVANS BARODA",
-      "status": "scheduled",
-      "kickoff": "2026-12-12T10:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-12T10:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 0
     },
     {
       "id": "aiff-79067",
@@ -1311,5 +1313,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-12T12:27:02.103Z"
+  "updatedAt": "2026-12-12T12:32:07.951Z"
 }
