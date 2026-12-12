@@ -3077,8 +3077,10 @@
       "away": "New Football Club Kerala",
       "home": "Thadam FC",
       "venue": "VINYAKA MISSION FOUNDATION",
-      "status": "scheduled",
-      "kickoff": "2026-12-12T10:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-12T10:00:00.000Z",
+      "homeScore": 7,
+      "awayScore": 0
     },
     {
       "id": "aiff-76031",
@@ -3212,5 +3214,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-12T12:42:05.050Z"
+  "updatedAt": "2026-12-12T12:46:08.072Z"
 }
