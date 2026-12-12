@@ -215,17 +215,30 @@
               "pos": 1,
               "team": "Community Football Club India ",
               "logo": "https://aiff.b-cdn.net/logos/12356-Slogo-1576385887.png",
-              "played": 0,
-              "won": 0,
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gf": 3,
+              "ga": 1,
+              "gd": 2,
+              "points": 3
             },
             {
               "pos": 2,
+              "team": "Rudra FC",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_RudraLogo_1783949748.jpg",
+              "played": 1,
+              "won": 0,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 1,
+              "ga": 3,
+              "gd": -2,
+              "points": 0
+            },
+            {
+              "pos": 3,
               "team": "Maharashtra Oranje FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_MaharashtraOranjeFootballClub_1694505500.jpg",
               "played": 0,
@@ -238,22 +251,9 @@
               "points": 0
             },
             {
-              "pos": 3,
+              "pos": 4,
               "team": "MUM -Somaiya Sports Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_SomaiyaSportsAcademy_1679728894.jpg",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
-              "pos": 4,
-              "team": "Rudra FC",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_RudraLogo_1783949748.jpg",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -314,34 +314,34 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Dempo Sports Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_8008-logo_small-1795593147.png",
-              "played": 0,
-              "won": 0,
+              "team": "South Goa United Club of Sports & Culture ",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_InShot20240611154508440_1729531275.png",
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
+              "gf": 2,
               "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gd": 2,
+              "points": 3
             },
             {
               "pos": 2,
-              "team": "Football Club Mangalore",
-              "logo": "https://aiff.b-cdn.net/logos/sm_12360-logo_small-1767855249.png",
-              "played": 0,
+              "team": "Dempo Sports Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8008-logo_small-1795593147.png",
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 2,
+              "gd": -2,
               "points": 0
             },
             {
               "pos": 3,
-              "team": "South Goa United Club of Sports & Culture ",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_InShot20240611154508440_1729531275.png",
+              "team": "Football Club Mangalore",
+              "logo": "https://aiff.b-cdn.net/logos/sm_12360-logo_small-1767855249.png",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -1130,26 +1130,26 @@
               "pos": 1,
               "team": "Lushai Corner FA",
               "logo": "https://aiff.b-cdn.net/uploads/sm_Asset24x_1796889747.png",
-              "played": 0,
-              "won": 0,
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gf": 3,
+              "ga": 2,
+              "gd": 1,
+              "points": 3
             },
             {
               "pos": 2,
               "team": "MFA Elite Football Academy",
               "logo": "https://aiff.b-cdn.net/logos/sm_21229-logo_small-1755051898.png",
-              "played": 0,
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "lost": 1,
+              "gf": 2,
+              "ga": 3,
+              "gd": -1,
               "points": 0
             },
             {
@@ -1344,20 +1344,30 @@
   ],
   "scorers": [
     {
+      "player": "Efron Dsa",
+      "team": "Community Football Club India ",
+      "goals": 3
+    },
+    {
       "player": "Virat Ganesh Musale",
       "team": "Bravo Football",
       "goals": 2
     },
     {
-      "player": "Aarav Singh",
-      "team": "MUM - Dsouza Football Academy",
+      "player": "Lalnunhlua",
+      "team": "Lushai Corner FA",
+      "goals": 2
+    },
+    {
+      "player": "Ashawn Dias",
+      "team": "South Goa United Club of Sports & Culture ",
       "goals": 1
     },
     {
-      "player": "Ayush Ajay  Gupta",
-      "team": "MUM - Dsouza Football Academy",
+      "player": "AYAANSH MATHUR",
+      "team": "Rudra FC",
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-11T16:18:55.958Z"
+  "updatedAt": "2026-12-12T15:33:15.330Z"
 }
