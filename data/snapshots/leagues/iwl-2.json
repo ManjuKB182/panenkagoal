@@ -287,19 +287,33 @@
           "rows": [
             {
               "pos": 1,
-              "team": "JAKREM SPORTS CLUB",
-              "played": 0,
-              "won": 0,
+              "team": "United Kolkata Sports Club",
+              "logo": "https://administrator.the-aiff.com/uploads/sm_IMG0017_1751623067.jpeg",
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
+              "gf": 6,
               "ga": 0,
-              "gd": 0,
-              "points": 0,
-              "form": ""
+              "gd": 6,
+              "points": 3,
+              "form": "W"
             },
             {
               "pos": 2,
+              "team": "JAKREM SPORTS CLUB",
+              "played": 1,
+              "won": 0,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 0,
+              "ga": 6,
+              "gd": -6,
+              "points": 0,
+              "form": "L"
+            },
+            {
+              "pos": 3,
               "team": "Kemp Football Club",
               "logo": "https://administrator.the-aiff.com/uploads/sm_KempFinalColorPNG_1660214685.png",
               "played": 0,
@@ -313,7 +327,7 @@
               "form": ""
             },
             {
-              "pos": 3,
+              "pos": 4,
               "team": "SESA Football Academy",
               "logo": "https://administrator.the-aiff.com/uploads/sm_SFANewLogo_1658138240.png",
               "played": 0,
@@ -327,23 +341,9 @@
               "form": ""
             },
             {
-              "pos": 4,
+              "pos": 5,
               "team": "Sporting Club Bacaim",
               "logo": "https://administrator.the-aiff.com/uploads/sm_Logo_1649158170.jpg",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0,
-              "form": ""
-            },
-            {
-              "pos": 5,
-              "team": "United Kolkata Sports Club",
-              "logo": "https://administrator.the-aiff.com/uploads/sm_IMG0017_1751623067.jpeg",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -379,7 +379,9 @@
       "kickoff": "2026-12-12T08:30:00+05:30",
       "home": "JAKREM SPORTS CLUB",
       "away": "United Kolkata Sports Club",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 6,
+      "status": "ft",
       "venue": "DULER STADIUM, GOA",
       "round": "Final Round"
     },
@@ -914,5 +916,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-12T05:11:45.400Z"
+  "updatedAt": "2026-12-12T05:21:05.651Z"
 }
