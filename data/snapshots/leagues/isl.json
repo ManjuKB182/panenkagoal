@@ -867,7 +867,9 @@
       "away": "NorthEast United FC",
       "homeShort": "KSHI",
       "awayShort": "NEUFC",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
       "venue": "Shree Shiv Chhatrapati Sports Complex, Pune",
       "round": "Match 50"
     },
@@ -2476,5 +2478,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-10T17:17:06.783Z"
+  "updatedAt": "2026-12-12T14:01:20.576Z"
 }
