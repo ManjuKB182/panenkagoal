@@ -3063,8 +3063,10 @@
       "away": "FOOTBALL 4 CHANGE ACADEMY",
       "home": "Lushai Corner FA",
       "venue": "Rajiv Gandhi Stadium, Mualpui",
-      "status": "scheduled",
-      "kickoff": "2026-12-12T07:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-12T07:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 2
     },
     {
       "id": "aiff-76571",
@@ -3198,5 +3200,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-12T10:11:08.124Z"
+  "updatedAt": "2026-12-12T10:11:59.959Z"
 }
