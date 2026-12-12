@@ -3047,16 +3047,20 @@
       "away": "Premier Sporting Football Academy",
       "home": "Sudeva Delhi FC",
       "venue": "SUDEVA DELHI FC GROUND",
-      "status": "scheduled",
-      "kickoff": "2026-12-12T09:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-12T09:30:00.000Z",
+      "homeScore": 6,
+      "awayScore": 0
     },
     {
       "id": "aiff-78210",
       "away": "Downtown Heroes Football Club",
       "home": "Real Kashmir FC",
       "venue": "TRC GROUND, SRINAGAR",
-      "status": "scheduled",
-      "kickoff": "2026-12-12T09:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-12T09:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 3
     },
     {
       "id": "aiff-77875",
@@ -3208,5 +3212,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-12T12:11:52.324Z"
+  "updatedAt": "2026-12-12T12:16:16.127Z"
 }
