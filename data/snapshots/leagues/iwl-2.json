@@ -301,6 +301,34 @@
             },
             {
               "pos": 2,
+              "team": "Kemp Football Club",
+              "logo": "https://administrator.the-aiff.com/uploads/sm_KempFinalColorPNG_1660214685.png",
+              "played": 1,
+              "won": 1,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 6,
+              "ga": 1,
+              "gd": 5,
+              "points": 3,
+              "form": "W"
+            },
+            {
+              "pos": 3,
+              "team": "SESA Football Academy",
+              "logo": "https://administrator.the-aiff.com/uploads/sm_SFANewLogo_1658138240.png",
+              "played": 1,
+              "won": 0,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 1,
+              "ga": 6,
+              "gd": -5,
+              "points": 0,
+              "form": "L"
+            },
+            {
+              "pos": 4,
               "team": "JAKREM SPORTS CLUB",
               "played": 1,
               "won": 0,
@@ -311,34 +339,6 @@
               "gd": -6,
               "points": 0,
               "form": "L"
-            },
-            {
-              "pos": 3,
-              "team": "Kemp Football Club",
-              "logo": "https://administrator.the-aiff.com/uploads/sm_KempFinalColorPNG_1660214685.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0,
-              "form": ""
-            },
-            {
-              "pos": 4,
-              "team": "SESA Football Academy",
-              "logo": "https://administrator.the-aiff.com/uploads/sm_SFANewLogo_1658138240.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0,
-              "form": ""
             },
             {
               "pos": 5,
@@ -390,7 +390,9 @@
       "kickoff": "2026-12-12T15:00:00+05:30",
       "home": "SESA Football Academy",
       "away": "Kemp Football Club",
-      "status": "scheduled",
+      "homeScore": 1,
+      "awayScore": 6,
+      "status": "ft",
       "venue": "DULER STADIUM, GOA",
       "round": "Final Round"
     },
@@ -891,6 +893,11 @@
       "goals": 5
     },
     {
+      "player": "Puja Pachi",
+      "team": "Kemp Football Club",
+      "goals": 4
+    },
+    {
       "player": "Khushbu Saroj",
       "team": "Sporting Club Bacaim",
       "goals": 4
@@ -909,12 +916,7 @@
       "player": "Lalita",
       "team": "Narmada Valley FC MANDLA",
       "goals": 4
-    },
-    {
-      "player": "Anita Kumari",
-      "team": "United Kolkata Sports Club",
-      "goals": 4
     }
   ],
-  "updatedAt": "2026-12-12T05:21:56.789Z"
+  "updatedAt": "2026-12-12T11:47:07.393Z"
 }
