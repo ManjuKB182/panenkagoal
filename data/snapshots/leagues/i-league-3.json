@@ -26,17 +26,30 @@
               "pos": 2,
               "team": "Kickstart FC Karnataka",
               "logo": "https://aiff.b-cdn.net/logos/sm_12772-logo_small-1683175136.png",
-              "played": 3,
+              "played": 4,
               "won": 2,
               "drawn": 0,
-              "lost": 1,
+              "lost": 2,
               "gf": 4,
-              "ga": 3,
-              "gd": 1,
+              "ga": 4,
+              "gd": 0,
               "points": 6
             },
             {
               "pos": 3,
+              "team": "Godavari FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_18696-logo_small-1782197047.jpg",
+              "played": 4,
+              "won": 1,
+              "drawn": 2,
+              "lost": 1,
+              "gf": 2,
+              "ga": 2,
+              "gd": 0,
+              "points": 5
+            },
+            {
+              "pos": 4,
               "team": "NONGKSEH SPORT & CULTURAL CLUB",
               "logo": "https://aiff.b-cdn.net/logos/lr_18930-logo-1718271704.png",
               "played": 3,
@@ -49,7 +62,7 @@
               "points": 4
             },
             {
-              "pos": 4,
+              "pos": 5,
               "team": "NEROCA FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_8728-logo_small-1645794060.png",
               "played": 3,
@@ -62,7 +75,7 @@
               "points": 4
             },
             {
-              "pos": 5,
+              "pos": 6,
               "team": "Clube De Salgaocar",
               "logo": "https://aiff.b-cdn.net/uploads/sm_CDSLogoInstagram_1716895626.png",
               "played": 4,
@@ -73,19 +86,6 @@
               "ga": 4,
               "gd": -1,
               "points": 4
-            },
-            {
-              "pos": 6,
-              "team": "Godavari FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_18696-logo_small-1782197047.jpg",
-              "played": 3,
-              "won": 0,
-              "drawn": 2,
-              "lost": 1,
-              "gf": 1,
-              "ga": 2,
-              "gd": -1,
-              "points": 2
             }
           ]
         }
@@ -701,5 +701,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-12T10:26:53.872Z"
+  "updatedAt": "2026-12-12T10:46:09.351Z"
 }
