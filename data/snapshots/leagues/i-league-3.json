@@ -638,8 +638,10 @@
       "away": "Godavari FC",
       "home": "Kickstart FC Karnataka",
       "venue": "SSA Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-12T08:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-12T08:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 1
     },
     {
       "id": "aiff-77706",
@@ -701,5 +703,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-12T10:46:57.407Z"
+  "updatedAt": "2026-12-12T11:06:07.275Z"
 }
