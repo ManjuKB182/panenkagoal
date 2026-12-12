@@ -315,6 +315,34 @@
             },
             {
               "pos": 3,
+              "team": "Sporting Club Bacaim",
+              "logo": "https://administrator.the-aiff.com/uploads/sm_Logo_1649158170.jpg",
+              "played": 1,
+              "won": 1,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 2,
+              "ga": 0,
+              "gd": 2,
+              "points": 3,
+              "form": "W"
+            },
+            {
+              "pos": 4,
+              "team": "Youth Welfare Club, Thambalkhong, Imphal",
+              "logo": "https://administrator.the-aiff.com/uploads/sm_ywclogo_1576738900.jpg",
+              "played": 1,
+              "won": 0,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 0,
+              "ga": 2,
+              "gd": -2,
+              "points": 0,
+              "form": "L"
+            },
+            {
+              "pos": 5,
               "team": "SESA Football Academy",
               "logo": "https://administrator.the-aiff.com/uploads/sm_SFANewLogo_1658138240.png",
               "played": 1,
@@ -328,7 +356,7 @@
               "form": "L"
             },
             {
-              "pos": 4,
+              "pos": 6,
               "team": "JAKREM SPORTS CLUB",
               "played": 1,
               "won": 0,
@@ -337,34 +365,6 @@
               "gf": 0,
               "ga": 6,
               "gd": -6,
-              "points": 0,
-              "form": "L"
-            },
-            {
-              "pos": 5,
-              "team": "Sporting Club Bacaim",
-              "logo": "https://administrator.the-aiff.com/uploads/sm_Logo_1649158170.jpg",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0,
-              "form": "W"
-            },
-            {
-              "pos": 6,
-              "team": "Youth Welfare Club, Thambalkhong, Imphal",
-              "logo": "https://administrator.the-aiff.com/uploads/sm_ywclogo_1576738900.jpg",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
               "points": 0,
               "form": "L"
             }
@@ -920,5 +920,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-12T16:28:01.377Z"
+  "updatedAt": "2026-12-12T16:31:21.014Z"
 }
