@@ -628,8 +628,10 @@
       "away": "BBFS Garhwal Heroes Football Club",
       "home": "Clube De Salgaocar",
       "venue": "SSA Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-12T03:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-12T03:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 1
     },
     {
       "id": "aiff-77705",
@@ -679,6 +681,11 @@
       "goals": 6
     },
     {
+      "player": "Hardy Cliff Nongbri",
+      "team": "NONGKSEH SPORT & CULTURAL CLUB",
+      "goals": 5
+    },
+    {
       "player": "SYED SUHAIL  PASHA ",
       "team": "Godavari FC",
       "goals": 5
@@ -689,15 +696,10 @@
       "goals": 5
     },
     {
-      "player": "Hardy Cliff Nongbri",
-      "team": "NONGKSEH SPORT & CULTURAL CLUB",
-      "goals": 5
-    },
-    {
       "player": "Sankalp Sandeep Kankonkar",
       "team": "Clube De Salgaocar",
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-12T05:51:52.320Z"
+  "updatedAt": "2026-12-12T06:11:09.235Z"
 }
