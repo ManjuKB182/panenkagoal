@@ -3167,8 +3167,10 @@
       "away": "RKM FOOTBALL ACADEMY",
       "home": "Manbazar Vivekananda Sports Academy",
       "venue": "SALTORA FOOTBALL GROUND/KHATRA STADIUM",
-      "status": "scheduled",
-      "kickoff": "2026-12-13T08:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-13T08:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 2
     },
     {
       "id": "aiff-76371",
@@ -3183,8 +3185,10 @@
       "away": "Rajasthan United Football Club",
       "home": "Awadh Mutineers Sports Club",
       "venue": "AMBEDKAR NAGAR, AKBARPUR.",
-      "status": "scheduled",
-      "kickoff": "2026-12-13T08:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-13T08:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 0
     },
     {
       "id": "aiff-76386",
@@ -3262,5 +3266,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-13T11:07:19.509Z"
+  "updatedAt": "2026-12-13T11:11:32.229Z"
 }
