@@ -477,28 +477,28 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Conscient Football Bangalore",
-              "logo": "https://aiff.b-cdn.net/logos/sm_13743-logo_small-1721892224.jpeg",
-              "played": 0,
-              "won": 0,
+              "team": "Roots Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_rootsfootballpng200x200_1659611505.png",
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
+              "gf": 10,
               "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gd": 10,
+              "points": 3
             },
             {
               "pos": 2,
-              "team": "Roots Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_rootsfootballpng200x200_1659611505.png",
-              "played": 0,
+              "team": "Conscient Football Bangalore",
+              "logo": "https://aiff.b-cdn.net/logos/sm_13743-logo_small-1721892224.jpeg",
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 10,
+              "gd": -10,
               "points": 0
             },
             {
@@ -1341,5 +1341,5 @@
       "goals": 2
     }
   ],
-  "updatedAt": "2026-12-13T15:56:58.901Z"
+  "updatedAt": "2026-12-13T16:01:13.548Z"
 }
