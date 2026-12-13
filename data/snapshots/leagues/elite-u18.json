@@ -1540,14 +1540,14 @@
               "pos": 1,
               "team": "Muthoot Football Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_logoPNG_1581667120.png",
-              "played": 6,
-              "won": 5,
+              "played": 7,
+              "won": 6,
               "drawn": 1,
               "lost": 0,
-              "gf": 30,
+              "gf": 33,
               "ga": 7,
-              "gd": 23,
-              "points": 16
+              "gd": 26,
+              "points": 19
             },
             {
               "pos": 2,
@@ -1605,13 +1605,13 @@
               "pos": 6,
               "team": "The Sports School",
               "logo": "https://aiff.b-cdn.net/uploads/sm_TSSLOGO_1721190499.png",
-              "played": 6,
+              "played": 7,
               "won": 1,
               "drawn": 0,
-              "lost": 5,
+              "lost": 6,
               "gf": 9,
-              "ga": 22,
-              "gd": -13,
+              "ga": 25,
+              "gd": -16,
               "points": 3
             }
           ]
@@ -3129,8 +3129,8 @@
       "venue": "MOHAN KUMAR MANGALAM, JHAWAR",
       "status": "ft",
       "kickoff": "2026-12-13T09:30:00.000Z",
-      "homeScore": 1,
-      "awayScore": 0
+      "awayScore": 0,
+      "homeScore": 1
     },
     {
       "id": "aiff-76001",
@@ -3268,5 +3268,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-13T12:11:23.448Z"
+  "updatedAt": "2026-12-13T12:12:16.257Z"
 }

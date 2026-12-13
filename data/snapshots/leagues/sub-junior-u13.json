@@ -1116,8 +1116,10 @@
       "away": "Young Steps Academy",
       "home": "Sports Mania",
       "venue": "Hotfut Ground, Bavdhan",
-      "status": "scheduled",
-      "kickoff": "2026-12-13T09:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-13T09:30:00.000Z",
+      "homeScore": 9,
+      "awayScore": 1
     },
     {
       "id": "aiff-78932",
@@ -1339,5 +1341,5 @@
       "goals": 2
     }
   ],
-  "updatedAt": "2026-12-13T11:42:28.987Z"
+  "updatedAt": "2026-12-13T12:12:16.669Z"
 }
