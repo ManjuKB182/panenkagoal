@@ -389,34 +389,34 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Adrenaline New Era",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_ASLogoFinal_1780767014.png",
-              "played": 0,
-              "won": 0,
+              "team": "Sports Mania",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_PHOTO20241026161637_1734967428.jpg",
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gf": 9,
+              "ga": 1,
+              "gd": 8,
+              "points": 3
             },
             {
               "pos": 2,
-              "team": "Sports Mania",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_PHOTO20241026161637_1734967428.jpg",
-              "played": 0,
+              "team": "Young Steps Academy",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1735756810.jpg",
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "lost": 1,
+              "gf": 1,
+              "ga": 9,
+              "gd": -8,
               "points": 0
             },
             {
               "pos": 3,
-              "team": "Young Steps Academy",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1735756810.jpg",
+              "team": "Adrenaline New Era",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_ASLogoFinal_1780767014.png",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -1339,5 +1339,5 @@
       "goals": 2
     }
   ],
-  "updatedAt": "2026-12-13T11:22:25.272Z"
+  "updatedAt": "2026-12-13T11:31:21.475Z"
 }
