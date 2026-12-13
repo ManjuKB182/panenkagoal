@@ -534,6 +534,32 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Kickstart FC Karnataka",
+              "logo": "https://aiff.b-cdn.net/logos/sm_12772-logo_small-1683175136.png",
+              "played": 1,
+              "won": 1,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 8,
+              "ga": 0,
+              "gd": 8,
+              "points": 3
+            },
+            {
+              "pos": 2,
+              "team": "Snipers Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_SNIPERSLOG_1630644197.jpeg",
+              "played": 1,
+              "won": 0,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 0,
+              "ga": 8,
+              "gd": -8,
+              "points": 0
+            },
+            {
+              "pos": 3,
               "team": "Bangalore City FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_bcfclogo2_1597415004.jpg",
               "played": 0,
@@ -546,35 +572,9 @@
               "points": 0
             },
             {
-              "pos": 2,
-              "team": "Kickstart FC Karnataka",
-              "logo": "https://aiff.b-cdn.net/logos/sm_12772-logo_small-1683175136.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
-              "pos": 3,
+              "pos": 4,
               "team": "Kodagu FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_KODAGUFCLOGO2021_1634318445.jpg",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
-              "pos": 4,
-              "team": "Snipers Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_SNIPERSLOG_1630644197.jpeg",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -1317,25 +1317,25 @@
       "goals": 4
     },
     {
-      "player": "Rydyn Shannon Lobo",
-      "team": "Community Football Club India ",
-      "goals": 3
-    },
-    {
       "player": "Moirangthem Yaiphaba Meetei",
       "team": "Kickstart FC Karnataka",
       "goals": 3
     },
     {
-      "player": "Syed Nouman Sadiq",
-      "team": "Kickstart FC Karnataka",
-      "goals": 2
+      "player": "Rydyn Shannon Lobo",
+      "team": "Community Football Club India ",
+      "goals": 3
     },
     {
       "player": "GIDEON KHYLLEP",
       "team": "Rangdajied United Football Club",
       "goals": 2
+    },
+    {
+      "player": "Krithik Arun",
+      "team": "Kickstart FC Karnataka",
+      "goals": 2
     }
   ],
-  "updatedAt": "2026-12-13T06:47:33.542Z"
+  "updatedAt": "2026-12-13T06:56:28.072Z"
 }
