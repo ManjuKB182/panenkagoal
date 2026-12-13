@@ -1470,17 +1470,30 @@
               "pos": 2,
               "team": "Kickstart FC Karnataka",
               "logo": "https://aiff.b-cdn.net/logos/sm_12772-logo_small-1683175136.png",
-              "played": 4,
+              "played": 5,
               "won": 2,
               "drawn": 1,
-              "lost": 1,
+              "lost": 2,
               "gf": 16,
-              "ga": 7,
-              "gd": 9,
+              "ga": 10,
+              "gd": 6,
               "points": 7
             },
             {
               "pos": 3,
+              "team": "Bengaluru Football Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8021-logo_small-1578937550.png",
+              "played": 3,
+              "won": 2,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 6,
+              "ga": 1,
+              "gd": 5,
+              "points": 6
+            },
+            {
+              "pos": 4,
               "team": "Sreenidi Deccan Football Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_12959-logo_small-1795593529.png",
               "played": 4,
@@ -1491,19 +1504,6 @@
               "ga": 6,
               "gd": 3,
               "points": 6
-            },
-            {
-              "pos": 4,
-              "team": "Bengaluru Football Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_8021-logo_small-1578937550.png",
-              "played": 2,
-              "won": 1,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 3,
-              "ga": 1,
-              "gd": 2,
-              "points": 3
             },
             {
               "pos": 5,
@@ -3248,13 +3248,13 @@
       "goals": 14
     },
     {
-      "player": "Piyush Bhattarai",
-      "team": "The Sports School",
+      "player": "Rajveer Sujit Gurav",
+      "team": "Pune Krida Prabhodhini Academy",
       "goals": 13
     },
     {
-      "player": "Rajveer Sujit Gurav",
-      "team": "Pune Krida Prabhodhini Academy",
+      "player": "Piyush Bhattarai",
+      "team": "The Sports School",
       "goals": 13
     },
     {
@@ -3263,10 +3263,10 @@
       "goals": 12
     },
     {
-      "player": "TAKHELLAMBAM NEWTON MEITEI",
+      "player": "MOHAMED NIHAD SINAN",
       "team": "Football Club Mangalore",
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-13T12:12:16.257Z"
+  "updatedAt": "2026-12-13T12:21:22.698Z"
 }

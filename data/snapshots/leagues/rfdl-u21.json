@@ -772,6 +772,19 @@
             },
             {
               "pos": 2,
+              "team": "Dempo Sports Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8008-logo_small-1795593147.png",
+              "played": 4,
+              "won": 2,
+              "drawn": 2,
+              "lost": 0,
+              "gf": 14,
+              "ga": 1,
+              "gd": 13,
+              "points": 8
+            },
+            {
+              "pos": 3,
               "team": "SESA Football Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_SFANewLogo_1658138240.png",
               "played": 4,
@@ -784,55 +797,42 @@
               "points": 8
             },
             {
-              "pos": 3,
-              "team": "Dempo Sports Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_8008-logo_small-1795593147.png",
-              "played": 3,
-              "won": 2,
-              "drawn": 1,
-              "lost": 0,
-              "gf": 13,
-              "ga": 0,
-              "gd": 13,
-              "points": 7
-            },
-            {
               "pos": 4,
               "team": "Mumbai City FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_MCFC01_1691062308.png",
-              "played": 3,
+              "played": 4,
               "won": 1,
-              "drawn": 1,
+              "drawn": 2,
               "lost": 1,
-              "gf": 5,
-              "ga": 5,
+              "gf": 6,
+              "ga": 6,
               "gd": 0,
-              "points": 4
+              "points": 5
             },
             {
               "pos": 5,
               "team": "FC Goa",
               "logo": "https://aiff.b-cdn.net/logos/11041-logo-1516860996.png",
-              "played": 3,
-              "won": 0,
+              "played": 4,
+              "won": 1,
               "drawn": 0,
               "lost": 3,
-              "gf": 2,
-              "ga": 10,
-              "gd": -8,
-              "points": 0
+              "gf": 5,
+              "ga": 12,
+              "gd": -7,
+              "points": 3
             },
             {
               "pos": 6,
               "team": "Maharashtra Oranje FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_MaharashtraOranjeFootballClub_1694505500.jpg",
-              "played": 3,
+              "played": 4,
               "won": 0,
               "drawn": 0,
-              "lost": 3,
-              "gf": 0,
-              "ga": 13,
-              "gd": -13,
+              "lost": 4,
+              "gf": 2,
+              "ga": 16,
+              "gd": -14,
               "points": 0
             }
           ]
@@ -855,8 +855,8 @@
             },
             {
               "pos": 2,
-              "team": "Asufii Fa",
-              "logo": "https://aiff.b-cdn.net/logos/sm_16748-logo_small-1698472781.JPG",
+              "team": "Rangdajied United Football Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8013-logo_small-1776328116.jpeg",
               "played": 1,
               "won": 0,
               "drawn": 1,
@@ -868,8 +868,8 @@
             },
             {
               "pos": 3,
-              "team": "Rangdajied United Football Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_8013-logo_small-1776328116.jpeg",
+              "team": "Asufii Fa",
+              "logo": "https://aiff.b-cdn.net/logos/sm_16748-logo_small-1698472781.JPG",
               "played": 1,
               "won": 0,
               "drawn": 1,
@@ -7027,5 +7027,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-13T12:12:15.093Z"
+  "updatedAt": "2026-12-13T12:21:21.755Z"
 }
