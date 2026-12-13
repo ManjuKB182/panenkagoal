@@ -2005,8 +2005,8 @@
             },
             {
               "pos": 5,
-              "team": "Real Kashmir FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
+              "team": "Doon City Football Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
               "played": 2,
               "won": 0,
               "drawn": 0,
@@ -2018,8 +2018,8 @@
             },
             {
               "pos": 6,
-              "team": "Doon City Football Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
+              "team": "Real Kashmir FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 2,
               "won": 0,
               "drawn": 0,
@@ -3187,6 +3187,46 @@
       "venue": "Balewadi Stadium, Balewadi",
       "status": "scheduled",
       "kickoff": "2026-12-15T09:30:00.000Z"
+    },
+    {
+      "id": "aiff-76387",
+      "kickoff": "2026-12-15T09:30:00.000Z",
+      "home": "Pune Pioneers F.C.",
+      "away": "Sports Mania",
+      "status": "scheduled",
+      "venue": "Hotfut, Bawdhan"
+    },
+    {
+      "id": "aiff-77847",
+      "kickoff": "2026-12-16T04:30:00.000Z",
+      "home": "FAO ACADEMY",
+      "away": "RKM FOOTBALL ACADEMY",
+      "status": "scheduled",
+      "venue": "BFA, Unit-1 Ground, BBSR"
+    },
+    {
+      "id": "aiff-75941",
+      "kickoff": "2026-12-16T05:30:00.000Z",
+      "home": "Maharashtra Oranje FC",
+      "away": "Community Football Club India ",
+      "status": "scheduled",
+      "venue": "Cooperage Football Stadium, Churchgate"
+    },
+    {
+      "id": "aiff-77913",
+      "kickoff": "2026-12-16T07:30:00.000Z",
+      "home": "TYDA",
+      "away": "IMA FOOTBALL ACADEMY",
+      "status": "scheduled",
+      "venue": "TYDA FOOTBALL GROUND, BISHNUPUR"
+    },
+    {
+      "id": "aiff-78195",
+      "kickoff": "2026-12-16T09:30:00.000Z",
+      "home": "Downtown Heroes Football Club",
+      "away": "Real Kashmir FC",
+      "status": "scheduled",
+      "venue": "TRC GROUND, SRINAGAR"
     }
   ],
   "scorers": [
@@ -3216,5 +3256,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-12T16:28:01.964Z"
+  "updatedAt": "2026-12-13T03:16:21.421Z"
 }
