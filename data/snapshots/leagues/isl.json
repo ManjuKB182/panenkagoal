@@ -893,7 +893,9 @@
       "away": "FC Goa",
       "homeShort": "CBSC",
       "awayShort": "FCG",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
       "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
       "round": "Match 52"
     },
@@ -2485,5 +2487,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-13T13:32:24.437Z"
+  "updatedAt": "2026-12-13T14:01:10.409Z"
 }
