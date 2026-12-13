@@ -5075,9 +5075,21 @@
       "kickoff": "2026-12-13T08:30:00+05:30",
       "home": "Reliance Foundation Young Champs",
       "away": "SESA Football Academy",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "Sesa Football Academy, Thivim",
-      "round": "Zonal Group Stage"
+      "round": "Zonal Group Stage",
+      "homeScore": 1,
+      "awayScore": 2,
+      "goals": [
+        {
+          "player": "Likson Rebelo",
+          "team": "SESA Football Academy"
+        },
+        {
+          "player": "Likson Rebelo",
+          "team": "SESA Football Academy"
+        }
+      ]
     },
     {
       "id": "aiff-78786",
@@ -5520,6 +5532,11 @@
       "goals": 7
     },
     {
+      "player": "Likson Rebelo",
+      "team": "SESA Football Academy",
+      "goals": 7
+    },
+    {
       "team": "FC Goa",
       "player": "Kingson  Konthoujam",
       "goals": 6
@@ -5547,11 +5564,6 @@
     {
       "team": "Asufii Fa",
       "player": "Wangkheirakpam John Singh",
-      "goals": 5
-    },
-    {
-      "team": "SESA Football Academy",
-      "player": "Likson Rebelo",
       "goals": 5
     },
     {
@@ -7015,5 +7027,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-13T05:27:23.710Z"
+  "updatedAt": "2026-12-13T05:31:18.825Z"
 }
