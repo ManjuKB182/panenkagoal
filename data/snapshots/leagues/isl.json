@@ -123,6 +123,22 @@
             },
             {
               "pos": 8,
+              "prevPos": 4,
+              "team": "East Bengal FC",
+              "short": "EBFC",
+              "logo": "/logos/isl/1102.png",
+              "played": 7,
+              "won": 3,
+              "drawn": 1,
+              "lost": 3,
+              "gf": 16,
+              "ga": 10,
+              "gd": 6,
+              "points": 10,
+              "form": "LDLLW"
+            },
+            {
+              "pos": 9,
               "prevPos": 13,
               "team": "Sporting Club Delhi",
               "short": "SCD",
@@ -136,22 +152,6 @@
               "gd": 2,
               "points": 10,
               "form": "WWDDD"
-            },
-            {
-              "pos": 9,
-              "prevPos": 4,
-              "team": "East Bengal FC",
-              "short": "EBFC",
-              "logo": "/logos/isl/1102.png",
-              "played": 6,
-              "won": 2,
-              "drawn": 1,
-              "lost": 3,
-              "gf": 14,
-              "ga": 10,
-              "gd": 4,
-              "points": 7,
-              "form": "WLDLL"
             },
             {
               "pos": 10,
@@ -191,15 +191,15 @@
               "team": "Mumbai City FC",
               "short": "MCFC",
               "logo": "/logos/isl/506.png",
-              "played": 7,
+              "played": 8,
               "won": 0,
               "drawn": 2,
-              "lost": 5,
+              "lost": 6,
               "gf": 4,
-              "ga": 12,
-              "gd": -8,
+              "ga": 14,
+              "gd": -10,
               "points": 2,
-              "form": "DLLLL"
+              "form": "LLLLL"
             },
             {
               "pos": 13,
@@ -2485,5 +2485,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-13T13:27:16.910Z"
+  "updatedAt": "2026-12-13T13:31:15.554Z"
 }
