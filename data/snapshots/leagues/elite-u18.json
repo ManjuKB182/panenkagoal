@@ -1909,6 +1909,19 @@
             },
             {
               "pos": 4,
+              "team": "Shillong Lajong FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8012-logo_small-1795593490.png",
+              "played": 5,
+              "won": 1,
+              "drawn": 2,
+              "lost": 2,
+              "gf": 9,
+              "ga": 9,
+              "gd": 0,
+              "points": 5
+            },
+            {
+              "pos": 5,
               "team": "Lushai Corner FA",
               "logo": "https://aiff.b-cdn.net/uploads/sm_Asset24x_1796889747.png",
               "played": 5,
@@ -1921,29 +1934,16 @@
               "points": 4
             },
             {
-              "pos": 5,
-              "team": "Shillong Lajong FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_8012-logo_small-1795593490.png",
-              "played": 4,
-              "won": 0,
-              "drawn": 2,
-              "lost": 2,
-              "gf": 5,
-              "ga": 9,
-              "gd": -4,
-              "points": 2
-            },
-            {
               "pos": 6,
               "team": "SADAR HILLS FA",
               "logo": "https://aiff.b-cdn.net/uploads/sm_sfamainlogo_1749720796.png",
-              "played": 4,
+              "played": 5,
               "won": 0,
               "drawn": 0,
-              "lost": 4,
+              "lost": 5,
               "gf": 2,
-              "ga": 14,
-              "gd": -12,
+              "ga": 18,
+              "gd": -16,
               "points": 0
             }
           ]
@@ -3256,5 +3256,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-13T05:42:14.921Z"
+  "updatedAt": "2026-12-13T05:56:28.794Z"
 }
