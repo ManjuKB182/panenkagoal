@@ -3137,16 +3137,20 @@
       "away": "Kickstart FC Karnataka",
       "home": "Bengaluru Football Club",
       "venue": "CES PHASE 3",
-      "status": "scheduled",
-      "kickoff": "2026-12-13T10:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-13T10:00:00.000Z",
+      "homeScore": 3,
+      "awayScore": 0
     },
     {
       "id": "aiff-76029",
       "away": "Muthoot Football Academy",
       "home": "The Sports School",
       "venue": "THE SPORTS SCHOOL, KANAKPURA RD.",
-      "status": "scheduled",
-      "kickoff": "2026-12-13T10:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-13T10:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 3
     },
     {
       "id": "aiff-76572",
@@ -3268,5 +3272,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-13T12:22:27.854Z"
+  "updatedAt": "2026-12-13T12:42:02.796Z"
 }
