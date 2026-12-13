@@ -4997,69 +4997,69 @@
     },
     {
       "id": "aiff-78791",
-      "kickoff": "2026-12-11T10:00:00+05:30",
-      "home": "Rangdajied United Football Club",
       "away": "Asufii Fa",
-      "status": "ft",
-      "venue": "SAI Ground",
-      "round": "Zonal Group Stage",
-      "homeScore": 4,
-      "awayScore": 4,
+      "home": "Rangdajied United Football Club",
       "goals": [
         {
-          "player": "Mickypoul Marwein",
-          "team": "Rangdajied United Football Club"
+          "team": "Rangdajied United Football Club",
+          "player": "Mickypoul Marwein"
         },
         {
-          "player": "Aris Khan",
-          "team": "Asufii Fa"
+          "team": "Asufii Fa",
+          "player": "Aris Khan"
         },
         {
-          "player": "Wangkheirakpam John Singh",
-          "team": "Asufii Fa"
+          "team": "Asufii Fa",
+          "player": "Wangkheirakpam John Singh"
         },
         {
-          "player": "Wangkheirakpam John Singh",
-          "team": "Asufii Fa"
+          "team": "Asufii Fa",
+          "player": "Wangkheirakpam John Singh"
         },
         {
-          "player": "Mebannangkiew Thabah",
-          "team": "Rangdajied United Football Club"
+          "team": "Rangdajied United Football Club",
+          "player": "Mebannangkiew Thabah"
         },
         {
-          "player": "Mebatskehm Lyngdoh Lyngkhoi",
-          "team": "Rangdajied United Football Club"
+          "team": "Rangdajied United Football Club",
+          "player": "Mebatskehm Lyngdoh Lyngkhoi"
         },
         {
-          "player": "Ngairangbam Jarish Singh",
-          "team": "Asufii Fa"
+          "team": "Asufii Fa",
+          "player": "Ngairangbam Jarish Singh"
         }
-      ]
+      ],
+      "round": "Zonal Group Stage",
+      "venue": "SAI Ground",
+      "status": "ft",
+      "kickoff": "2026-12-11T10:00:00+05:30",
+      "awayScore": 4,
+      "homeScore": 4
     },
     {
       "id": "aiff-78792",
-      "kickoff": "2026-12-11T13:30:00+05:30",
-      "home": "Shillong Lajong FC",
       "away": "Classic Football Academy",
-      "status": "ft",
-      "venue": "SAI Ground",
-      "round": "Zonal Group Stage",
-      "homeScore": 2,
-      "awayScore": 1,
+      "home": "Shillong Lajong FC",
       "goals": [
         {
-          "player": "Freddy Banteilang Jyrwa",
-          "team": "Shillong Lajong FC"
+          "team": "Shillong Lajong FC",
+          "player": "Freddy Banteilang Jyrwa"
         },
         {
-          "player": "Emanbha Marbaniang",
-          "team": "Shillong Lajong FC"
+          "team": "Shillong Lajong FC",
+          "player": "Emanbha Marbaniang"
         },
         {
-          "player": "Ngangom Washington Singh",
-          "team": "Classic Football Academy"
+          "team": "Classic Football Academy",
+          "player": "Ngangom Washington Singh"
         }
-      ]
+      ],
+      "round": "Zonal Group Stage",
+      "venue": "SAI Ground",
+      "status": "ft",
+      "kickoff": "2026-12-11T13:30:00+05:30",
+      "awayScore": 1,
+      "homeScore": 2
     },
     {
       "id": "aiff-78785",
@@ -5545,8 +5545,8 @@
       "goals": 5
     },
     {
-      "player": "Wangkheirakpam John Singh",
       "team": "Asufii Fa",
+      "player": "Wangkheirakpam John Singh",
       "goals": 5
     },
     {
@@ -5605,8 +5605,8 @@
       "goals": 4
     },
     {
-      "player": "Mebannangkiew Thabah",
       "team": "Rangdajied United Football Club",
+      "player": "Mebannangkiew Thabah",
       "goals": 4
     },
     {
@@ -5675,8 +5675,8 @@
       "goals": 3
     },
     {
-      "player": "Ngairangbam Jarish Singh",
       "team": "Asufii Fa",
+      "player": "Ngairangbam Jarish Singh",
       "goals": 3
     },
     {
@@ -5895,8 +5895,8 @@
       "goals": 2
     },
     {
-      "player": "Freddy Banteilang Jyrwa",
       "team": "Shillong Lajong FC",
+      "player": "Freddy Banteilang Jyrwa",
       "goals": 2
     },
     {
@@ -6990,30 +6990,30 @@
       "goals": 1
     },
     {
+      "team": "Rangdajied United Football Club",
       "player": "Mickypoul Marwein",
-      "team": "Rangdajied United Football Club",
       "goals": 1
     },
     {
-      "player": "Aris Khan",
       "team": "Asufii Fa",
+      "player": "Aris Khan",
       "goals": 1
     },
     {
-      "player": "Mebatskehm Lyngdoh Lyngkhoi",
       "team": "Rangdajied United Football Club",
+      "player": "Mebatskehm Lyngdoh Lyngkhoi",
       "goals": 1
     },
     {
-      "player": "Emanbha Marbaniang",
       "team": "Shillong Lajong FC",
+      "player": "Emanbha Marbaniang",
       "goals": 1
     },
     {
-      "player": "Ngangom Washington Singh",
       "team": "Classic Football Academy",
+      "player": "Ngangom Washington Singh",
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-13T02:46:27.168Z"
+  "updatedAt": "2026-12-13T02:47:30.078Z"
 }
