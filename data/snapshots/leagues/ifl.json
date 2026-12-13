@@ -331,8 +331,10 @@
       "away": "Shillong Lajong FC",
       "home": "Samaleswari SC",
       "venue": "Birsa Munda Athletics Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-13T13:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-13T13:00:00.000Z",
+      "homeScore": 3,
+      "awayScore": 0
     },
     {
       "id": "aiff-75345",
@@ -490,5 +492,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-13T15:11:41.731Z"
+  "updatedAt": "2026-12-13T15:36:31.943Z"
 }
