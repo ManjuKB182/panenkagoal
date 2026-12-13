@@ -270,6 +270,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Sporting Club de Thane ",
+              "logo": "https://aiff.b-cdn.net/logos/sm_15707-logo_small-1693058521.png",
+              "played": 1,
+              "won": 1,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 3,
+              "ga": 2,
+              "gd": 1,
+              "points": 3
+            },
+            {
+              "pos": 2,
               "team": "MUM - Dsouza Football Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_DFALogoNew012Copy_1750333655.png",
               "played": 1,
@@ -282,29 +295,16 @@
               "points": 1
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "Mumbai Soccer Prodigies",
               "logo": "https://aiff.b-cdn.net/uploads/sm_MSPFINALLOGO_1782219330.png",
-              "played": 0,
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
-              "pos": 3,
-              "team": "Sporting Club de Thane ",
-              "logo": "https://aiff.b-cdn.net/logos/sm_15707-logo_small-1693058521.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "lost": 1,
+              "gf": 2,
+              "ga": 3,
+              "gd": -1,
               "points": 0
             }
           ]
@@ -515,54 +515,54 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Bangalore City FC",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_bcfclogo2_1597415004.jpg",
-              "played": 0,
-              "won": 0,
+              "team": "Young Blues Elite FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_16053-logo_small-1787655980.png",
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gf": 9,
+              "ga": 2,
+              "gd": 7,
+              "points": 3
             },
             {
               "pos": 2,
-              "team": "MINERVA ACADEMY FC BENGALURU",
-              "logo": "https://aiff.b-cdn.net/logos/sm_17994-logo_small-1700809128.png",
-              "played": 0,
-              "won": 0,
+              "team": "Bangalore City FC",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_bcfclogo2_1597415004.jpg",
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gf": 8,
+              "ga": 1,
+              "gd": 7,
+              "points": 3
             },
             {
               "pos": 3,
-              "team": "The Sports School",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_TSSLOGO_1721190499.png",
-              "played": 0,
+              "team": "MINERVA ACADEMY FC BENGALURU",
+              "logo": "https://aiff.b-cdn.net/logos/sm_17994-logo_small-1700809128.png",
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "lost": 1,
+              "gf": 2,
+              "ga": 9,
+              "gd": -7,
               "points": 0
             },
             {
               "pos": 4,
-              "team": "Young Blues Elite FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_16053-logo_small-1787655980.png",
-              "played": 0,
+              "team": "The Sports School",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_TSSLOGO_1721190499.png",
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "lost": 1,
+              "gf": 1,
+              "ga": 8,
+              "gd": -7,
               "points": 0
             }
           ]
@@ -1349,25 +1349,25 @@
       "goals": 3
     },
     {
-      "player": "Virat Ganesh Musale",
-      "team": "Bravo Football",
+      "player": "Arth Chandramoorthy",
+      "team": "Bangalore City FC",
+      "goals": 3
+    },
+    {
+      "player": "Yasodhar Macharla",
+      "team": "Bangalore City FC",
+      "goals": 3
+    },
+    {
+      "player": "Mano Janvrin",
+      "team": "Young Blues Elite FC",
+      "goals": 3
+    },
+    {
+      "player": "Adhithyan Sasidharan Nair",
+      "team": "Mumbai Soccer Prodigies",
       "goals": 2
-    },
-    {
-      "player": "Lalnunhlua",
-      "team": "Lushai Corner FA",
-      "goals": 2
-    },
-    {
-      "player": "Ashawn Dias",
-      "team": "South Goa United Club of Sports & Culture ",
-      "goals": 1
-    },
-    {
-      "player": "AYAANSH MATHUR",
-      "team": "Rudra FC",
-      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-12T15:33:15.330Z"
+  "updatedAt": "2026-12-13T14:22:24.874Z"
 }
