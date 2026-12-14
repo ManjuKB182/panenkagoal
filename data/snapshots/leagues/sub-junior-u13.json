@@ -1022,14 +1022,14 @@
               "pos": 1,
               "team": "Shillong Lajong FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_8012-logo_small-1795593490.png",
-              "played": 1,
-              "won": 1,
+              "played": 2,
+              "won": 2,
               "drawn": 0,
               "lost": 0,
-              "gf": 3,
-              "ga": 2,
-              "gd": 1,
-              "points": 3
+              "gf": 8,
+              "ga": 4,
+              "gd": 4,
+              "points": 6
             },
             {
               "pos": 2,
@@ -1048,13 +1048,13 @@
               "pos": 3,
               "team": "BBFS Shillong",
               "logo": "https://aiff.b-cdn.net/logos/sm_19106-logo_small-1732173293.png",
-              "played": 0,
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "lost": 1,
+              "gf": 2,
+              "ga": 5,
+              "gd": -3,
               "points": 0
             }
           ]
@@ -1334,9 +1334,19 @@
   ],
   "scorers": [
     {
+      "player": "Darren Jason Nongpyiur",
+      "team": "Shillong Lajong FC",
+      "goals": 4
+    },
+    {
       "player": "MRITYUMJAY ROHIT MITHAPRA",
       "team": "MUM - Dsouza Football Academy",
       "goals": 4
+    },
+    {
+      "player": "Moirangthem Yaiphaba Meetei",
+      "team": "Kickstart FC Karnataka",
+      "goals": 3
     },
     {
       "player": "Rydyn Shannon Lobo",
@@ -1347,17 +1357,7 @@
       "player": "Hitaansh Khatri",
       "team": "Sports Mania",
       "goals": 3
-    },
-    {
-      "player": "Moirangthem Yaiphaba Meetei",
-      "team": "Kickstart FC Karnataka",
-      "goals": 3
-    },
-    {
-      "player": "GIDEON KHYLLEP",
-      "team": "Rangdajied United Football Club",
-      "goals": 2
     }
   ],
-  "updatedAt": "2026-12-14T06:17:08.581Z"
+  "updatedAt": "2026-12-14T06:26:08.318Z"
 }
