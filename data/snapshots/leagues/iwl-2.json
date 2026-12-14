@@ -434,7 +434,9 @@
       "kickoff": "2026-12-14T19:30:00+05:30",
       "home": "JAKREM SPORTS CLUB",
       "away": "Kemp Football Club",
-      "status": "scheduled",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "ft",
       "venue": "DULER STADIUM, GOA",
       "round": "Final Round"
     },
@@ -924,5 +926,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-14T16:17:00.298Z"
+  "updatedAt": "2026-12-14T16:21:18.821Z"
 }
