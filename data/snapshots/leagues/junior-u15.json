@@ -1243,182 +1243,187 @@
   "fixtures": [
     {
       "id": "aiff-78984",
-      "kickoff": "2026-12-12T05:30:00.000Z",
-      "home": "Community Football Club India ",
       "away": "Rudra FC",
-      "homeScore": 3,
-      "awayScore": 1,
+      "home": "Community Football Club India ",
+      "venue": "Neville D'souza Ground, Bandra",
       "status": "ft",
-      "venue": "Neville D'souza Ground, Bandra"
+      "kickoff": "2026-12-12T05:30:00.000Z",
+      "awayScore": 1,
+      "homeScore": 3
     },
     {
       "id": "aiff-78960",
-      "kickoff": "2026-12-12T10:15:00.000Z",
-      "home": "Dempo Sports Club",
       "away": "South Goa United Club of Sports & Culture ",
-      "homeScore": 0,
-      "awayScore": 2,
+      "home": "Dempo Sports Club",
+      "venue": "Dempo Academy Ground, Ella Old Goa",
       "status": "ft",
-      "venue": "Dempo Academy Ground, Ella Old Goa"
+      "kickoff": "2026-12-12T10:15:00.000Z",
+      "awayScore": 2,
+      "homeScore": 0
     },
     {
       "id": "aiff-79273",
-      "kickoff": "2026-12-13T03:00:00.000Z",
-      "home": "The Sports School",
       "away": "Bangalore City FC",
-      "homeScore": 1,
-      "awayScore": 8,
+      "home": "The Sports School",
+      "venue": "The Sports School",
       "status": "ft",
-      "venue": "The Sports School"
+      "kickoff": "2026-12-13T03:00:00.000Z",
+      "awayScore": 8,
+      "homeScore": 1
     },
     {
       "id": "aiff-79018",
-      "kickoff": "2026-12-13T04:30:00.000Z",
-      "home": "Mumbai Soccer Prodigies",
       "away": "Sporting Club de Thane ",
-      "homeScore": 2,
-      "awayScore": 3,
+      "home": "Mumbai Soccer Prodigies",
+      "venue": "Neville D'souza Ground, Bandra",
       "status": "ft",
-      "venue": "Neville D'souza Ground, Bandra"
+      "kickoff": "2026-12-13T04:30:00.000Z",
+      "awayScore": 3,
+      "homeScore": 2
     },
     {
       "id": "aiff-79272",
-      "kickoff": "2026-12-13T06:00:00.000Z",
-      "home": "Young Blues Elite FC",
       "away": "MINERVA ACADEMY FC BENGALURU",
-      "homeScore": 9,
-      "awayScore": 2,
+      "home": "Young Blues Elite FC",
+      "venue": "The Sports School",
       "status": "ft",
-      "venue": "The Sports School"
+      "kickoff": "2026-12-13T06:00:00.000Z",
+      "awayScore": 2,
+      "homeScore": 9
     },
     {
       "id": "aiff-79269",
-      "kickoff": "2026-12-14T07:30:00.000Z",
-      "home": "Sports Mania",
       "away": "Young Steps Academy",
-      "homeScore": 5,
-      "awayScore": 1,
+      "home": "Sports Mania",
+      "venue": "Hotfut Bavdhan",
       "status": "ft",
-      "venue": "Hotfut Bavdhan"
+      "kickoff": "2026-12-14T07:30:00.000Z",
+      "awayScore": 1,
+      "homeScore": 5
     },
     {
       "id": "aiff-79360",
-      "kickoff": "2026-12-14T08:30:00.000Z",
-      "home": "Real Kashmir FC",
       "away": "Mother's Pride Football Academy",
-      "homeScore": 2,
-      "awayScore": 4,
+      "home": "Real Kashmir FC",
+      "venue": "TRC Football Stadium, Srinagar",
       "status": "ft",
-      "venue": "TRC Football Stadium, Srinagar"
+      "kickoff": "2026-12-14T08:30:00.000Z",
+      "awayScore": 4,
+      "homeScore": 2
     },
     {
       "id": "aiff-79002",
-      "kickoff": "2026-12-14T10:00:00.000Z",
-      "home": "Altius International Football Academy - AIFA",
       "away": "New Football Club Kerala",
-      "homeScore": 3,
-      "awayScore": 1,
+      "home": "Altius International Football Academy - AIFA",
+      "venue": "AIFA Ground, Koppam",
       "status": "ft",
-      "venue": "AIFA Ground, Koppam"
+      "kickoff": "2026-12-14T10:00:00.000Z",
+      "awayScore": 1,
+      "homeScore": 3
     },
     {
       "id": "aiff-78963",
-      "kickoff": "2026-12-14T13:30:00.000Z",
-      "home": "Kickstart FC Karnataka",
       "away": "Roots Football Club",
+      "home": "Kickstart FC Karnataka",
+      "venue": "Kickstart kannuru Ground",
       "status": "scheduled",
-      "venue": "Kickstart kannuru Ground"
+      "kickoff": "2026-12-14T13:30:00.000Z"
     },
     {
       "id": "aiff-78991",
-      "kickoff": "2026-12-15T02:30:00.000Z",
-      "home": "Lushai Corner FA",
       "away": "PEHLUM LAMHIL LAWM",
+      "home": "Lushai Corner FA",
+      "venue": "Durtlang Football Stadium",
       "status": "scheduled",
-      "venue": "Durtlang Football Stadium"
+      "kickoff": "2026-12-15T02:30:00.000Z"
     },
     {
       "id": "aiff-78964",
-      "kickoff": "2026-12-15T05:00:00.000Z",
-      "home": "Conscient Football Bangalore",
       "away": "South United FC",
+      "home": "Conscient Football Bangalore",
+      "venue": "SUFC Ulsoor",
       "status": "scheduled",
-      "venue": "SUFC Ulsoor"
+      "kickoff": "2026-12-15T05:00:00.000Z"
     },
     {
       "id": "aiff-79005",
-      "kickoff": "2026-12-15T05:30:00.000Z",
-      "home": "Lenruol Football Club",
       "away": "North East United FC",
+      "home": "Lenruol Football Club",
+      "venue": "Karara Stadium",
       "status": "scheduled",
-      "venue": "Karara Stadium"
+      "kickoff": "2026-12-15T05:30:00.000Z"
     },
     {
       "id": "aiff-78969",
-      "kickoff": "2026-12-15T07:15:00.000Z",
-      "home": "Shillong Lajong FC",
       "away": "Little Star Academy",
+      "home": "Shillong Lajong FC",
+      "venue": "MFA Ground",
       "status": "scheduled",
-      "venue": "MFA Ground"
+      "kickoff": "2026-12-15T07:15:00.000Z"
     },
     {
       "id": "aiff-79361",
-      "kickoff": "2026-12-15T08:30:00.000Z",
-      "home": "Mother's Pride Football Academy",
       "away": "J&K Sports Council Football Academy Srinagar",
+      "home": "Mother's Pride Football Academy",
+      "venue": "TRC Football Stadium, Srinagar",
       "status": "scheduled",
-      "venue": "TRC Football Stadium, Srinagar"
+      "kickoff": "2026-12-15T08:30:00.000Z"
     },
     {
       "id": "aiff-78985",
-      "kickoff": "2026-12-16T02:00:00.000Z",
-      "home": "Rudra FC",
       "away": "Maharashtra Oranje FC",
+      "home": "Rudra FC",
+      "venue": "Neville D'souza Ground, Bandra",
       "status": "scheduled",
-      "venue": "Neville D'souza Ground, Bandra"
+      "kickoff": "2026-12-16T02:00:00.000Z"
     },
     {
       "id": "aiff-79019",
-      "kickoff": "2026-12-16T10:15:00.000Z",
-      "home": "MUM - Dsouza Football Academy",
       "away": "Mumbai Soccer Prodigies",
+      "home": "MUM - Dsouza Football Academy",
+      "venue": "Neville D'souza Ground, Bandra",
       "status": "scheduled",
-      "venue": "Neville D'souza Ground, Bandra"
+      "kickoff": "2026-12-16T10:15:00.000Z"
     },
     {
       "id": "aiff-79020",
-      "kickoff": "2026-12-16T10:30:00.000Z",
-      "home": "Sporting Club de Thane ",
       "away": "Bravo Football",
+      "home": "Sporting Club de Thane ",
+      "venue": "All Saints Turf, Bhiwandi",
       "status": "scheduled",
-      "venue": "All Saints Turf, Bhiwandi"
+      "kickoff": "2026-12-16T10:30:00.000Z"
     },
     {
       "id": "aiff-79274",
-      "kickoff": "2026-12-16T12:30:00.000Z",
-      "home": "Bangalore City FC",
       "away": "Young Blues Elite FC",
+      "home": "Bangalore City FC",
+      "venue": "BCFC Ground",
       "status": "scheduled",
-      "venue": "BCFC Ground"
+      "kickoff": "2026-12-16T12:30:00.000Z"
     },
     {
       "id": "aiff-79362",
-      "kickoff": "2026-12-17T08:30:00.000Z",
-      "home": "J&K Sports Council Football Academy Srinagar",
       "away": "Namdhari Sports Academy",
+      "home": "J&K Sports Council Football Academy Srinagar",
+      "venue": "TRC Football Stadium, Srinagar",
       "status": "scheduled",
-      "venue": "TRC Football Stadium, Srinagar"
+      "kickoff": "2026-12-17T08:30:00.000Z"
     },
     {
       "id": "aiff-78966",
-      "kickoff": "2026-12-17T14:00:00.000Z",
-      "home": "Roots Football Club",
       "away": "Conscient Football Bangalore",
+      "home": "Roots Football Club",
+      "venue": "HAL Ground",
       "status": "scheduled",
-      "venue": "HAL Ground"
+      "kickoff": "2026-12-17T14:00:00.000Z"
     }
   ],
   "scorers": [
+    {
+      "player": "Aaron  Joseph Jimmy",
+      "team": "Kickstart FC Karnataka",
+      "goals": 3
+    },
     {
       "player": "Arth Chandramoorthy",
       "team": "Bangalore City FC",
@@ -1438,12 +1443,7 @@
       "player": "Mano Janvrin",
       "team": "Young Blues Elite FC",
       "goals": 3
-    },
-    {
-      "player": "Aaron  Joseph Jimmy",
-      "team": "Kickstart FC Karnataka",
-      "goals": 2
     }
   ],
-  "updatedAt": "2026-12-14T15:41:29.216Z"
+  "updatedAt": "2026-12-14T15:42:42.426Z"
 }
