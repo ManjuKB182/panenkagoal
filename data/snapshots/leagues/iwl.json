@@ -11,6 +11,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "East Bengal FC",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_EastBengalFClogowebp1_1680264050.png",
+              "played": 6,
+              "won": 5,
+              "drawn": 1,
+              "lost": 0,
+              "gf": 17,
+              "ga": 0,
+              "gd": 17,
+              "points": 16
+            },
+            {
+              "pos": 2,
               "team": "NITA FOOTBALL ACADEMY",
               "logo": "https://aiff.b-cdn.net/uploads/sm_LOGONFBA_1711611548.jpeg",
               "played": 5,
@@ -23,7 +36,7 @@
               "points": 13
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "SETHU, MADURAI",
               "logo": "https://aiff.b-cdn.net/uploads/sm_WhatsAppImage20250812at105652AM_1754986256.jpeg",
               "played": 5,
@@ -33,19 +46,6 @@
               "gf": 14,
               "ga": 2,
               "gd": 12,
-              "points": 13
-            },
-            {
-              "pos": 3,
-              "team": "East Bengal FC",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_EastBengalFClogowebp1_1680264050.png",
-              "played": 5,
-              "won": 4,
-              "drawn": 1,
-              "lost": 0,
-              "gf": 7,
-              "ga": 0,
-              "gd": 7,
               "points": 13
             },
             {
@@ -91,13 +91,13 @@
               "pos": 7,
               "team": "Juba Sangha FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_IMG0350_1660244694.jpg",
-              "played": 6,
+              "played": 7,
               "won": 1,
               "drawn": 0,
-              "lost": 5,
+              "lost": 6,
               "gf": 2,
-              "ga": 28,
-              "gd": -26,
+              "ga": 38,
+              "gd": -36,
               "points": 3
             },
             {
@@ -490,20 +490,20 @@
       "goals": 5
     },
     {
-      "player": "JUANITA AGUADZE",
-      "team": "SETHU, MADURAI",
-      "goals": 4
-    },
-    {
       "player": "VANESSA MBINHO CHIKUPILA",
       "team": "Gokulam Kerala FC",
       "goals": 4
     },
     {
-      "player": "Resty Nanziri",
-      "team": "East Bengal FC",
+      "player": "JUANITA AGUADZE",
+      "team": "SETHU, MADURAI",
+      "goals": 4
+    },
+    {
+      "player": "Monisha Singha",
+      "team": "BBFS Garhwal United Football Club",
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-14T15:17:36.851Z"
+  "updatedAt": "2026-12-14T15:36:26.502Z"
 }
