@@ -213,6 +213,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Thane City FC",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_TCFCLowRes_1679339590.jpg",
+              "played": 1,
+              "won": 1,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 9,
+              "ga": 1,
+              "gd": 8,
+              "points": 3
+            },
+            {
+              "pos": 2,
               "team": "MUM - Dsouza Football Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_DFALogoNew012Copy_1750333655.png",
               "played": 1,
@@ -225,29 +238,16 @@
               "points": 3
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "Mumbai Soccer Prodigies",
               "logo": "https://aiff.b-cdn.net/uploads/sm_MSPFINALLOGO_1782219330.png",
-              "played": 1,
+              "played": 2,
               "won": 0,
               "drawn": 0,
-              "lost": 1,
-              "gf": 0,
-              "ga": 6,
-              "gd": -6,
-              "points": 0
-            },
-            {
-              "pos": 3,
-              "team": "Thane City FC",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_TCFCLowRes_1679339590.jpg",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "lost": 2,
+              "gf": 1,
+              "ga": 15,
+              "gd": -14,
               "points": 0
             }
           ]
@@ -1363,5 +1363,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-14T07:42:10.188Z"
+  "updatedAt": "2026-12-14T07:46:36.207Z"
 }
