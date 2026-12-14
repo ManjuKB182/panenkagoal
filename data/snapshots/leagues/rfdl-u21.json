@@ -5141,9 +5141,33 @@
       "kickoff": "2026-12-14T19:00:00+05:30",
       "home": "Classic Football Academy",
       "away": "Sudeva Delhi FC",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "SSA Ground",
-      "round": "Zonal Group Stage"
+      "round": "Zonal Group Stage",
+      "homeScore": 3,
+      "awayScore": 2,
+      "goals": [
+        {
+          "player": "Ngangom Washington Singh",
+          "team": "Classic Football Academy"
+        },
+        {
+          "player": "Sachin",
+          "team": "Sudeva Delhi FC"
+        },
+        {
+          "player": "Ningthoujam Mukundo Singh",
+          "team": "Sudeva Delhi FC"
+        },
+        {
+          "player": "Ningreiso Kasar",
+          "team": "Classic Football Academy"
+        },
+        {
+          "player": "Sanjoy Katwal",
+          "team": "Classic Football Academy"
+        }
+      ]
     },
     {
       "id": "aiff-78795",
@@ -6186,6 +6210,11 @@
       "goals": 2
     },
     {
+      "player": "Ngangom Washington Singh",
+      "team": "Classic Football Academy",
+      "goals": 2
+    },
+    {
       "team": "Community Football Club India",
       "player": "Vaibhav Bakle",
       "goals": 1
@@ -7071,11 +7100,6 @@
       "goals": 1
     },
     {
-      "team": "Classic Football Academy",
-      "player": "Ngangom Washington Singh",
-      "goals": 1
-    },
-    {
       "team": "Rangdajied United Football Club",
       "player": "Mickypoul Marwein",
       "goals": 1
@@ -7106,10 +7130,30 @@
       "goals": 1
     },
     {
+      "player": "Sachin",
+      "team": "Sudeva Delhi FC",
+      "goals": 1
+    },
+    {
+      "player": "Ningthoujam Mukundo Singh",
+      "team": "Sudeva Delhi FC",
+      "goals": 1
+    },
+    {
+      "player": "Ningreiso Kasar",
+      "team": "Classic Football Academy",
+      "goals": 1
+    },
+    {
+      "player": "Sanjoy Katwal",
+      "team": "Classic Football Academy",
+      "goals": 1
+    },
+    {
       "player": "Aiborlang Kharjahrin",
       "team": "Shillong Lajong FC",
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-14T15:57:21.481Z"
+  "updatedAt": "2026-12-14T16:01:32.011Z"
 }
