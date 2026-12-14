@@ -906,7 +906,9 @@
       "away": "Punjab FC",
       "homeShort": "KBFC",
       "awayShort": "PFC",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
       "venue": "Jawaharlal Nehru Stadium, Kochi",
       "round": "Match 53"
     },
@@ -2502,5 +2504,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-13T17:22:17.768Z"
+  "updatedAt": "2026-12-14T14:01:21.378Z"
 }
