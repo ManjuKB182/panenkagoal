@@ -329,31 +329,31 @@
             },
             {
               "pos": 4,
-              "team": "Youth Welfare Club, Thambalkhong, Imphal",
-              "logo": "https://administrator.the-aiff.com/uploads/sm_ywclogo_1576738900.jpg",
-              "played": 1,
-              "won": 0,
+              "team": "SESA Football Academy",
+              "logo": "https://administrator.the-aiff.com/uploads/sm_SFANewLogo_1658138240.png",
+              "played": 2,
+              "won": 1,
               "drawn": 0,
               "lost": 1,
-              "gf": 0,
-              "ga": 2,
-              "gd": -2,
-              "points": 0,
-              "form": "L"
+              "gf": 3,
+              "ga": 7,
+              "gd": -4,
+              "points": 3,
+              "form": "LW"
             },
             {
               "pos": 5,
-              "team": "SESA Football Academy",
-              "logo": "https://administrator.the-aiff.com/uploads/sm_SFANewLogo_1658138240.png",
-              "played": 1,
+              "team": "Youth Welfare Club, Thambalkhong, Imphal",
+              "logo": "https://administrator.the-aiff.com/uploads/sm_ywclogo_1576738900.jpg",
+              "played": 2,
               "won": 0,
               "drawn": 0,
-              "lost": 1,
+              "lost": 2,
               "gf": 1,
-              "ga": 6,
-              "gd": -5,
+              "ga": 4,
+              "gd": -3,
               "points": 0,
-              "form": "L"
+              "form": "LL"
             },
             {
               "pos": 6,
@@ -423,7 +423,9 @@
       "kickoff": "2026-12-14T15:00:00+05:30",
       "home": "Youth Welfare Club, Thambalkhong, Imphal",
       "away": "SESA Football Academy",
-      "status": "scheduled",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "ft",
       "venue": "DULER STADIUM, GOA",
       "round": "Final Round"
     },
@@ -922,5 +924,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-14T05:07:03.737Z"
+  "updatedAt": "2026-12-14T11:47:05.199Z"
 }
