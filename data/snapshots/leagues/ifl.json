@@ -341,8 +341,10 @@
       "away": "FC Bengaluru United",
       "home": "Rajasthan United Football Club",
       "venue": "Vidyadhar Nagar Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-14T09:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-14T09:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "id": "aiff-75346",
@@ -500,5 +502,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-14T11:57:03.267Z"
+  "updatedAt": "2026-12-14T12:11:19.333Z"
 }
