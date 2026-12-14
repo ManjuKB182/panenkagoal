@@ -301,6 +301,20 @@
             },
             {
               "pos": 2,
+              "team": "Kemp Football Club",
+              "logo": "https://administrator.the-aiff.com/uploads/sm_KempFinalColorPNG_1660214685.png",
+              "played": 2,
+              "won": 1,
+              "drawn": 1,
+              "lost": 0,
+              "gf": 8,
+              "ga": 3,
+              "gd": 5,
+              "points": 4,
+              "form": "WD"
+            },
+            {
+              "pos": 3,
               "team": "Sporting Club Bacaim",
               "logo": "https://administrator.the-aiff.com/uploads/sm_Logo_1649158170.jpg",
               "played": 2,
@@ -311,20 +325,6 @@
               "ga": 1,
               "gd": 2,
               "points": 4,
-              "form": "WD"
-            },
-            {
-              "pos": 3,
-              "team": "Kemp Football Club",
-              "logo": "https://administrator.the-aiff.com/uploads/sm_KempFinalColorPNG_1660214685.png",
-              "played": 1,
-              "won": 1,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 6,
-              "ga": 1,
-              "gd": 5,
-              "points": 3,
               "form": "WD"
             },
             {
@@ -343,6 +343,19 @@
             },
             {
               "pos": 5,
+              "team": "JAKREM SPORTS CLUB",
+              "played": 2,
+              "won": 0,
+              "drawn": 1,
+              "lost": 1,
+              "gf": 2,
+              "ga": 8,
+              "gd": -6,
+              "points": 1,
+              "form": "LD"
+            },
+            {
+              "pos": 6,
               "team": "Youth Welfare Club, Thambalkhong, Imphal",
               "logo": "https://administrator.the-aiff.com/uploads/sm_ywclogo_1576738900.jpg",
               "played": 2,
@@ -354,19 +367,6 @@
               "gd": -3,
               "points": 0,
               "form": "LL"
-            },
-            {
-              "pos": 6,
-              "team": "JAKREM SPORTS CLUB",
-              "played": 1,
-              "won": 0,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 0,
-              "ga": 6,
-              "gd": -6,
-              "points": 0,
-              "form": "LD"
             }
           ]
         }
@@ -881,6 +881,11 @@
       "goals": 17
     },
     {
+      "player": "Puja Pachi",
+      "team": "Kemp Football Club",
+      "goals": 6
+    },
+    {
       "player": "Kai Rumi",
       "team": "United Kolkata Sports Club",
       "goals": 6
@@ -906,11 +911,6 @@
       "goals": 5
     },
     {
-      "player": "Puja Pachi",
-      "team": "Kemp Football Club",
-      "goals": 4
-    },
-    {
       "player": "Arya More",
       "team": "Sporting Club Bacaim",
       "goals": 4
@@ -926,5 +926,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-14T16:21:18.821Z"
+  "updatedAt": "2026-12-14T16:22:53.587Z"
 }
