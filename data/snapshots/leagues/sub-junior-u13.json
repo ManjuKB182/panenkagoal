@@ -1232,8 +1232,10 @@
       "away": "The Sports School",
       "home": "South United FC",
       "venue": "SUFC ULSOOR",
-      "status": "scheduled",
-      "kickoff": "2026-12-14T05:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-14T05:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1
     },
     {
       "id": "aiff-79041",
@@ -1361,5 +1363,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-14T07:32:14.034Z"
+  "updatedAt": "2026-12-14T07:36:08.860Z"
 }
