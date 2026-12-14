@@ -5063,78 +5063,78 @@
     },
     {
       "id": "aiff-78785",
-      "kickoff": "2026-12-13T08:30:00+05:30",
-      "home": "Reliance Foundation Young Champs",
       "away": "SESA Football Academy",
-      "status": "ft",
-      "venue": "Sesa Football Academy, Thivim",
-      "round": "Zonal Group Stage",
-      "homeScore": 1,
-      "awayScore": 2,
+      "home": "Reliance Foundation Young Champs",
       "goals": [
         {
-          "player": "Likson Rebelo",
-          "team": "SESA Football Academy"
+          "team": "SESA Football Academy",
+          "player": "Likson Rebelo"
         },
         {
-          "player": "Likson Rebelo",
-          "team": "SESA Football Academy"
+          "team": "SESA Football Academy",
+          "player": "Likson Rebelo"
         }
-      ]
+      ],
+      "round": "Zonal Group Stage",
+      "venue": "Sesa Football Academy, Thivim",
+      "status": "ft",
+      "kickoff": "2026-12-13T08:30:00+05:30",
+      "awayScore": 2,
+      "homeScore": 1
     },
     {
       "id": "aiff-78786",
-      "kickoff": "2026-12-13T15:45:00+05:30",
-      "home": "Maharashtra Oranje FC",
       "away": "FC Goa",
-      "status": "ft",
-      "venue": "Vagator Parish Football Ground",
-      "round": "Zonal Group Stage",
-      "homeScore": 2,
-      "awayScore": 3,
+      "home": "Maharashtra Oranje FC",
       "goals": [
         {
-          "player": "Shawn Franxer Fernandes",
-          "team": "FC Goa"
+          "team": "FC Goa",
+          "player": "Shawn Franxer Fernandes"
         },
         {
-          "player": "Kaustubh Ajitkumar Shinde",
-          "team": "Maharashtra Oranje FC"
+          "team": "Maharashtra Oranje FC",
+          "player": "Kaustubh Ajitkumar Shinde"
         },
         {
-          "player": "Arya Upadhyaya",
-          "team": "Maharashtra Oranje FC"
+          "team": "Maharashtra Oranje FC",
+          "player": "Arya Upadhyaya"
         },
         {
-          "player": "Asher Rebello",
-          "team": "FC Goa"
+          "team": "FC Goa",
+          "player": "Asher Rebello"
         },
         {
-          "player": "Asher Franz Rodrigues",
-          "team": "FC Goa"
+          "team": "FC Goa",
+          "player": "Asher Franz Rodrigues"
         }
-      ]
+      ],
+      "round": "Zonal Group Stage",
+      "venue": "Vagator Parish Football Ground",
+      "status": "ft",
+      "kickoff": "2026-12-13T15:45:00+05:30",
+      "awayScore": 3,
+      "homeScore": 2
     },
     {
       "id": "aiff-78787",
-      "kickoff": "2026-12-13T15:45:00+05:30",
-      "home": "Mumbai City FC",
       "away": "Dempo Sports Club",
-      "status": "ft",
-      "venue": "Sesa Football Academy, Thivim",
-      "round": "Zonal Group Stage",
-      "homeScore": 1,
-      "awayScore": 1,
+      "home": "Mumbai City FC",
       "goals": [
         {
-          "player": "Murphy Fernandes",
-          "team": "Dempo Sports Club"
+          "team": "Dempo Sports Club",
+          "player": "Murphy Fernandes"
         },
         {
-          "player": "Agastya",
-          "team": "Mumbai City FC"
+          "team": "Mumbai City FC",
+          "player": "Agastya"
         }
-      ]
+      ],
+      "round": "Zonal Group Stage",
+      "venue": "Sesa Football Academy, Thivim",
+      "status": "ft",
+      "kickoff": "2026-12-13T15:45:00+05:30",
+      "awayScore": 1,
+      "homeScore": 1
     },
     {
       "id": "aiff-78795",
@@ -5591,13 +5591,13 @@
       "goals": 9
     },
     {
-      "player": "Murphy Fernandes",
       "team": "Dempo Sports Club",
+      "player": "Murphy Fernandes",
       "goals": 8
     },
     {
-      "player": "Likson Rebelo",
       "team": "SESA Football Academy",
+      "player": "Likson Rebelo",
       "goals": 7
     },
     {
@@ -5631,8 +5631,8 @@
       "goals": 5
     },
     {
-      "player": "Shawn Franxer Fernandes",
       "team": "FC Goa",
+      "player": "Shawn Franxer Fernandes",
       "goals": 5
     },
     {
@@ -5736,8 +5736,8 @@
       "goals": 3
     },
     {
-      "player": "Agastya",
       "team": "Mumbai City FC",
+      "player": "Agastya",
       "goals": 3
     },
     {
@@ -5771,8 +5771,8 @@
       "goals": 3
     },
     {
-      "player": "Asher Franz Rodrigues",
       "team": "FC Goa",
+      "player": "Asher Franz Rodrigues",
       "goals": 3
     },
     {
@@ -7091,18 +7091,23 @@
       "goals": 1
     },
     {
+      "team": "Maharashtra Oranje FC",
       "player": "Kaustubh Ajitkumar Shinde",
-      "team": "Maharashtra Oranje FC",
       "goals": 1
     },
     {
+      "team": "Maharashtra Oranje FC",
       "player": "Arya Upadhyaya",
-      "team": "Maharashtra Oranje FC",
       "goals": 1
     },
     {
-      "player": "Asher Rebello",
       "team": "FC Goa",
+      "player": "Asher Rebello",
+      "goals": 1
+    },
+    {
+      "player": "Aiborlang Kharjahrin",
+      "team": "Shillong Lajong FC",
       "goals": 1
     },
     {
@@ -7111,5 +7116,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-14T04:46:42.956Z"
+  "updatedAt": "2026-12-14T04:47:53.396Z"
 }
