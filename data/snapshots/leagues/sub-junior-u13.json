@@ -1214,8 +1214,10 @@
       "away": "BBFS Shillong",
       "home": "Shillong Lajong FC",
       "venue": "Nongkrem Football Ground",
-      "status": "scheduled",
-      "kickoff": "2026-12-14T04:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-14T04:00:00.000Z",
+      "homeScore": 5,
+      "awayScore": 2
     },
     {
       "id": "aiff-79024",
@@ -1359,5 +1361,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-14T06:27:00.685Z"
+  "updatedAt": "2026-12-14T06:31:15.939Z"
 }
