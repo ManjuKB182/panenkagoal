@@ -490,6 +490,32 @@
             },
             {
               "pos": 2,
+              "team": "The Sports School",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_TSSLOGO_1721190499.png",
+              "played": 1,
+              "won": 0,
+              "drawn": 1,
+              "lost": 0,
+              "gf": 1,
+              "ga": 1,
+              "gd": 0,
+              "points": 1
+            },
+            {
+              "pos": 3,
+              "team": "South United FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11949-logo_small-1658233791.jpg",
+              "played": 1,
+              "won": 0,
+              "drawn": 1,
+              "lost": 0,
+              "gf": 1,
+              "ga": 1,
+              "gd": 0,
+              "points": 1
+            },
+            {
+              "pos": 4,
               "team": "Conscient Football Bangalore",
               "logo": "https://aiff.b-cdn.net/logos/sm_13743-logo_small-1721892224.jpeg",
               "played": 1,
@@ -499,32 +525,6 @@
               "gf": 0,
               "ga": 10,
               "gd": -10,
-              "points": 0
-            },
-            {
-              "pos": 3,
-              "team": "South United FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11949-logo_small-1658233791.jpg",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
-              "pos": 4,
-              "team": "The Sports School",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_TSSLOGO_1721190499.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
               "points": 0
             }
           ]
@@ -1224,8 +1224,10 @@
       "away": "Thane City FC",
       "home": "Mumbai Soccer Prodigies",
       "venue": "Cooperage Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-14T05:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-14T05:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 9
     },
     {
       "id": "aiff-79068",
@@ -1363,5 +1365,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-14T08:02:04.193Z"
+  "updatedAt": "2026-12-14T08:06:04.777Z"
 }
