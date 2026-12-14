@@ -345,34 +345,34 @@
           "rows": [
             {
               "pos": 1,
-              "team": "City FC Pune",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_CITYFCLOGO2021_1658769379.png",
-              "played": 0,
-              "won": 0,
+              "team": "Rising Pune F.C.",
+              "logo": "https://aiff.b-cdn.net/logos/sm_13535-logo_small-1732603147.jpg",
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gf": 3,
+              "ga": 2,
+              "gd": 1,
+              "points": 3
             },
             {
               "pos": 2,
-              "team": "PUNE-UKM Kothrud FC",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_2420095074290820877632649863656194077511089n_1670578129.jpg",
-              "played": 0,
+              "team": "City FC Pune",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_CITYFCLOGO2021_1658769379.png",
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "lost": 1,
+              "gf": 2,
+              "ga": 3,
+              "gd": -1,
               "points": 0
             },
             {
               "pos": 3,
-              "team": "Rising Pune F.C.",
-              "logo": "https://aiff.b-cdn.net/logos/sm_13535-logo_small-1732603147.jpg",
+              "team": "PUNE-UKM Kothrud FC",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_2420095074290820877632649863656194077511089n_1670578129.jpg",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -1365,5 +1365,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-14T12:26:16.342Z"
+  "updatedAt": "2026-12-14T12:27:11.288Z"
 }
