@@ -1356,8 +1356,10 @@
       "away": "North East United FC",
       "home": "Lenruol Football Club",
       "venue": "Karara Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-15T05:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-15T05:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 7
     },
     {
       "id": "aiff-78969",
@@ -1491,5 +1493,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-15T07:42:30.754Z"
+  "updatedAt": "2026-12-15T08:06:22.232Z"
 }
