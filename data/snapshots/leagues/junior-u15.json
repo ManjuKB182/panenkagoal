@@ -458,6 +458,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "South United FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11949-logo_small-1658233791.jpg",
+              "played": 1,
+              "won": 1,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 14,
+              "ga": 1,
+              "gd": 13,
+              "points": 3
+            },
+            {
+              "pos": 2,
               "team": "Kickstart FC Karnataka",
               "logo": "https://aiff.b-cdn.net/logos/sm_12772-logo_small-1683175136.png",
               "played": 1,
@@ -470,7 +483,7 @@
               "points": 3
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "Roots Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_rootsfootballpng200x200_1659611505.png",
               "played": 1,
@@ -483,22 +496,9 @@
               "points": 0
             },
             {
-              "pos": 3,
+              "pos": 4,
               "team": "Conscient Football",
               "logo": "https://aiff.b-cdn.net/uploads/sm_50PERCENTGRAY_1748928217.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
-              "pos": 4,
-              "team": "South United FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11949-logo_small-1658233791.jpg",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -1489,5 +1489,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-15T06:52:26.072Z"
+  "updatedAt": "2026-12-15T07:01:33.764Z"
 }
