@@ -1310,8 +1310,10 @@
       "away": "Conscient Football",
       "home": "Bhaichung Bhutia Football Schools- Delhi",
       "venue": "Conscient Sports Arena",
-      "status": "scheduled",
-      "kickoff": "2026-12-15T07:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-15T07:30:00.000Z",
+      "homeScore": 3,
+      "awayScore": 2
     },
     {
       "id": "aiff-79367",
@@ -1413,5 +1415,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-15T10:07:18.363Z"
+  "updatedAt": "2026-12-15T10:11:35.344Z"
 }
