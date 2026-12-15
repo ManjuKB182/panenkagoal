@@ -112,6 +112,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Northern United Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_fc_1677561965.jpg",
+              "played": 1,
+              "won": 1,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 3,
+              "ga": 0,
+              "gd": 3,
+              "points": 3
+            },
+            {
+              "pos": 2,
               "team": "Bhaichung Bhutia Football Schools- Delhi",
               "logo": "https://aiff.b-cdn.net/uploads/sm_BBFSLogo_1577530334.png",
               "played": 1,
@@ -124,7 +137,7 @@
               "points": 3
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "Conscient Football",
               "logo": "https://aiff.b-cdn.net/uploads/sm_50PERCENTGRAY_1748928217.png",
               "played": 1,
@@ -137,29 +150,16 @@
               "points": 0
             },
             {
-              "pos": 3,
+              "pos": 4,
               "team": "Juba Sangha FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_IMG0350_1660244694.jpg",
-              "played": 0,
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
-              "pos": 4,
-              "team": "Northern United Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_fc_1677561965.jpg",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 3,
+              "gd": -3,
               "points": 0
             }
           ]
@@ -1412,10 +1412,10 @@
       "goals": 4
     },
     {
-      "player": "Rydyn Shannon Lobo",
-      "team": "Community Football Club India ",
+      "player": "Aniketh Satish",
+      "team": "Rising Pune F.C.",
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-15T11:12:25.943Z"
+  "updatedAt": "2026-12-15T11:31:25.689Z"
 }
