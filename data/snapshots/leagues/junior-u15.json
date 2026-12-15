@@ -1014,28 +1014,28 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Lenruol Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_lenruolfc_1689187869.png",
-              "played": 0,
-              "won": 0,
+              "team": "North East United FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11042-logo_small-1576475847.png",
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gf": 7,
+              "ga": 2,
+              "gd": 5,
+              "points": 3
             },
             {
               "pos": 2,
-              "team": "North East United FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11042-logo_small-1576475847.png",
-              "played": 0,
+              "team": "Lenruol Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_lenruolfc_1689187869.png",
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "lost": 1,
+              "gf": 2,
+              "ga": 7,
+              "gd": -5,
               "points": 0
             },
             {
@@ -1491,5 +1491,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-15T07:37:31.338Z"
+  "updatedAt": "2026-12-15T07:41:26.291Z"
 }
