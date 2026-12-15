@@ -1294,8 +1294,8 @@
       "venue": "Madan Syiem Ground, Mylliem , Shillong",
       "status": "ft",
       "kickoff": "2026-12-15T06:30:00.000Z",
-      "homeScore": 0,
-      "awayScore": 9
+      "awayScore": 9,
+      "homeScore": 0
     },
     {
       "id": "aiff-79039",
@@ -1388,6 +1388,11 @@
   ],
   "scorers": [
     {
+      "player": "Darren Jason Nongpyiur",
+      "team": "Shillong Lajong FC",
+      "goals": 4
+    },
+    {
       "player": "Sarthak Pawar",
       "team": "Maharashtra Oranje FC",
       "goals": 4
@@ -1403,15 +1408,10 @@
       "goals": 4
     },
     {
-      "player": "Darren Jason Nongpyiur",
-      "team": "Shillong Lajong FC",
-      "goals": 4
-    },
-    {
       "player": "Aniketh Satish",
       "team": "Rising Pune F.C.",
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-15T09:11:12.391Z"
+  "updatedAt": "2026-12-15T09:12:11.223Z"
 }
