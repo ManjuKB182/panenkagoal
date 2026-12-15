@@ -490,8 +490,8 @@
             },
             {
               "pos": 2,
-              "team": "The Sports School",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_TSSLOGO_1721190499.png",
+              "team": "South United FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11949-logo_small-1658233791.jpg",
               "played": 1,
               "won": 0,
               "drawn": 1,
@@ -503,8 +503,8 @@
             },
             {
               "pos": 3,
-              "team": "South United FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11949-logo_small-1658233791.jpg",
+              "team": "The Sports School",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_TSSLOGO_1721190499.png",
               "played": 1,
               "won": 0,
               "drawn": 1,
@@ -1392,6 +1392,62 @@
       "venue": "Cooperage Ground",
       "status": "scheduled",
       "kickoff": "2026-12-18T07:30:00.000Z"
+    },
+    {
+      "id": "aiff-79162",
+      "kickoff": "2026-12-18T04:30:00.000Z",
+      "home": "Bangalore City FC",
+      "away": "Kickstart FC Karnataka",
+      "status": "scheduled",
+      "venue": "SPORTSWEB-BCFC "
+    },
+    {
+      "id": "aiff-79054",
+      "kickoff": "2026-12-18T06:30:00.000Z",
+      "home": "Little Star Academy",
+      "away": "Rangdajied United Football Club",
+      "status": "scheduled",
+      "venue": "Madan Syiem Ground, Mylliem , Shillong"
+    },
+    {
+      "id": "aiff-79161",
+      "kickoff": "2026-12-18T09:00:00.000Z",
+      "home": "Kodagu FC",
+      "away": "Snipers Football Club",
+      "status": "scheduled",
+      "venue": "CSE Ground 1"
+    },
+    {
+      "id": "aiff-79368",
+      "kickoff": "2026-12-18T09:30:00.000Z",
+      "home": "Juba Sangha FC",
+      "away": "Bhaichung Bhutia Football Schools- Delhi",
+      "status": "scheduled",
+      "venue": "Juba Sangha FC Ground, Sec 163, Noida"
+    },
+    {
+      "id": "aiff-79076",
+      "kickoff": "2026-12-19T10:00:00.000Z",
+      "home": "Altius International Football Academy - AIFA",
+      "away": "PFC Kerala",
+      "status": "scheduled",
+      "venue": "AIFA Ground Koppam"
+    },
+    {
+      "id": "aiff-79077",
+      "kickoff": "2026-12-19T10:30:00.000Z",
+      "home": "Gokulam Kerala FC",
+      "away": "Muthoot Football Academy",
+      "status": "scheduled",
+      "venue": "Muthoot FA ground, Mongam, Malappuram"
+    },
+    {
+      "id": "aiff-79071",
+      "kickoff": "2026-12-19T14:00:00.000Z",
+      "home": "Roots Football Club",
+      "away": "South United FC",
+      "status": "scheduled",
+      "venue": "HAL FOOTBALL GROUND"
     }
   ],
   "scorers": [
@@ -1421,5 +1477,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-15T13:47:29.866Z"
+  "updatedAt": "2026-12-15T20:13:58.858Z"
 }
