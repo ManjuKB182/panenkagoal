@@ -938,6 +938,19 @@
             },
             {
               "pos": 2,
+              "team": "Bengaluru Football Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8021-logo_small-1578937550.png",
+              "played": 1,
+              "won": 1,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 4,
+              "ga": 0,
+              "gd": 4,
+              "points": 3
+            },
+            {
+              "pos": 3,
               "team": "Sreenidhi Sports Academy",
               "played": 1,
               "won": 1,
@@ -947,19 +960,6 @@
               "ga": 1,
               "gd": 2,
               "points": 3
-            },
-            {
-              "pos": 3,
-              "team": "Bengaluru Football Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_8021-logo_small-1578937550.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
             },
             {
               "pos": 4,
@@ -976,19 +976,6 @@
             },
             {
               "pos": 5,
-              "team": "Kerala United FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_14309-logo_small-1768407135.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
-              "pos": 6,
               "team": "PFC Kerala",
               "logo": "https://aiff.b-cdn.net/uploads/sm_PFCKeralaPngLogo_1747911403.png",
               "played": 1,
@@ -997,6 +984,19 @@
               "lost": 1,
               "gf": 1,
               "ga": 5,
+              "gd": -4,
+              "points": 0
+            },
+            {
+              "pos": 6,
+              "team": "Kerala United FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_14309-logo_small-1768407135.png",
+              "played": 1,
+              "won": 0,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 0,
+              "ga": 4,
               "gd": -4,
               "points": 0
             }
@@ -7259,5 +7259,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-15T11:56:56.671Z"
+  "updatedAt": "2026-12-15T12:07:43.717Z"
 }
