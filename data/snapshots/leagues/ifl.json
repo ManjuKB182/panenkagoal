@@ -359,8 +359,10 @@
       "away": "Gokulam Kerala FC",
       "home": "Chanmari FC",
       "venue": "Rajiv Gandhi Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-15T10:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-15T10:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 3
     },
     {
       "id": "aiff-75348",
@@ -510,5 +512,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-15T12:47:23.694Z"
+  "updatedAt": "2026-12-15T13:11:48.621Z"
 }
