@@ -1660,19 +1660,32 @@
             },
             {
               "pos": 4,
-              "team": "Pune Pioneers F.C.",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_LogoPNGTransparent1_1672215528.png",
-              "played": 7,
-              "won": 1,
+              "team": "Sports Mania",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_PHOTO20241026161637_1734967428.jpg",
+              "played": 8,
+              "won": 2,
               "drawn": 0,
               "lost": 6,
-              "gf": 10,
-              "ga": 27,
-              "gd": -17,
-              "points": 3
+              "gf": 15,
+              "ga": 42,
+              "gd": -27,
+              "points": 6
             },
             {
               "pos": 5,
+              "team": "Pune Pioneers F.C.",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_LogoPNGTransparent1_1672215528.png",
+              "played": 8,
+              "won": 1,
+              "drawn": 0,
+              "lost": 7,
+              "gf": 12,
+              "ga": 31,
+              "gd": -19,
+              "points": 3
+            },
+            {
+              "pos": 6,
               "team": "City FC Pune",
               "logo": "https://aiff.b-cdn.net/uploads/sm_CITYFCLOGO2021_1658769379.png",
               "played": 8,
@@ -1682,19 +1695,6 @@
               "gf": 17,
               "ga": 40,
               "gd": -23,
-              "points": 3
-            },
-            {
-              "pos": 6,
-              "team": "Sports Mania",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_PHOTO20241026161637_1734967428.jpg",
-              "played": 7,
-              "won": 1,
-              "drawn": 0,
-              "lost": 6,
-              "gf": 11,
-              "ga": 40,
-              "gd": -29,
               "points": 3
             }
           ]
@@ -2005,8 +2005,8 @@
             },
             {
               "pos": 5,
-              "team": "Real Kashmir FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
+              "team": "Doon City Football Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
               "played": 2,
               "won": 0,
               "drawn": 0,
@@ -2018,8 +2018,8 @@
             },
             {
               "pos": 6,
-              "team": "Doon City Football Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
+              "team": "Real Kashmir FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 2,
               "won": 0,
               "drawn": 0,
@@ -3346,5 +3346,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-15T11:31:24.768Z"
+  "updatedAt": "2026-12-15T11:32:32.220Z"
 }
