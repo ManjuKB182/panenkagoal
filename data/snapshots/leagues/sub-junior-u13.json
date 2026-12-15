@@ -303,14 +303,14 @@
               "pos": 1,
               "team": "SESA Football Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_SFANewLogo_1658138240.png",
-              "played": 1,
-              "won": 1,
+              "played": 2,
+              "won": 2,
               "drawn": 0,
               "lost": 0,
-              "gf": 4,
+              "gf": 11,
               "ga": 1,
-              "gd": 3,
-              "points": 3
+              "gd": 10,
+              "points": 6
             },
             {
               "pos": 2,
@@ -329,13 +329,13 @@
               "pos": 3,
               "team": "FC Goa",
               "logo": "https://aiff.b-cdn.net/logos/11041-logo-1516860996.png",
-              "played": 0,
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 7,
+              "gd": -7,
               "points": 0
             }
           ]
@@ -1419,5 +1419,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-15T12:32:40.921Z"
+  "updatedAt": "2026-12-15T12:36:35.634Z"
 }
