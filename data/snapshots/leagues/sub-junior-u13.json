@@ -1282,8 +1282,8 @@
       "venue": "SPORTSWEB-BCFC ",
       "status": "ft",
       "kickoff": "2026-12-15T04:30:00.000Z",
-      "homeScore": 9,
-      "awayScore": 0
+      "awayScore": 0,
+      "homeScore": 9
     },
     {
       "id": "aiff-79053",
@@ -1375,11 +1375,11 @@
     },
     {
       "id": "aiff-79040",
-      "kickoff": "2026-12-18T07:30:00.000Z",
-      "home": "Conscient Football Mumbai",
       "away": "SSE BFC Soccer Schools, Mumbai",
+      "home": "Conscient Football Mumbai",
+      "venue": "Cooperage Ground",
       "status": "scheduled",
-      "venue": "Cooperage Ground"
+      "kickoff": "2026-12-18T07:30:00.000Z"
     }
   ],
   "scorers": [
@@ -1409,5 +1409,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-15T07:16:21.130Z"
+  "updatedAt": "2026-12-15T07:17:14.387Z"
 }
