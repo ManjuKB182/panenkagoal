@@ -3211,8 +3211,10 @@
       "away": "Sports Mania",
       "home": "Pune Pioneers F.C.",
       "venue": "Hotfut, Bawdhan",
-      "status": "scheduled",
-      "kickoff": "2026-12-15T09:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-15T09:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 4
     },
     {
       "id": "aiff-77847",
@@ -3346,5 +3348,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-15T12:02:30.743Z"
+  "updatedAt": "2026-12-15T12:06:35.979Z"
 }
