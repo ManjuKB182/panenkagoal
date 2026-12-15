@@ -1346,8 +1346,10 @@
       "away": "South United FC",
       "home": "Conscient Football Bangalore",
       "venue": "SUFC Ulsoor",
-      "status": "scheduled",
-      "kickoff": "2026-12-15T05:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-15T05:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 14
     },
     {
       "id": "aiff-79005",
@@ -1464,30 +1466,30 @@
   ],
   "scorers": [
     {
-      "player": "CHINGLEMBA MONGJAM",
-      "team": "South United FC",
-      "goals": 5
-    },
-    {
       "player": "Rajendar",
       "team": "South United FC",
       "goals": 5
     },
     {
-      "player": "Aaron  Joseph Jimmy",
-      "team": "Kickstart FC Karnataka",
+      "player": "CHINGLEMBA MONGJAM",
+      "team": "South United FC",
+      "goals": 5
+    },
+    {
+      "player": "Efron Dsa",
+      "team": "Community Football Club India ",
       "goals": 3
     },
     {
-      "player": "Yasodhar Macharla",
+      "player": "Arth Chandramoorthy",
       "team": "Bangalore City FC",
       "goals": 3
     },
     {
-      "player": "Mano Janvrin",
-      "team": "Young Blues Elite FC",
+      "player": "Aaron  Joseph Jimmy",
+      "team": "Kickstart FC Karnataka",
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-15T07:02:34.212Z"
+  "updatedAt": "2026-12-15T07:36:24.419Z"
 }
