@@ -925,6 +925,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "FC Madras",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11396-logo_small-1732536353.png",
+              "played": 1,
+              "won": 1,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 5,
+              "ga": 1,
+              "gd": 4,
+              "points": 3
+            },
+            {
+              "pos": 2,
               "team": "Sreenidhi Sports Academy",
               "played": 1,
               "won": 1,
@@ -936,22 +949,9 @@
               "points": 3
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "Bengaluru Football Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_8021-logo_small-1578937550.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
-              "pos": 3,
-              "team": "FC Madras",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11396-logo_small-1732536353.png",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -991,13 +991,13 @@
               "pos": 6,
               "team": "PFC Kerala",
               "logo": "https://aiff.b-cdn.net/uploads/sm_PFCKeralaPngLogo_1747911403.png",
-              "played": 0,
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "lost": 1,
+              "gf": 1,
+              "ga": 5,
+              "gd": -4,
               "points": 0
             }
           ]
@@ -7211,5 +7211,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-15T06:47:12.168Z"
+  "updatedAt": "2026-12-15T06:51:21.091Z"
 }
