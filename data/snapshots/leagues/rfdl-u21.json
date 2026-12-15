@@ -5245,9 +5245,29 @@
       "kickoff": "2026-12-15T19:30:00+05:30",
       "home": "South United FC",
       "away": "Sreenidhi Sports Academy",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "TMK Arena, Vadakkencherry",
-      "round": "Zonal Group Stage"
+      "round": "Zonal Group Stage",
+      "homeScore": 1,
+      "awayScore": 3,
+      "goals": [
+        {
+          "player": "Hemgougun Touthang",
+          "team": "South United FC"
+        },
+        {
+          "player": "Ningthoukhongjam Ronald Singh",
+          "team": "Sreenidhi Sports Academy"
+        },
+        {
+          "player": "Levis Zangminlun",
+          "team": "Sreenidhi Sports Academy"
+        },
+        {
+          "player": "Mirza Abbas Ali Baig",
+          "team": "Sreenidhi Sports Academy"
+        }
+      ]
     },
     {
       "id": "aiff-78808",
@@ -6086,6 +6106,11 @@
       "goals": 2
     },
     {
+      "player": "Hemgougun Touthang",
+      "team": "South United FC",
+      "goals": 2
+    },
+    {
       "team": "South United FC",
       "player": "Ashish Chetry",
       "goals": 2
@@ -6656,11 +6681,6 @@
       "goals": 1
     },
     {
-      "team": "South United FC",
-      "player": "Hemgougun Touthang",
-      "goals": 1
-    },
-    {
       "team": "Sporting Club Delhi",
       "player": "Khanghiamba Khumba",
       "goals": 1
@@ -7174,7 +7194,22 @@
       "team": "BBFS Garhwal Heroes Football Club",
       "player": "Deepjai Sharma",
       "goals": 1
+    },
+    {
+      "player": "Ningthoukhongjam Ronald Singh",
+      "team": "Sreenidhi Sports Academy",
+      "goals": 1
+    },
+    {
+      "player": "Levis Zangminlun",
+      "team": "Sreenidhi Sports Academy",
+      "goals": 1
+    },
+    {
+      "player": "Mirza Abbas Ali Baig",
+      "team": "Sreenidhi Sports Academy",
+      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-15T04:26:50.809Z"
+  "updatedAt": "2026-12-15T04:32:22.762Z"
 }
