@@ -114,26 +114,26 @@
               "pos": 1,
               "team": "Bhaichung Bhutia Football Schools- Delhi",
               "logo": "https://aiff.b-cdn.net/uploads/sm_BBFSLogo_1577530334.png",
-              "played": 0,
-              "won": 0,
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gf": 3,
+              "ga": 2,
+              "gd": 1,
+              "points": 3
             },
             {
               "pos": 2,
               "team": "Conscient Football",
               "logo": "https://aiff.b-cdn.net/uploads/sm_50PERCENTGRAY_1748928217.png",
-              "played": 0,
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "lost": 1,
+              "gf": 2,
+              "ga": 3,
+              "gd": -1,
               "points": 0
             },
             {
@@ -1413,5 +1413,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-15T09:22:14.900Z"
+  "updatedAt": "2026-12-15T09:31:12.191Z"
 }
