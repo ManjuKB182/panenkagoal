@@ -1302,8 +1302,10 @@
       "away": "Bravo Football",
       "home": "SSE BFC Soccer Schools, Mumbai",
       "venue": "Cooperage Ground",
-      "status": "scheduled",
-      "kickoff": "2026-12-15T08:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-15T08:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1
     },
     {
       "id": "aiff-79366",
@@ -1415,5 +1417,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-15T10:57:01.035Z"
+  "updatedAt": "2026-12-15T11:11:26.504Z"
 }
