@@ -1742,27 +1742,6 @@
       "homeScore": 2
     },
     {
-      "id": "aiff-76647",
-      "away": "Mawlai Sport Club",
-      "home": "North East United FC",
-      "goals": [
-        {
-          "team": "North East United FC",
-          "player": "Kh. Azlaan Shah"
-        },
-        {
-          "team": "Mawlai Sport Club",
-          "player": "Lovingstar Suting"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "MFA Ground",
-      "status": "ft",
-      "kickoff": "2026-11-12T11:45:00+05:30",
-      "awayScore": 1,
-      "homeScore": 1
-    },
-    {
       "id": "aiff-76496",
       "away": "Dempo Sports Club",
       "home": "Sporting Clube de Goa",
@@ -1797,6 +1776,27 @@
       "status": "ft",
       "kickoff": "2026-11-12T08:30:00+05:30",
       "awayScore": 5,
+      "homeScore": 1
+    },
+    {
+      "id": "aiff-76647",
+      "away": "Mawlai Sport Club",
+      "home": "North East United FC",
+      "goals": [
+        {
+          "team": "North East United FC",
+          "player": "Kh. Azlaan Shah"
+        },
+        {
+          "team": "Mawlai Sport Club",
+          "player": "Lovingstar Suting"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "MFA Ground",
+      "status": "ft",
+      "kickoff": "2026-11-12T11:45:00+05:30",
+      "awayScore": 1,
       "homeScore": 1
     },
     {
@@ -2637,27 +2637,6 @@
       "homeScore": 12
     },
     {
-      "id": "aiff-76655",
-      "away": "Sporting Clube de Goa",
-      "home": "FC Goa",
-      "goals": [
-        {
-          "team": "FC Goa",
-          "player": "Khunumayum Priyokumar"
-        },
-        {
-          "team": "FC Goa",
-          "player": "Kingson  Konthoujam"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "Vagator Parish Football Ground",
-      "status": "ft",
-      "kickoff": "2026-11-18T15:45:00+05:30",
-      "awayScore": 0,
-      "homeScore": 2
-    },
-    {
       "id": "aiff-76504",
       "away": "SESA Football Academy",
       "home": "Dempo Sports Club",
@@ -2689,6 +2668,27 @@
       "kickoff": "2026-11-18T15:45:00+05:30",
       "awayScore": 0,
       "homeScore": 6
+    },
+    {
+      "id": "aiff-76655",
+      "away": "Sporting Clube de Goa",
+      "home": "FC Goa",
+      "goals": [
+        {
+          "team": "FC Goa",
+          "player": "Khunumayum Priyokumar"
+        },
+        {
+          "team": "FC Goa",
+          "player": "Kingson  Konthoujam"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Vagator Parish Football Ground",
+      "status": "ft",
+      "kickoff": "2026-11-18T15:45:00+05:30",
+      "awayScore": 0,
+      "homeScore": 2
     },
     {
       "id": "aiff-76926",
@@ -3910,31 +3910,6 @@
       "homeScore": 2
     },
     {
-      "id": "aiff-77796",
-      "away": "Maden Football Academy",
-      "home": "Adamas United Sports Academy",
-      "goals": [
-        {
-          "team": "Adamas United Sports Academy",
-          "player": "Sayan Roy"
-        },
-        {
-          "team": "Adamas United Sports Academy",
-          "player": "Subhojit Sardar"
-        },
-        {
-          "team": "Adamas United Sports Academy",
-          "player": "Nur Islam Mondal"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "Barrackpore Stadium",
-      "status": "ft",
-      "kickoff": "2026-11-26T14:30:00+05:30",
-      "awayScore": 0,
-      "homeScore": 4
-    },
-    {
       "id": "aiff-76949",
       "away": "HAL Sports Club",
       "home": "FC Madras",
@@ -3962,6 +3937,31 @@
       "kickoff": "2026-11-26T14:00:00+05:30",
       "awayScore": 0,
       "homeScore": 5
+    },
+    {
+      "id": "aiff-77796",
+      "away": "Maden Football Academy",
+      "home": "Adamas United Sports Academy",
+      "goals": [
+        {
+          "team": "Adamas United Sports Academy",
+          "player": "Sayan Roy"
+        },
+        {
+          "team": "Adamas United Sports Academy",
+          "player": "Subhojit Sardar"
+        },
+        {
+          "team": "Adamas United Sports Academy",
+          "player": "Nur Islam Mondal"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Barrackpore Stadium",
+      "status": "ft",
+      "kickoff": "2026-11-26T14:30:00+05:30",
+      "awayScore": 0,
+      "homeScore": 4
     },
     {
       "id": "aiff-76472",
@@ -6694,13 +6694,13 @@
       "goals": 1
     },
     {
-      "team": "FC Goa",
-      "player": "Khunumayum Priyokumar",
+      "team": "Dempo Sports Club",
+      "player": "Juvenio Simoes",
       "goals": 1
     },
     {
-      "team": "Dempo Sports Club",
-      "player": "Juvenio Simoes",
+      "team": "FC Goa",
+      "player": "Khunumayum Priyokumar",
       "goals": 1
     },
     {
@@ -6964,11 +6964,6 @@
       "goals": 1
     },
     {
-      "team": "Adamas United Sports Academy",
-      "player": "Subhojit Sardar",
-      "goals": 1
-    },
-    {
       "team": "FC Madras",
       "player": "Mugilan.  K.l",
       "goals": 1
@@ -6976,6 +6971,11 @@
     {
       "team": "FC Madras",
       "player": "Aditya",
+      "goals": 1
+    },
+    {
+      "team": "Adamas United Sports Academy",
+      "player": "Subhojit Sardar",
       "goals": 1
     },
     {
@@ -7279,5 +7279,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-15T16:12:02.295Z"
+  "updatedAt": "2026-12-15T16:26:19.883Z"
 }
