@@ -5302,9 +5302,29 @@
       "kickoff": "2026-12-15T15:30:00+05:30",
       "home": "Bengaluru Football Club",
       "away": "Kerala United FC",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "TMK Arena, Vadakkencherry",
-      "round": "Zonal Group Stage"
+      "round": "Zonal Group Stage",
+      "homeScore": 4,
+      "awayScore": 0,
+      "goals": [
+        {
+          "player": "Ningthoukhongjam Rishi Singh",
+          "team": "Bengaluru Football Club"
+        },
+        {
+          "player": "Md Arbash",
+          "team": "Bengaluru Football Club"
+        },
+        {
+          "player": "Rakshit P Anil",
+          "team": "Bengaluru Football Club"
+        },
+        {
+          "player": "Md Arbash",
+          "team": "Bengaluru Football Club"
+        }
+      ]
     },
     {
       "id": "aiff-78788",
@@ -5689,6 +5709,11 @@
       "goals": 7
     },
     {
+      "player": "Md Arbash",
+      "team": "Bengaluru Football Club",
+      "goals": 7
+    },
+    {
       "team": "FC Goa",
       "player": "Kingson  Konthoujam",
       "goals": 6
@@ -5736,11 +5761,6 @@
     {
       "team": "Sports Odisha",
       "player": "Dewasish Ram Marndi",
-      "goals": 5
-    },
-    {
-      "team": "Bengaluru Football Club",
-      "player": "Md Arbash",
       "goals": 5
     },
     {
@@ -6124,6 +6144,11 @@
       "goals": 2
     },
     {
+      "player": "Rakshit P Anil",
+      "team": "Bengaluru Football Club",
+      "goals": 2
+    },
+    {
       "team": "Bengaluru Football Club",
       "player": "Cyrus Abhilash",
       "goals": 2
@@ -6241,6 +6266,11 @@
     {
       "team": "SESA Football Academy",
       "player": "Salman Khan",
+      "goals": 2
+    },
+    {
+      "player": "Ningthoukhongjam Rishi Singh",
+      "team": "Bengaluru Football Club",
       "goals": 2
     },
     {
@@ -6704,11 +6734,6 @@
       "goals": 1
     },
     {
-      "team": "Bengaluru Football Club",
-      "player": "Rakshit P Anil",
-      "goals": 1
-    },
-    {
       "team": "Sporting Club Delhi",
       "player": "Khanghiamba Khumba",
       "goals": 1
@@ -6931,11 +6956,6 @@
     {
       "team": "Maharashtra Oranje FC",
       "player": "Tanvir Shaikh",
-      "goals": 1
-    },
-    {
-      "team": "Bengaluru Football Club",
-      "player": "Ningthoukhongjam Rishi Singh",
       "goals": 1
     },
     {
@@ -7259,5 +7279,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-15T12:22:37.225Z"
+  "updatedAt": "2026-12-15T12:31:27.720Z"
 }
