@@ -5138,98 +5138,98 @@
     },
     {
       "id": "aiff-78793",
-      "kickoff": "2026-12-14T19:00:00+05:30",
-      "home": "Classic Football Academy",
       "away": "Sudeva Delhi FC",
-      "status": "ft",
-      "venue": "SSA Ground",
-      "round": "Zonal Group Stage",
-      "homeScore": 3,
-      "awayScore": 2,
+      "home": "Classic Football Academy",
       "goals": [
         {
-          "player": "Ngangom Washington Singh",
-          "team": "Classic Football Academy"
+          "team": "Classic Football Academy",
+          "player": "Ngangom Washington Singh"
         },
         {
-          "player": "Sachin",
-          "team": "Sudeva Delhi FC"
+          "team": "Sudeva Delhi FC",
+          "player": "Sachin"
         },
         {
-          "player": "Ningthoujam Mukundo Singh",
-          "team": "Sudeva Delhi FC"
+          "team": "Sudeva Delhi FC",
+          "player": "Ningthoujam Mukundo Singh"
         },
         {
-          "player": "Ningreiso Kasar",
-          "team": "Classic Football Academy"
+          "team": "Classic Football Academy",
+          "player": "Ningreiso Kasar"
         },
         {
-          "player": "Sanjoy Katwal",
-          "team": "Classic Football Academy"
+          "team": "Classic Football Academy",
+          "player": "Sanjoy Katwal"
         }
-      ]
+      ],
+      "round": "Zonal Group Stage",
+      "venue": "SSA Ground",
+      "status": "ft",
+      "kickoff": "2026-12-14T19:00:00+05:30",
+      "awayScore": 2,
+      "homeScore": 3
     },
     {
       "id": "aiff-78795",
-      "kickoff": "2026-12-14T19:00:00+05:30",
-      "home": "Asufii Fa",
       "away": "BBFS Garhwal Heroes Football Club",
-      "status": "ft",
-      "venue": "MFA Ground",
-      "round": "Zonal Group Stage",
-      "homeScore": 1,
-      "awayScore": 2,
+      "home": "Asufii Fa",
       "goals": [
         {
-          "player": "Siddharth Khichi",
-          "team": "BBFS Garhwal Heroes Football Club"
+          "team": "BBFS Garhwal Heroes Football Club",
+          "player": "Siddharth Khichi"
         },
         {
-          "player": "Ngairangbam Jarish Singh",
-          "team": "Asufii Fa"
+          "team": "Asufii Fa",
+          "player": "Ngairangbam Jarish Singh"
         },
         {
-          "player": "Deepjai Sharma",
-          "team": "BBFS Garhwal Heroes Football Club"
+          "team": "BBFS Garhwal Heroes Football Club",
+          "player": "Deepjai Sharma"
         }
-      ]
+      ],
+      "round": "Zonal Group Stage",
+      "venue": "MFA Ground",
+      "status": "ft",
+      "kickoff": "2026-12-14T19:00:00+05:30",
+      "awayScore": 2,
+      "homeScore": 1
     },
     {
       "id": "aiff-78794",
-      "kickoff": "2026-12-14T19:00:00+05:30",
-      "home": "Shillong Lajong FC",
       "away": "Rangdajied United Football Club",
-      "status": "ft",
-      "venue": "MFA Ground",
-      "round": "Zonal Group Stage",
-      "homeScore": 4,
-      "awayScore": 2,
+      "home": "Shillong Lajong FC",
       "goals": [
         {
-          "player": "Lunkhongam Chongloi",
-          "team": "Shillong Lajong FC"
+          "team": "Shillong Lajong FC",
+          "player": "Lunkhongam Chongloi"
         },
         {
-          "player": "Pasborlang Khonglikong",
-          "team": "Rangdajied United Football Club"
+          "team": "Rangdajied United Football Club",
+          "player": "Pasborlang Khonglikong"
         },
         {
-          "player": "Pasborlang Khonglikong",
-          "team": "Rangdajied United Football Club"
+          "team": "Rangdajied United Football Club",
+          "player": "Pasborlang Khonglikong"
         },
         {
-          "player": "Aiborlang Kharjahrin",
-          "team": "Shillong Lajong FC"
+          "team": "Shillong Lajong FC",
+          "player": "Aiborlang Kharjahrin"
         },
         {
-          "player": "Emanbha Marbaniang",
-          "team": "Shillong Lajong FC"
+          "team": "Shillong Lajong FC",
+          "player": "Emanbha Marbaniang"
         },
         {
-          "player": "Freddy Banteilang Jyrwa",
-          "team": "Shillong Lajong FC"
+          "team": "Shillong Lajong FC",
+          "player": "Freddy Banteilang Jyrwa"
         }
-      ]
+      ],
+      "round": "Zonal Group Stage",
+      "venue": "MFA Ground",
+      "status": "ft",
+      "kickoff": "2026-12-14T19:00:00+05:30",
+      "awayScore": 2,
+      "homeScore": 4
     },
     {
       "id": "aiff-78807",
@@ -5731,18 +5731,18 @@
       "goals": 4
     },
     {
-      "player": "Pasborlang Khonglikong",
       "team": "Rangdajied United Football Club",
-      "goals": 4
-    },
-    {
-      "team": "Langsning FC",
-      "player": "Kyrmenskhem Mukhim",
+      "player": "Pasborlang Khonglikong",
       "goals": 4
     },
     {
       "player": "Ngairangbam Jarish Singh",
       "team": "Asufii Fa",
+      "goals": 4
+    },
+    {
+      "team": "Asufii Fa",
+      "player": "Ngairangbam Jarish Singh",
       "goals": 4
     },
     {
@@ -5831,8 +5831,8 @@
       "goals": 3
     },
     {
-      "player": "Freddy Banteilang Jyrwa",
       "team": "Shillong Lajong FC",
+      "player": "Freddy Banteilang Jyrwa",
       "goals": 3
     },
     {
@@ -5966,8 +5966,13 @@
       "goals": 2
     },
     {
-      "player": "Lunkhongam Chongloi",
       "team": "Shillong Lajong FC",
+      "player": "Lunkhongam Chongloi",
+      "goals": 2
+    },
+    {
+      "team": "Asufii Fa",
+      "player": "Naorem Raj Singh",
       "goals": 2
     },
     {
@@ -6091,8 +6096,8 @@
       "goals": 2
     },
     {
-      "player": "Siddharth Khichi",
       "team": "BBFS Garhwal Heroes Football Club",
+      "player": "Siddharth Khichi",
       "goals": 2
     },
     {
@@ -6226,13 +6231,13 @@
       "goals": 2
     },
     {
-      "player": "Emanbha Marbaniang",
       "team": "Shillong Lajong FC",
+      "player": "Emanbha Marbaniang",
       "goals": 2
     },
     {
-      "player": "Ngangom Washington Singh",
       "team": "Classic Football Academy",
+      "player": "Ngangom Washington Singh",
       "goals": 2
     },
     {
@@ -7146,23 +7151,33 @@
       "goals": 1
     },
     {
+      "team": "Sudeva Delhi FC",
       "player": "Sachin",
-      "team": "Sudeva Delhi FC",
       "goals": 1
     },
     {
+      "team": "Sudeva Delhi FC",
       "player": "Ningthoujam Mukundo Singh",
-      "team": "Sudeva Delhi FC",
       "goals": 1
     },
     {
+      "team": "Classic Football Academy",
       "player": "Ningreiso Kasar",
-      "team": "Classic Football Academy",
       "goals": 1
     },
     {
-      "player": "Sanjoy Katwal",
       "team": "Classic Football Academy",
+      "player": "Sanjoy Katwal",
+      "goals": 1
+    },
+    {
+      "team": "BBFS Garhwal Heroes Football Club",
+      "player": "Deepjai Sharma",
+      "goals": 1
+    },
+    {
+      "team": "Shillong Lajong FC",
+      "player": "Aiborlang Kharjahrin",
       "goals": 1
     },
     {
@@ -7176,5 +7191,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-15T04:16:33.565Z"
+  "updatedAt": "2026-12-15T04:17:35.136Z"
 }
