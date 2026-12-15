@@ -534,6 +534,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Bangalore City FC",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_bcfclogo2_1597415004.jpg",
+              "played": 1,
+              "won": 1,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 9,
+              "ga": 0,
+              "gd": 9,
+              "points": 3
+            },
+            {
+              "pos": 2,
               "team": "Kickstart FC Karnataka",
               "logo": "https://aiff.b-cdn.net/logos/sm_12772-logo_small-1683175136.png",
               "played": 1,
@@ -546,7 +559,7 @@
               "points": 3
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "Snipers Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_SNIPERSLOG_1630644197.jpeg",
               "played": 1,
@@ -559,29 +572,16 @@
               "points": 0
             },
             {
-              "pos": 3,
-              "team": "Bangalore City FC",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_bcfclogo2_1597415004.jpg",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
               "pos": 4,
               "team": "Kodagu FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_KODAGUFCLOGO2021_1634318445.jpg",
-              "played": 0,
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 9,
+              "gd": -9,
               "points": 0
             }
           ]
@@ -1399,5 +1399,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-15T06:22:27.227Z"
+  "updatedAt": "2026-12-15T06:41:24.722Z"
 }
