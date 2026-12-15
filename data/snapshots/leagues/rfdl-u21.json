@@ -2026,6 +2026,23 @@
       "homeScore": 5
     },
     {
+      "id": "aiff-76649",
+      "away": "Rangdajied United Football Club",
+      "home": "Shillong Lajong FC",
+      "goals": [
+        {
+          "team": "Rangdajied United Football Club",
+          "player": "Pasborlang Khonglikong"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "MFA Ground",
+      "status": "ft",
+      "kickoff": "2026-11-13T11:45:00+05:30",
+      "awayScore": 1,
+      "homeScore": 0
+    },
+    {
       "id": "aiff-76453",
       "away": "Classic Football Academy",
       "home": "Regular Football Coaching Center",
@@ -2049,23 +2066,6 @@
       "kickoff": "2026-11-13T08:00:00+05:30",
       "awayScore": 2,
       "homeScore": 1
-    },
-    {
-      "id": "aiff-76649",
-      "away": "Rangdajied United Football Club",
-      "home": "Shillong Lajong FC",
-      "goals": [
-        {
-          "team": "Rangdajied United Football Club",
-          "player": "Pasborlang Khonglikong"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "MFA Ground",
-      "status": "ft",
-      "kickoff": "2026-11-13T11:45:00+05:30",
-      "awayScore": 1,
-      "homeScore": 0
     },
     {
       "id": "aiff-76786",
@@ -3317,27 +3317,6 @@
       "homeScore": 1
     },
     {
-      "id": "aiff-76481",
-      "away": "Kerala United FC",
-      "home": "Kerala Blasters Football Club",
-      "goals": [
-        {
-          "team": "Kerala United FC",
-          "player": "Karthik  K"
-        },
-        {
-          "team": "Kerala Blasters Football Club",
-          "player": "Vaishak A"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "TMK Arena",
-      "status": "ft",
-      "kickoff": "2026-11-23T10:00:00+05:30",
-      "awayScore": 1,
-      "homeScore": 1
-    },
-    {
       "id": "aiff-76482",
       "away": "Altius International Football Academy - AIFA",
       "home": "Luca Soccer Club",
@@ -3371,21 +3350,25 @@
       "homeScore": 3
     },
     {
-      "id": "aiff-76470",
-      "away": "BBFS Garhwal Heroes Football Club",
-      "home": "Namdhari Sports Academy",
+      "id": "aiff-76481",
+      "away": "Kerala United FC",
+      "home": "Kerala Blasters Football Club",
       "goals": [
         {
-          "team": "BBFS Garhwal Heroes Football Club",
-          "player": "Lalbiakdika"
+          "team": "Kerala United FC",
+          "player": "Karthik  K"
+        },
+        {
+          "team": "Kerala Blasters Football Club",
+          "player": "Vaishak A"
         }
       ],
       "round": "Regional Qualifiers",
-      "venue": "Frontier FC Ground",
+      "venue": "TMK Arena",
       "status": "ft",
-      "kickoff": "2026-11-23T15:00:00+05:30",
+      "kickoff": "2026-11-23T10:00:00+05:30",
       "awayScore": 1,
-      "homeScore": 0
+      "homeScore": 1
     },
     {
       "id": "aiff-76468",
@@ -3410,6 +3393,23 @@
       "status": "ft",
       "kickoff": "2026-11-23T08:00:00+05:30",
       "awayScore": 3,
+      "homeScore": 0
+    },
+    {
+      "id": "aiff-76470",
+      "away": "BBFS Garhwal Heroes Football Club",
+      "home": "Namdhari Sports Academy",
+      "goals": [
+        {
+          "team": "BBFS Garhwal Heroes Football Club",
+          "player": "Lalbiakdika"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Frontier FC Ground",
+      "status": "ft",
+      "kickoff": "2026-11-23T15:00:00+05:30",
+      "awayScore": 1,
       "homeScore": 0
     },
     {
@@ -6796,13 +6796,13 @@
       "goals": 1
     },
     {
-      "team": "BBFS Garhwal Heroes Football Club",
-      "player": "Lalbiakdika",
+      "team": "Sudeva Delhi FC",
+      "player": "Abishai Joshua Nanthur",
       "goals": 1
     },
     {
-      "team": "Sudeva Delhi FC",
-      "player": "Abishai Joshua Nanthur",
+      "team": "BBFS Garhwal Heroes Football Club",
+      "player": "Lalbiakdika",
       "goals": 1
     },
     {
@@ -7211,5 +7211,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-15T06:26:57.862Z"
+  "updatedAt": "2026-12-15T06:37:08.580Z"
 }
