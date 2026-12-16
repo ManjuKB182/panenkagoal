@@ -3250,27 +3250,6 @@
       "homeScore": 1
     },
     {
-      "id": "aiff-76481",
-      "away": "Kerala United FC",
-      "home": "Kerala Blasters Football Club",
-      "goals": [
-        {
-          "team": "Kerala United FC",
-          "player": "Karthik  K"
-        },
-        {
-          "team": "Kerala Blasters Football Club",
-          "player": "Vaishak A"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "TMK Arena",
-      "status": "ft",
-      "kickoff": "2026-11-23T10:00:00+05:30",
-      "awayScore": 1,
-      "homeScore": 1
-    },
-    {
       "id": "aiff-76482",
       "away": "Altius International Football Academy - AIFA",
       "home": "Luca Soccer Club",
@@ -3302,6 +3281,27 @@
       "kickoff": "2026-11-23T15:30:00+05:30",
       "awayScore": 3,
       "homeScore": 3
+    },
+    {
+      "id": "aiff-76481",
+      "away": "Kerala United FC",
+      "home": "Kerala Blasters Football Club",
+      "goals": [
+        {
+          "team": "Kerala United FC",
+          "player": "Karthik  K"
+        },
+        {
+          "team": "Kerala Blasters Football Club",
+          "player": "Vaishak A"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "TMK Arena",
+      "status": "ft",
+      "kickoff": "2026-11-23T10:00:00+05:30",
+      "awayScore": 1,
+      "homeScore": 1
     },
     {
       "id": "aiff-76468",
@@ -7304,5 +7304,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-16T10:12:30.894Z"
+  "updatedAt": "2026-12-16T10:22:26.795Z"
 }
