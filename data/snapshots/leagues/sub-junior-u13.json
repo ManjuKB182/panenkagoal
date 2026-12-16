@@ -1397,8 +1397,10 @@
       "away": "South United FC",
       "home": "Conscient Football Bangalore",
       "venue": "SUFC ULSOOR",
-      "status": "scheduled",
-      "kickoff": "2026-12-16T05:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-16T05:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 7
     },
     {
       "id": "aiff-79069",
@@ -1540,5 +1542,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-16T07:12:03.077Z"
+  "updatedAt": "2026-12-16T07:37:03.932Z"
 }
