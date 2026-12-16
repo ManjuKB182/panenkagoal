@@ -1365,8 +1365,10 @@
       "away": "Mumbai Soccer Prodigies",
       "home": "MUM - Dsouza Football Academy",
       "venue": "Neville D'souza Ground, Bandra",
-      "status": "scheduled",
-      "kickoff": "2026-12-16T10:15:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-16T10:15:00.000Z",
+      "homeScore": 6,
+      "awayScore": 0
     },
     {
       "id": "aiff-79020",
@@ -1508,5 +1510,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-16T12:42:26.596Z"
+  "updatedAt": "2026-12-16T12:47:43.878Z"
 }
