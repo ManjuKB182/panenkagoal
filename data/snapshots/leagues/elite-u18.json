@@ -3267,8 +3267,10 @@
       "away": "FOOTBALL 4 CHANGE ACADEMY",
       "home": "SADAR HILLS FA",
       "venue": "BONGSHAR MINI STADIUM, KAMRUP",
-      "status": "scheduled",
-      "kickoff": "2026-12-16T06:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-16T06:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 2
     },
     {
       "id": "aiff-77845",
@@ -3300,7 +3302,7 @@
       "home": "PEHLUM LAMHIL LAWM",
       "venue": "DURTLANG FOOTBALL STADIUM ",
       "status": "scheduled",
-      "kickoff": "2026-12-17T05:00:00.000Z"
+      "kickoff": "2026-12-17T08:00:00.000Z"
     },
     {
       "id": "aiff-78211",
@@ -3362,5 +3364,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-16T08:52:08.274Z"
+  "updatedAt": "2026-12-16T09:11:13.687Z"
 }
