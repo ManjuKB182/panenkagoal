@@ -1289,6 +1289,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Community Football Club India ",
+              "logo": "https://aiff.b-cdn.net/logos/12356-Slogo-1576385887.png",
+              "played": 7,
+              "won": 5,
+              "drawn": 1,
+              "lost": 1,
+              "gf": 13,
+              "ga": 3,
+              "gd": 10,
+              "points": 16
+            },
+            {
+              "pos": 2,
               "team": "Reliance Foundation Young Champs",
               "logo": "https://aiff.b-cdn.net/logos/sm_11472-logo_small-1602054182.jpg",
               "played": 5,
@@ -1299,19 +1312,6 @@
               "ga": 2,
               "gd": 15,
               "points": 15
-            },
-            {
-              "pos": 2,
-              "team": "Community Football Club India ",
-              "logo": "https://aiff.b-cdn.net/logos/12356-Slogo-1576385887.png",
-              "played": 6,
-              "won": 4,
-              "drawn": 1,
-              "lost": 1,
-              "gf": 10,
-              "ga": 2,
-              "gd": 8,
-              "points": 13
             },
             {
               "pos": 3,
@@ -1343,13 +1343,13 @@
               "pos": 5,
               "team": "Maharashtra Oranje FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_MaharashtraOranjeFootballClub_1694505500.jpg",
-              "played": 6,
+              "played": 7,
               "won": 1,
               "drawn": 1,
-              "lost": 4,
-              "gf": 7,
-              "ga": 12,
-              "gd": -5,
+              "lost": 5,
+              "gf": 8,
+              "ga": 15,
+              "gd": -7,
               "points": 4
             },
             {
@@ -3340,13 +3340,13 @@
       "goals": 14
     },
     {
-      "player": "Piyush Bhattarai",
-      "team": "The Sports School",
+      "player": "Rajveer Sujit Gurav",
+      "team": "Pune Krida Prabhodhini Academy",
       "goals": 13
     },
     {
-      "player": "Rajveer Sujit Gurav",
-      "team": "Pune Krida Prabhodhini Academy",
+      "player": "Piyush Bhattarai",
+      "team": "The Sports School",
       "goals": 13
     },
     {
@@ -3355,10 +3355,10 @@
       "goals": 12
     },
     {
-      "player": "SHOURYAJEET PATIL",
-      "team": "Pune Krida Prabhodhini Academy",
+      "player": "TAKHELLAMBAM NEWTON MEITEI",
+      "team": "Football Club Mangalore",
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-16T08:26:55.889Z"
+  "updatedAt": "2026-12-16T08:36:16.732Z"
 }
