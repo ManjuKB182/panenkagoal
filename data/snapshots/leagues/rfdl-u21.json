@@ -759,19 +759,32 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Reliance Foundation Young Champs",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11472-logo_small-1602054182.jpg",
-              "played": 4,
+              "team": "Dempo Sports Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8008-logo_small-1795593147.png",
+              "played": 5,
               "won": 3,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 9,
-              "ga": 3,
-              "gd": 6,
-              "points": 9
+              "drawn": 2,
+              "lost": 0,
+              "gf": 15,
+              "ga": 1,
+              "gd": 14,
+              "points": 11
             },
             {
               "pos": 2,
+              "team": "Reliance Foundation Young Champs",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11472-logo_small-1602054182.jpg",
+              "played": 5,
+              "won": 3,
+              "drawn": 0,
+              "lost": 2,
+              "gf": 9,
+              "ga": 4,
+              "gd": 5,
+              "points": 9
+            },
+            {
+              "pos": 3,
               "team": "SESA Football Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_SFANewLogo_1658138240.png",
               "played": 5,
@@ -782,19 +795,6 @@
               "ga": 6,
               "gd": 2,
               "points": 9
-            },
-            {
-              "pos": 3,
-              "team": "Dempo Sports Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_8008-logo_small-1795593147.png",
-              "played": 4,
-              "won": 2,
-              "drawn": 2,
-              "lost": 0,
-              "gf": 14,
-              "ga": 1,
-              "gd": 13,
-              "points": 8
             },
             {
               "pos": 4,
@@ -7304,5 +7304,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-16T12:27:31.870Z"
+  "updatedAt": "2026-12-16T12:31:21.787Z"
 }
