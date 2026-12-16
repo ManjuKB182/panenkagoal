@@ -477,6 +477,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "The Sports School",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_TSSLOGO_1721190499.png",
+              "played": 2,
+              "won": 1,
+              "drawn": 1,
+              "lost": 0,
+              "gf": 10,
+              "ga": 1,
+              "gd": 9,
+              "points": 4
+            },
+            {
+              "pos": 2,
               "team": "South United FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11949-logo_small-1658233791.jpg",
               "played": 2,
@@ -489,30 +502,17 @@
               "points": 4
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "Roots Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_rootsfootballpng200x200_1659611505.png",
-              "played": 1,
+              "played": 2,
               "won": 1,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 10,
-              "ga": 0,
-              "gd": 10,
+              "ga": 9,
+              "gd": 1,
               "points": 3
-            },
-            {
-              "pos": 3,
-              "team": "The Sports School",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_TSSLOGO_1721190499.png",
-              "played": 1,
-              "won": 0,
-              "drawn": 1,
-              "lost": 0,
-              "gf": 1,
-              "ga": 1,
-              "gd": 0,
-              "points": 1
             },
             {
               "pos": 4,
@@ -1527,6 +1527,11 @@
   ],
   "scorers": [
     {
+      "player": "Naman Advani",
+      "team": "The Sports School",
+      "goals": 5
+    },
+    {
       "player": "Darren Jason Nongpyiur",
       "team": "Shillong Lajong FC",
       "goals": 4
@@ -1545,12 +1550,7 @@
       "player": "MRITYUMJAY ROHIT MITHAPRA",
       "team": "MUM - Dsouza Football Academy",
       "goals": 4
-    },
-    {
-      "player": "Rydyn Shannon Lobo",
-      "team": "Community Football Club India ",
-      "goals": 3
     }
   ],
-  "updatedAt": "2026-12-16T12:02:34.316Z"
+  "updatedAt": "2026-12-16T12:06:30.028Z"
 }
