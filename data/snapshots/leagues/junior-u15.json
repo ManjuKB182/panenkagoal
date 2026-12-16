@@ -1385,8 +1385,10 @@
       "away": "Young Blues Elite FC",
       "home": "Bangalore City FC",
       "venue": "BCFC Ground",
-      "status": "scheduled",
-      "kickoff": "2026-12-16T12:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-16T12:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 1
     },
     {
       "id": "aiff-79362",
@@ -1487,11 +1489,6 @@
   ],
   "scorers": [
     {
-      "player": "CHINGLEMBA MONGJAM",
-      "team": "South United FC",
-      "goals": 5
-    },
-    {
       "player": "Rajendar",
       "team": "South United FC",
       "goals": 5
@@ -1502,15 +1499,20 @@
       "goals": 5
     },
     {
+      "player": "CHINGLEMBA MONGJAM",
+      "team": "South United FC",
+      "goals": 5
+    },
+    {
       "player": "Tathagat Anuj Eleswarapu",
       "team": "Bravo Football",
       "goals": 4
     },
     {
-      "player": "Efron Dsa",
-      "team": "Community Football Club India ",
+      "player": "Yasodhar Macharla",
+      "team": "Bangalore City FC",
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-16T14:47:05.967Z"
+  "updatedAt": "2026-12-16T15:06:13.537Z"
 }
