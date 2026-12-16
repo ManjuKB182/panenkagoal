@@ -380,7 +380,7 @@
       "home": "Gokulam Kerala FC",
       "venue": "EMS Corporation Stadium",
       "status": "scheduled",
-      "kickoff": "2026-12-19T10:30:00.000Z"
+      "kickoff": "2026-12-19T13:00:00.000Z"
     },
     {
       "id": "aiff-75351",
@@ -485,6 +485,22 @@
       "venue": "Rajiv Gandhi Stadium",
       "status": "scheduled",
       "kickoff": "2027-01-15T13:00:00.000Z"
+    },
+    {
+      "id": "aiff-78028",
+      "kickoff": "2027-01-16T10:30:00.000Z",
+      "home": "Dempo Sports Club",
+      "away": "Real Kashmir FC",
+      "status": "scheduled",
+      "venue": "PJN Stadium"
+    },
+    {
+      "id": "aiff-78029",
+      "kickoff": "2027-01-16T13:00:00.000Z",
+      "home": "Nagaland United Sports Club",
+      "away": "Shillong Lajong FC",
+      "status": "scheduled",
+      "venue": "Chümoukedima Football Stadium"
     }
   ],
   "scorers": [
@@ -514,5 +530,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-15T16:46:57.322Z"
+  "updatedAt": "2026-12-16T08:47:30.022Z"
 }
