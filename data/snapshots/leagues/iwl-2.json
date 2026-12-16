@@ -325,7 +325,7 @@
               "ga": 1,
               "gd": 6,
               "points": 4,
-              "form": "WD"
+              "form": "WDW"
             },
             {
               "pos": 4,
@@ -339,7 +339,7 @@
               "ga": 7,
               "gd": -4,
               "points": 3,
-              "form": "LW"
+              "form": "LWL"
             },
             {
               "pos": 5,
@@ -467,7 +467,9 @@
       "kickoff": "2026-12-16T19:30:00+05:30",
       "home": "United Kolkata Sports Club",
       "away": "SESA Football Academy",
-      "status": "scheduled",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "ft",
       "venue": "DULER STADIUM, GOA",
       "round": "Final Round"
     },
@@ -930,5 +932,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-16T12:02:24.822Z"
+  "updatedAt": "2026-12-16T16:06:29.367Z"
 }
