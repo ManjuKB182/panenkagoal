@@ -63,14 +63,14 @@
               "team": "Chennaiyin FC",
               "short": "CFC",
               "logo": "/logos/isl/505.png",
-              "played": 9,
-              "won": 4,
+              "played": 10,
+              "won": 5,
               "drawn": 3,
               "lost": 2,
-              "gf": 16,
+              "gf": 18,
               "ga": 9,
-              "gd": 7,
-              "points": 15,
+              "gd": 9,
+              "points": 18,
               "form": "WDWWW"
             },
             {
@@ -207,13 +207,13 @@
               "team": "Inter Kashi",
               "short": "KSHI",
               "logo": "/logos/isl/2354.png",
-              "played": 8,
+              "played": 9,
               "won": 0,
               "drawn": 2,
-              "lost": 6,
+              "lost": 7,
               "gf": 5,
-              "ga": 20,
-              "gd": -15,
+              "ga": 22,
+              "gd": -17,
               "points": 2,
               "form": "LLLDL"
             }
@@ -921,7 +921,7 @@
       "awayShort": "KSHI",
       "homeScore": 2,
       "awayScore": 0,
-      "status": "live",
+      "status": "ft",
       "venue": "Jawaharlal Nehru Stadium, Chennai",
       "round": "Match 54"
     },
@@ -2506,5 +2506,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-16T12:17:14.524Z"
+  "updatedAt": "2026-12-16T13:26:08.727Z"
 }
