@@ -254,13 +254,13 @@
               "pos": 2,
               "team": "Sporting Club de Thane ",
               "logo": "https://aiff.b-cdn.net/logos/sm_15707-logo_small-1693058521.png",
-              "played": 1,
+              "played": 2,
               "won": 1,
               "drawn": 0,
-              "lost": 0,
-              "gf": 3,
-              "ga": 2,
-              "gd": 1,
+              "lost": 1,
+              "gf": 5,
+              "ga": 12,
+              "gd": -7,
               "points": 3
             },
             {
@@ -1375,8 +1375,10 @@
       "away": "Bravo Football",
       "home": "Sporting Club de Thane ",
       "venue": "All Saints Turf, Bhiwandi",
-      "status": "scheduled",
-      "kickoff": "2026-12-16T10:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-16T10:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 10
     },
     {
       "id": "aiff-79274",
@@ -1510,5 +1512,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-16T14:12:00.601Z"
+  "updatedAt": "2026-12-16T14:21:16.683Z"
 }
