@@ -2683,27 +2683,6 @@
       "homeScore": 12
     },
     {
-      "id": "aiff-76655",
-      "away": "Sporting Clube de Goa",
-      "home": "FC Goa",
-      "goals": [
-        {
-          "team": "FC Goa",
-          "player": "Khunumayum Priyokumar"
-        },
-        {
-          "team": "FC Goa",
-          "player": "Kingson  Konthoujam"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "Vagator Parish Football Ground",
-      "status": "ft",
-      "kickoff": "2026-11-18T15:45:00+05:30",
-      "awayScore": 0,
-      "homeScore": 2
-    },
-    {
       "id": "aiff-76504",
       "away": "SESA Football Academy",
       "home": "Dempo Sports Club",
@@ -2735,6 +2714,27 @@
       "kickoff": "2026-11-18T15:45:00+05:30",
       "awayScore": 0,
       "homeScore": 6
+    },
+    {
+      "id": "aiff-76655",
+      "away": "Sporting Clube de Goa",
+      "home": "FC Goa",
+      "goals": [
+        {
+          "team": "FC Goa",
+          "player": "Khunumayum Priyokumar"
+        },
+        {
+          "team": "FC Goa",
+          "player": "Kingson  Konthoujam"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Vagator Parish Football Ground",
+      "status": "ft",
+      "kickoff": "2026-11-18T15:45:00+05:30",
+      "awayScore": 0,
+      "homeScore": 2
     },
     {
       "id": "aiff-76467",
@@ -3823,31 +3823,6 @@
       "homeScore": 11
     },
     {
-      "id": "aiff-77796",
-      "away": "Maden Football Academy",
-      "home": "Adamas United Sports Academy",
-      "goals": [
-        {
-          "team": "Adamas United Sports Academy",
-          "player": "Sayan Roy"
-        },
-        {
-          "team": "Adamas United Sports Academy",
-          "player": "Subhojit Sardar"
-        },
-        {
-          "team": "Adamas United Sports Academy",
-          "player": "Nur Islam Mondal"
-        }
-      ],
-      "round": "Regional Qualifiers",
-      "venue": "Barrackpore Stadium",
-      "status": "ft",
-      "kickoff": "2026-11-26T14:30:00+05:30",
-      "awayScore": 0,
-      "homeScore": 4
-    },
-    {
       "id": "aiff-76949",
       "away": "HAL Sports Club",
       "home": "FC Madras",
@@ -3875,6 +3850,31 @@
       "kickoff": "2026-11-26T14:00:00+05:30",
       "awayScore": 0,
       "homeScore": 5
+    },
+    {
+      "id": "aiff-77796",
+      "away": "Maden Football Academy",
+      "home": "Adamas United Sports Academy",
+      "goals": [
+        {
+          "team": "Adamas United Sports Academy",
+          "player": "Sayan Roy"
+        },
+        {
+          "team": "Adamas United Sports Academy",
+          "player": "Subhojit Sardar"
+        },
+        {
+          "team": "Adamas United Sports Academy",
+          "player": "Nur Islam Mondal"
+        }
+      ],
+      "round": "Regional Qualifiers",
+      "venue": "Barrackpore Stadium",
+      "status": "ft",
+      "kickoff": "2026-11-26T14:30:00+05:30",
+      "awayScore": 0,
+      "homeScore": 4
     },
     {
       "id": "aiff-76472",
@@ -5606,19 +5606,19 @@
       "round": "Zonal Group Stage"
     },
     {
-      "id": "aiff-79590",
-      "kickoff": "2027-01-03T10:00:00+05:30",
-      "home": "Adamas United Sports Academy",
-      "away": "Blg- The Diamond Rock F.C.",
+      "id": "aiff-79591",
+      "kickoff": "2027-01-03T14:00:00+05:30",
+      "home": "United Sports Club",
+      "away": "Bidhannagar Municipal Sports Academy",
       "status": "scheduled",
       "venue": "Bidhannagar MSA Ground",
       "round": "Zonal Group Stage"
     },
     {
-      "id": "aiff-79591",
-      "kickoff": "2027-01-03T14:00:00+05:30",
-      "home": "United Sports Club",
-      "away": "Bidhannagar Municipal Sports Academy",
+      "id": "aiff-79590",
+      "kickoff": "2027-01-03T10:00:00+05:30",
+      "home": "Adamas United Sports Academy",
+      "away": "Blg- The Diamond Rock F.C.",
       "status": "scheduled",
       "venue": "Bidhannagar MSA Ground",
       "round": "Zonal Group Stage"
@@ -5669,19 +5669,19 @@
       "round": "Zonal Group Stage"
     },
     {
-      "id": "aiff-79597",
-      "kickoff": "2027-01-09T14:00:00+05:30",
-      "home": "Adamas United Sports Academy",
-      "away": "Punjab FC",
+      "id": "aiff-79596",
+      "kickoff": "2027-01-09T10:00:00+05:30",
+      "home": "United Sports Club",
+      "away": "Sports Odisha",
       "status": "scheduled",
       "venue": "Bidhannagar MSA Ground",
       "round": "Zonal Group Stage"
     },
     {
-      "id": "aiff-79596",
-      "kickoff": "2027-01-09T10:00:00+05:30",
-      "home": "United Sports Club",
-      "away": "Sports Odisha",
+      "id": "aiff-79597",
+      "kickoff": "2027-01-09T14:00:00+05:30",
+      "home": "Adamas United Sports Academy",
+      "away": "Punjab FC",
       "status": "scheduled",
       "venue": "Bidhannagar MSA Ground",
       "round": "Zonal Group Stage"
@@ -6709,13 +6709,13 @@
       "goals": 1
     },
     {
-      "team": "FC Goa",
-      "player": "Khunumayum Priyokumar",
+      "team": "Dempo Sports Club",
+      "player": "Juvenio Simoes",
       "goals": 1
     },
     {
-      "team": "Dempo Sports Club",
-      "player": "Juvenio Simoes",
+      "team": "FC Goa",
+      "player": "Khunumayum Priyokumar",
       "goals": 1
     },
     {
@@ -6959,11 +6959,6 @@
       "goals": 1
     },
     {
-      "team": "Adamas United Sports Academy",
-      "player": "Subhojit Sardar",
-      "goals": 1
-    },
-    {
       "team": "FC Madras",
       "player": "Mugilan.  K.l",
       "goals": 1
@@ -6971,6 +6966,11 @@
     {
       "team": "FC Madras",
       "player": "Aditya",
+      "goals": 1
+    },
+    {
+      "team": "Adamas United Sports Academy",
+      "player": "Subhojit Sardar",
       "goals": 1
     },
     {
@@ -7279,5 +7279,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-16T02:52:21.070Z"
+  "updatedAt": "2026-12-16T02:57:03.203Z"
 }
