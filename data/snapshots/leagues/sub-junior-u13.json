@@ -1409,8 +1409,10 @@
       "away": "Roots Football Club",
       "home": "The Sports School",
       "venue": "The Sports School",
-      "status": "scheduled",
-      "kickoff": "2026-12-16T10:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-16T10:00:00.000Z",
+      "homeScore": 9,
+      "awayScore": 0
     },
     {
       "id": "aiff-79034",
@@ -1552,5 +1554,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-16T12:27:34.152Z"
+  "updatedAt": "2026-12-16T12:32:34.815Z"
 }
