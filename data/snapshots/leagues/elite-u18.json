@@ -3221,8 +3221,10 @@
       "away": "RKM FOOTBALL ACADEMY",
       "home": "FAO ACADEMY",
       "venue": "BFA, Unit-1 Ground, BBSR",
-      "status": "scheduled",
-      "kickoff": "2026-12-16T04:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-16T04:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 0
     },
     {
       "id": "aiff-75941",
@@ -3356,5 +3358,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-16T06:47:21.238Z"
+  "updatedAt": "2026-12-16T07:06:14.574Z"
 }
