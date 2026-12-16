@@ -3231,8 +3231,10 @@
       "away": "Community Football Club India ",
       "home": "Maharashtra Oranje FC",
       "venue": "Cooperage Football Stadium, Churchgate",
-      "status": "scheduled",
-      "kickoff": "2026-12-16T05:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-16T05:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 3
     },
     {
       "id": "aiff-77913",
@@ -3360,5 +3362,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-16T08:37:06.248Z"
+  "updatedAt": "2026-12-16T08:41:10.834Z"
 }
