@@ -3279,16 +3279,20 @@
       "away": "Mohun Bagan Super Giant",
       "home": "AIFF FIFA Talent Academy, Odisha",
       "venue": "ODISHA FOOTBALL ACADEMY GROUND, BHUBANESWAR, ODISHA",
-      "status": "scheduled",
-      "kickoff": "2026-12-16T08:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-16T08:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 3
     },
     {
       "id": "aiff-77846",
       "away": "East Bengal FC",
       "home": "Manbazar Vivekananda Sports Academy",
       "venue": "SALTORA FOOTBALL GROUND/KHATRA STADIUM",
-      "status": "scheduled",
-      "kickoff": "2026-12-16T08:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-16T08:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 4
     },
     {
       "id": "aiff-75924",
@@ -3354,13 +3358,13 @@
       "goals": 14
     },
     {
-      "player": "Piyush Bhattarai",
-      "team": "The Sports School",
+      "player": "Rajveer Sujit Gurav",
+      "team": "Pune Krida Prabhodhini Academy",
       "goals": 13
     },
     {
-      "player": "Rajveer Sujit Gurav",
-      "team": "Pune Krida Prabhodhini Academy",
+      "player": "Piyush Bhattarai",
+      "team": "The Sports School",
       "goals": 13
     },
     {
@@ -3369,10 +3373,10 @@
       "goals": 12
     },
     {
-      "player": "Nirvaan Bhatt",
-      "team": "Community Football Club India ",
+      "player": "TAKHELLAMBAM NEWTON MEITEI",
+      "team": "Football Club Mangalore",
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-16T11:07:44.999Z"
+  "updatedAt": "2026-12-16T11:16:29.871Z"
 }
