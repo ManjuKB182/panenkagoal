@@ -287,6 +287,20 @@
           "rows": [
             {
               "pos": 1,
+              "team": "United Kolkata Sports Club",
+              "logo": "https://administrator.the-aiff.com/uploads/sm_IMG0017_1751623067.jpeg",
+              "played": 3,
+              "won": 2,
+              "drawn": 1,
+              "lost": 0,
+              "gf": 10,
+              "ga": 1,
+              "gd": 9,
+              "points": 7,
+              "form": "WDW"
+            },
+            {
+              "pos": 2,
               "team": "Kemp Football Club",
               "logo": "https://administrator.the-aiff.com/uploads/sm_KempFinalColorPNG_1660214685.png",
               "played": 3,
@@ -300,7 +314,7 @@
               "form": "WDD"
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "Sporting Club Bacaim",
               "logo": "https://administrator.the-aiff.com/uploads/sm_Logo_1649158170.jpg",
               "played": 3,
@@ -314,30 +328,16 @@
               "form": "WDD"
             },
             {
-              "pos": 3,
-              "team": "United Kolkata Sports Club",
-              "logo": "https://administrator.the-aiff.com/uploads/sm_IMG0017_1751623067.jpeg",
-              "played": 2,
-              "won": 1,
-              "drawn": 1,
-              "lost": 0,
-              "gf": 7,
-              "ga": 1,
-              "gd": 6,
-              "points": 4,
-              "form": "WDW"
-            },
-            {
               "pos": 4,
               "team": "SESA Football Academy",
               "logo": "https://administrator.the-aiff.com/uploads/sm_SFANewLogo_1658138240.png",
-              "played": 2,
+              "played": 3,
               "won": 1,
               "drawn": 0,
-              "lost": 1,
+              "lost": 2,
               "gf": 3,
-              "ga": 7,
-              "gd": -4,
+              "ga": 10,
+              "gd": -7,
               "points": 3,
               "form": "LWL"
             },
@@ -932,5 +932,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-16T16:07:36.050Z"
+  "updatedAt": "2026-12-16T16:11:40.185Z"
 }
