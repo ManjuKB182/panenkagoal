@@ -1414,7 +1414,7 @@
       "home": "PEHLUM LAMHIL LAWM",
       "venue": "Durtlang Football Stadium",
       "status": "scheduled",
-      "kickoff": "2026-12-17T05:00:00.000Z"
+      "kickoff": "2026-12-17T04:30:00.000Z"
     },
     {
       "id": "aiff-79006",
@@ -1483,14 +1483,19 @@
   ],
   "scorers": [
     {
+      "player": "Rajendar",
+      "team": "South United FC",
+      "goals": 5
+    },
+    {
       "player": "CHINGLEMBA MONGJAM",
       "team": "South United FC",
       "goals": 5
     },
     {
-      "player": "Rajendar",
-      "team": "South United FC",
-      "goals": 5
+      "player": "Arth Chandramoorthy",
+      "team": "Bangalore City FC",
+      "goals": 3
     },
     {
       "player": "Efron Dsa",
@@ -1501,12 +1506,7 @@
       "player": "Aaron  Joseph Jimmy",
       "team": "Kickstart FC Karnataka",
       "goals": 3
-    },
-    {
-      "player": "Yasodhar Macharla",
-      "team": "Bangalore City FC",
-      "goals": 3
     }
   ],
-  "updatedAt": "2026-12-16T05:52:32.757Z"
+  "updatedAt": "2026-12-16T10:01:25.228Z"
 }
