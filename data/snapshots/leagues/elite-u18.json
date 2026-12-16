@@ -3251,8 +3251,10 @@
       "away": "Real Kashmir FC",
       "home": "Downtown Heroes Football Club",
       "venue": "TRC GROUND, SRINAGAR",
-      "status": "scheduled",
-      "kickoff": "2026-12-16T09:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-16T09:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 1
     },
     {
       "id": "aiff-75954",
@@ -3378,5 +3380,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-16T12:07:46.938Z"
+  "updatedAt": "2026-12-16T12:16:26.314Z"
 }
