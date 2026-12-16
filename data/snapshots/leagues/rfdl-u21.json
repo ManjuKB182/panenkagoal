@@ -5331,9 +5331,29 @@
       "kickoff": "2026-12-16T08:30:00+05:30",
       "home": "Mumbai City FC",
       "away": "FC Goa",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "Sesa Football Academy, Thivim",
-      "round": "Zonal Group Stage"
+      "round": "Zonal Group Stage",
+      "homeScore": 0,
+      "awayScore": 4,
+      "goals": [
+        {
+          "player": "Bryson Dias",
+          "team": "FC Goa"
+        },
+        {
+          "player": "Sangam Subhash Shetye",
+          "team": "FC Goa"
+        },
+        {
+          "player": "Lalmuanpuia",
+          "team": "FC Goa"
+        },
+        {
+          "player": "Bryson Dias",
+          "team": "FC Goa"
+        }
+      ]
     },
     {
       "id": "aiff-78790",
@@ -5889,6 +5909,11 @@
       "goals": 3
     },
     {
+      "player": "Bryson Dias",
+      "team": "FC Goa",
+      "goals": 3
+    },
+    {
       "team": "Punjab FC",
       "player": "Subham Gurung",
       "goals": 3
@@ -6309,6 +6334,11 @@
       "goals": 2
     },
     {
+      "player": "Lalmuanpuia",
+      "team": "FC Goa",
+      "goals": 2
+    },
+    {
       "team": "Bidhannagar Municipal Sports Academy",
       "player": "Swarnadip Das",
       "goals": 2
@@ -6491,11 +6521,6 @@
     {
       "team": "FC Goa",
       "player": "Joybud Mesquita",
-      "goals": 1
-    },
-    {
-      "team": "FC Goa",
-      "player": "Bryson Dias",
       "goals": 1
     },
     {
@@ -7139,11 +7164,6 @@
       "goals": 1
     },
     {
-      "team": "FC Goa",
-      "player": "Lalmuanpuia",
-      "goals": 1
-    },
-    {
       "team": "SESA Football Academy",
       "player": "Kreepal Dhargalkar",
       "goals": 1
@@ -7277,7 +7297,12 @@
       "team": "Sreenidhi Sports Academy",
       "player": "Mirza Abbas Ali Baig",
       "goals": 1
+    },
+    {
+      "player": "Sangam Subhash Shetye",
+      "team": "FC Goa",
+      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-16T05:22:38.804Z"
+  "updatedAt": "2026-12-16T05:31:29.252Z"
 }
