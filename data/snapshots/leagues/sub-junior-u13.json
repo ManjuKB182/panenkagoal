@@ -477,6 +477,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "South United FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11949-logo_small-1658233791.jpg",
+              "played": 2,
+              "won": 1,
+              "drawn": 1,
+              "lost": 0,
+              "gf": 8,
+              "ga": 1,
+              "gd": 7,
+              "points": 4
+            },
+            {
+              "pos": 2,
               "team": "Roots Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_rootsfootballpng200x200_1659611505.png",
               "played": 1,
@@ -489,22 +502,9 @@
               "points": 3
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "The Sports School",
               "logo": "https://aiff.b-cdn.net/uploads/sm_TSSLOGO_1721190499.png",
-              "played": 1,
-              "won": 0,
-              "drawn": 1,
-              "lost": 0,
-              "gf": 1,
-              "ga": 1,
-              "gd": 0,
-              "points": 1
-            },
-            {
-              "pos": 3,
-              "team": "South United FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11949-logo_small-1658233791.jpg",
               "played": 1,
               "won": 0,
               "drawn": 1,
@@ -518,13 +518,13 @@
               "pos": 4,
               "team": "Conscient Football Bangalore",
               "logo": "https://aiff.b-cdn.net/logos/sm_13743-logo_small-1721892224.jpeg",
-              "played": 1,
+              "played": 2,
               "won": 0,
               "drawn": 0,
-              "lost": 1,
+              "lost": 2,
               "gf": 0,
-              "ga": 10,
-              "gd": -10,
+              "ga": 17,
+              "gd": -17,
               "points": 0
             }
           ]
@@ -1538,5 +1538,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-16T06:37:15.631Z"
+  "updatedAt": "2026-12-16T06:56:33.772Z"
 }
