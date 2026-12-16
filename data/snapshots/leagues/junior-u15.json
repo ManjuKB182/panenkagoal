@@ -239,6 +239,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "MUM - Dsouza Football Academy",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_DFALogoNew012Copy_1750333655.png",
+              "played": 2,
+              "won": 1,
+              "drawn": 1,
+              "lost": 0,
+              "gf": 8,
+              "ga": 2,
+              "gd": 6,
+              "points": 4
+            },
+            {
+              "pos": 2,
               "team": "Sporting Club de Thane ",
               "logo": "https://aiff.b-cdn.net/logos/sm_15707-logo_small-1693058521.png",
               "played": 1,
@@ -251,29 +264,16 @@
               "points": 3
             },
             {
-              "pos": 2,
-              "team": "MUM - Dsouza Football Academy",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_DFALogoNew012Copy_1750333655.png",
-              "played": 1,
-              "won": 0,
-              "drawn": 1,
-              "lost": 0,
-              "gf": 2,
-              "ga": 2,
-              "gd": 0,
-              "points": 1
-            },
-            {
               "pos": 3,
               "team": "Mumbai Soccer Prodigies",
               "logo": "https://aiff.b-cdn.net/uploads/sm_MSPFINALLOGO_1782219330.png",
-              "played": 1,
+              "played": 2,
               "won": 0,
               "drawn": 0,
-              "lost": 1,
+              "lost": 2,
               "gf": 2,
-              "ga": 3,
-              "gd": -1,
+              "ga": 9,
+              "gd": -7,
               "points": 0
             }
           ]
@@ -1508,5 +1508,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-16T11:37:24.776Z"
+  "updatedAt": "2026-12-16T12:21:32.462Z"
 }
