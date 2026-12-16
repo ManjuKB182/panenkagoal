@@ -919,7 +919,9 @@
       "away": "Inter Kashi",
       "homeShort": "CFC",
       "awayShort": "KSHI",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
       "venue": "Jawaharlal Nehru Stadium, Chennai",
       "round": "Match 54"
     },
@@ -2504,5 +2506,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-14T16:51:58.265Z"
+  "updatedAt": "2026-12-16T11:31:01.959Z"
 }
