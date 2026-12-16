@@ -287,6 +287,20 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Kemp Football Club",
+              "logo": "https://administrator.the-aiff.com/uploads/sm_KempFinalColorPNG_1660214685.png",
+              "played": 3,
+              "won": 1,
+              "drawn": 2,
+              "lost": 0,
+              "gf": 11,
+              "ga": 6,
+              "gd": 5,
+              "points": 5,
+              "form": "WDD"
+            },
+            {
+              "pos": 2,
               "team": "Sporting Club Bacaim",
               "logo": "https://administrator.the-aiff.com/uploads/sm_Logo_1649158170.jpg",
               "played": 3,
@@ -300,7 +314,7 @@
               "form": "WDD"
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "United Kolkata Sports Club",
               "logo": "https://administrator.the-aiff.com/uploads/sm_IMG0017_1751623067.jpeg",
               "played": 2,
@@ -312,20 +326,6 @@
               "gd": 6,
               "points": 4,
               "form": "WD"
-            },
-            {
-              "pos": 3,
-              "team": "Kemp Football Club",
-              "logo": "https://administrator.the-aiff.com/uploads/sm_KempFinalColorPNG_1660214685.png",
-              "played": 2,
-              "won": 1,
-              "drawn": 1,
-              "lost": 0,
-              "gf": 8,
-              "ga": 3,
-              "gd": 5,
-              "points": 4,
-              "form": "WDD"
             },
             {
               "pos": 4,
@@ -358,14 +358,14 @@
               "pos": 6,
               "team": "Youth Welfare Club, Thambalkhong, Imphal",
               "logo": "https://administrator.the-aiff.com/uploads/sm_ywclogo_1576738900.jpg",
-              "played": 2,
+              "played": 3,
               "won": 0,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 2,
-              "gf": 1,
-              "ga": 4,
+              "gf": 4,
+              "ga": 7,
               "gd": -3,
-              "points": 0,
+              "points": 1,
               "form": "LLD"
             }
           ]
@@ -930,5 +930,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-16T11:52:28.075Z"
+  "updatedAt": "2026-12-16T12:01:08.737Z"
 }

@@ -1179,8 +1179,10 @@
       "away": "Adrenaline New Era",
       "home": "Young Steps Academy",
       "venue": "YSA Ground, SRPF",
-      "status": "scheduled",
-      "kickoff": "2026-12-16T09:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-16T09:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 5
     },
     {
       "id": "aiff-79032",
@@ -1550,5 +1552,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-16T11:57:37.751Z"
+  "updatedAt": "2026-12-16T12:01:29.217Z"
 }
