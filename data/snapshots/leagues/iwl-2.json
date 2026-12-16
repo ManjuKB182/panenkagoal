@@ -287,6 +287,20 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Sporting Club Bacaim",
+              "logo": "https://administrator.the-aiff.com/uploads/sm_Logo_1649158170.jpg",
+              "played": 3,
+              "won": 1,
+              "drawn": 2,
+              "lost": 0,
+              "gf": 3,
+              "ga": 1,
+              "gd": 2,
+              "points": 5,
+              "form": "WDD"
+            },
+            {
+              "pos": 2,
               "team": "United Kolkata Sports Club",
               "logo": "https://administrator.the-aiff.com/uploads/sm_IMG0017_1751623067.jpeg",
               "played": 2,
@@ -300,7 +314,7 @@
               "form": "WD"
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "Kemp Football Club",
               "logo": "https://administrator.the-aiff.com/uploads/sm_KempFinalColorPNG_1660214685.png",
               "played": 2,
@@ -310,20 +324,6 @@
               "gf": 8,
               "ga": 3,
               "gd": 5,
-              "points": 4,
-              "form": "WD"
-            },
-            {
-              "pos": 3,
-              "team": "Sporting Club Bacaim",
-              "logo": "https://administrator.the-aiff.com/uploads/sm_Logo_1649158170.jpg",
-              "played": 2,
-              "won": 1,
-              "drawn": 1,
-              "lost": 0,
-              "gf": 3,
-              "ga": 1,
-              "gd": 2,
               "points": 4,
               "form": "WD"
             },
@@ -344,15 +344,15 @@
             {
               "pos": 5,
               "team": "JAKREM SPORTS CLUB",
-              "played": 2,
+              "played": 3,
               "won": 0,
-              "drawn": 1,
+              "drawn": 2,
               "lost": 1,
               "gf": 2,
               "ga": 8,
               "gd": -6,
-              "points": 1,
-              "form": "LD"
+              "points": 2,
+              "form": "LDD"
             },
             {
               "pos": 6,
@@ -445,7 +445,9 @@
       "kickoff": "2026-12-16T08:30:00+05:30",
       "home": "Sporting Club Bacaim",
       "away": "JAKREM SPORTS CLUB",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "ft",
       "venue": "DULER STADIUM, GOA",
       "round": "Final Round"
     },
@@ -926,5 +928,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-14T16:22:53.587Z"
+  "updatedAt": "2026-12-16T05:11:10.747Z"
 }
