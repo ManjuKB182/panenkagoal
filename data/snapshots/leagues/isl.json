@@ -932,7 +932,9 @@
       "away": "Sporting Club Delhi",
       "homeShort": "OFC",
       "awayShort": "SCD",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
       "venue": "Kalinga Stadium, Bhubaneswar",
       "round": "Match 55"
     },
@@ -2506,5 +2508,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-16T13:27:28.411Z"
+  "updatedAt": "2026-12-16T14:06:12.591Z"
 }
