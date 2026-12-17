@@ -1419,8 +1419,10 @@
       "away": "MFA Elite Football Academy",
       "home": "PEHLUM LAMHIL LAWM",
       "venue": "Durtlang Football Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-17T04:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-17T04:30:00.000Z",
+      "homeScore": 3,
+      "awayScore": 3
     },
     {
       "id": "aiff-79006",
@@ -1443,8 +1445,10 @@
       "away": "BBFS Shillong",
       "home": "Little Star Academy",
       "venue": "DGAR LAITKOR",
-      "status": "scheduled",
-      "kickoff": "2026-12-17T04:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-17T04:30:00.000Z",
+      "homeScore": 3,
+      "awayScore": 1
     },
     {
       "id": "aiff-79697",
@@ -1554,5 +1558,5 @@
       "goals": 3
     }
   ],
-  "updatedAt": "2026-12-17T07:08:00.344Z"
+  "updatedAt": "2026-12-17T07:12:13.714Z"
 }
