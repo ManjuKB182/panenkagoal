@@ -5328,74 +5328,74 @@
     },
     {
       "id": "aiff-78788",
-      "kickoff": "2026-12-16T08:30:00+05:30",
-      "home": "Mumbai City FC",
       "away": "FC Goa",
-      "status": "ft",
-      "venue": "Sesa Football Academy, Thivim",
-      "round": "Zonal Group Stage",
-      "homeScore": 0,
-      "awayScore": 4,
+      "home": "Mumbai City FC",
       "goals": [
         {
-          "player": "Bryson Dias",
-          "team": "FC Goa"
+          "team": "FC Goa",
+          "player": "Bryson Dias"
         },
         {
-          "player": "Sangam Subhash Shetye",
-          "team": "FC Goa"
+          "team": "FC Goa",
+          "player": "Sangam Subhash Shetye"
         },
         {
-          "player": "Lalmuanpuia",
-          "team": "FC Goa"
+          "team": "FC Goa",
+          "player": "Lalmuanpuia"
         },
         {
-          "player": "Bryson Dias",
-          "team": "FC Goa"
+          "team": "FC Goa",
+          "player": "Bryson Dias"
         }
-      ]
+      ],
+      "round": "Zonal Group Stage",
+      "venue": "Sesa Football Academy, Thivim",
+      "status": "ft",
+      "kickoff": "2026-12-16T08:30:00+05:30",
+      "awayScore": 4,
+      "homeScore": 0
     },
     {
       "id": "aiff-78790",
-      "kickoff": "2026-12-16T15:45:00+05:30",
-      "home": "Reliance Foundation Young Champs",
       "away": "Dempo Sports Club",
-      "status": "ft",
-      "venue": "Sesa Football Academy, Thivim",
-      "round": "Zonal Group Stage",
-      "homeScore": 0,
-      "awayScore": 1,
+      "home": "Reliance Foundation Young Champs",
       "goals": [
         {
-          "player": "Swavel Cristiano  Furtado",
-          "team": "Dempo Sports Club"
+          "team": "Dempo Sports Club",
+          "player": "Swavel Cristiano  Furtado"
         }
-      ]
+      ],
+      "round": "Zonal Group Stage",
+      "venue": "Sesa Football Academy, Thivim",
+      "status": "ft",
+      "kickoff": "2026-12-16T15:45:00+05:30",
+      "awayScore": 1,
+      "homeScore": 0
     },
     {
       "id": "aiff-78789",
-      "kickoff": "2026-12-16T15:45:00+05:30",
-      "home": "Maharashtra Oranje FC",
       "away": "SESA Football Academy",
-      "status": "ft",
-      "venue": "Vagator Parish Football Ground",
-      "round": "Zonal Group Stage",
-      "homeScore": 2,
-      "awayScore": 2,
+      "home": "Maharashtra Oranje FC",
       "goals": [
         {
-          "player": "Franson Furtado",
-          "team": "SESA Football Academy"
+          "team": "SESA Football Academy",
+          "player": "Franson Furtado"
         },
         {
-          "player": "Zubin Arikkadan",
-          "team": "Maharashtra Oranje FC"
+          "team": "Maharashtra Oranje FC",
+          "player": "Zubin Arikkadan"
         },
         {
-          "player": "Aarav Bhuta",
-          "team": "Maharashtra Oranje FC"
+          "team": "Maharashtra Oranje FC",
+          "player": "Aarav Bhuta"
         }
-      ]
+      ],
+      "round": "Zonal Group Stage",
+      "venue": "Vagator Parish Football Ground",
+      "status": "ft",
+      "kickoff": "2026-12-16T15:45:00+05:30",
+      "awayScore": 2,
+      "homeScore": 2
     },
     {
       "id": "aiff-78797",
@@ -5745,8 +5745,8 @@
   ],
   "scorers": [
     {
-      "player": "Swavel Cristiano  Furtado",
       "team": "Dempo Sports Club",
+      "player": "Swavel Cristiano  Furtado",
       "goals": 15
     },
     {
@@ -5945,8 +5945,8 @@
       "goals": 3
     },
     {
-      "player": "Bryson Dias",
       "team": "FC Goa",
+      "player": "Bryson Dias",
       "goals": 3
     },
     {
@@ -6050,8 +6050,8 @@
       "goals": 2
     },
     {
-      "player": "Aarav Bhuta",
       "team": "Maharashtra Oranje FC",
+      "player": "Aarav Bhuta",
       "goals": 2
     },
     {
@@ -6375,8 +6375,8 @@
       "goals": 2
     },
     {
-      "player": "Lalmuanpuia",
       "team": "FC Goa",
+      "player": "Lalmuanpuia",
       "goals": 2
     },
     {
@@ -7335,18 +7335,23 @@
       "goals": 1
     },
     {
-      "player": "Sangam Subhash Shetye",
       "team": "FC Goa",
+      "player": "Sangam Subhash Shetye",
       "goals": 1
     },
     {
-      "player": "Franson Furtado",
       "team": "SESA Football Academy",
+      "player": "Franson Furtado",
       "goals": 1
     },
     {
-      "player": "Zubin Arikkadan",
       "team": "Maharashtra Oranje FC",
+      "player": "Zubin Arikkadan",
+      "goals": 1
+    },
+    {
+      "player": "Sukhwinder Singh",
+      "team": "BBFS Garhwal Heroes Football Club",
       "goals": 1
     },
     {
@@ -7355,5 +7360,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-17T04:46:28.608Z"
+  "updatedAt": "2026-12-17T04:47:36.456Z"
 }
