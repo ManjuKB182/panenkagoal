@@ -1898,17 +1898,30 @@
               "pos": 3,
               "team": "PEHLUM LAMHIL LAWM",
               "logo": "https://aiff.b-cdn.net/uploads/sm_plllogopng_1793293635.png",
-              "played": 4,
+              "played": 5,
               "won": 3,
               "drawn": 1,
-              "lost": 0,
+              "lost": 1,
               "gf": 11,
-              "ga": 6,
-              "gd": 5,
+              "ga": 7,
+              "gd": 4,
               "points": 10
             },
             {
               "pos": 4,
+              "team": "Lushai Corner FA",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Asset24x_1796889747.png",
+              "played": 6,
+              "won": 2,
+              "drawn": 1,
+              "lost": 3,
+              "gf": 9,
+              "ga": 10,
+              "gd": -1,
+              "points": 7
+            },
+            {
+              "pos": 5,
               "team": "Shillong Lajong FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_8012-logo_small-1795593490.png",
               "played": 5,
@@ -1919,19 +1932,6 @@
               "ga": 9,
               "gd": 0,
               "points": 5
-            },
-            {
-              "pos": 5,
-              "team": "Lushai Corner FA",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_Asset24x_1796889747.png",
-              "played": 5,
-              "won": 1,
-              "drawn": 1,
-              "lost": 3,
-              "gf": 8,
-              "ga": 10,
-              "gd": -2,
-              "points": 4
             },
             {
               "pos": 6,
@@ -3424,13 +3424,13 @@
       "goals": 14
     },
     {
-      "player": "Piyush Bhattarai",
-      "team": "The Sports School",
+      "player": "Rajveer Sujit Gurav",
+      "team": "Pune Krida Prabhodhini Academy",
       "goals": 13
     },
     {
-      "player": "Rajveer Sujit Gurav",
-      "team": "Pune Krida Prabhodhini Academy",
+      "player": "Piyush Bhattarai",
+      "team": "The Sports School",
       "goals": 13
     },
     {
@@ -3439,10 +3439,10 @@
       "goals": 12
     },
     {
-      "player": "Nirvaan Bhatt",
-      "team": "Community Football Club India ",
+      "player": "TAKHELLAMBAM NEWTON MEITEI",
+      "team": "Football Club Mangalore",
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-17T09:52:24.381Z"
+  "updatedAt": "2026-12-17T10:01:25.865Z"
 }
