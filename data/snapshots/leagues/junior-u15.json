@@ -125,34 +125,34 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Juba Sangha FC",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_IMG0350_1660244694.jpg",
-              "played": 0,
-              "won": 0,
+              "team": "Sporting Club Delhi",
+              "logo": "https://aiff.b-cdn.net/logos/sm_13371-logo_small-1766751972.png",
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
+              "gf": 1,
               "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gd": 1,
+              "points": 3
             },
             {
               "pos": 2,
               "team": "Northern United Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_fc_1677561965.jpg",
-              "played": 0,
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 1,
+              "gd": -1,
               "points": 0
             },
             {
               "pos": 3,
-              "team": "Sporting Club Delhi",
-              "logo": "https://aiff.b-cdn.net/logos/sm_13371-logo_small-1766751972.png",
+              "team": "Juba Sangha FC",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_IMG0350_1660244694.jpg",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -1554,15 +1554,15 @@
       "goals": 5
     },
     {
-      "player": "Tathagat Anuj Eleswarapu",
-      "team": "Bravo Football",
-      "goals": 4
-    },
-    {
       "player": "Aarav Navin Mallan",
       "team": "PUNE-UKM Kothrud FC",
       "goals": 4
+    },
+    {
+      "player": "Tathagat Anuj Eleswarapu",
+      "team": "Bravo Football",
+      "goals": 4
     }
   ],
-  "updatedAt": "2026-12-17T13:37:34.030Z"
+  "updatedAt": "2026-12-17T13:56:35.123Z"
 }
