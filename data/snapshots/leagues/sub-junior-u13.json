@@ -1035,26 +1035,26 @@
               "pos": 2,
               "team": "North East United FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11042-logo_small-1576475847.png",
-              "played": 1,
-              "won": 0,
+              "played": 2,
+              "won": 1,
               "drawn": 0,
               "lost": 1,
-              "gf": 2,
-              "ga": 3,
-              "gd": -1,
-              "points": 0
+              "gf": 11,
+              "ga": 6,
+              "gd": 5,
+              "points": 3
             },
             {
               "pos": 3,
               "team": "BBFS Shillong",
               "logo": "https://aiff.b-cdn.net/logos/sm_19106-logo_small-1732173293.png",
-              "played": 1,
+              "played": 2,
               "won": 0,
               "drawn": 0,
-              "lost": 1,
-              "gf": 2,
-              "ga": 5,
-              "gd": -3,
+              "lost": 2,
+              "gf": 5,
+              "ga": 14,
+              "gd": -9,
               "points": 0
             }
           ]
@@ -1558,11 +1558,6 @@
       "goals": 5
     },
     {
-      "player": "Darren Jason Nongpyiur",
-      "team": "Shillong Lajong FC",
-      "goals": 4
-    },
-    {
       "player": "Sarthak Pawar",
       "team": "Maharashtra Oranje FC",
       "goals": 4
@@ -1576,7 +1571,12 @@
       "player": "MRITYUMJAY ROHIT MITHAPRA",
       "team": "MUM - Dsouza Football Academy",
       "goals": 4
+    },
+    {
+      "player": "Darren Jason Nongpyiur",
+      "team": "Shillong Lajong FC",
+      "goals": 4
     }
   ],
-  "updatedAt": "2026-12-17T09:17:32.953Z"
+  "updatedAt": "2026-12-17T09:26:32.664Z"
 }
