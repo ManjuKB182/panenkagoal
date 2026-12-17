@@ -2603,8 +2603,10 @@
       "away": "New Football Club Kerala",
       "home": "Dream Big Soccer School India, Karur",
       "venue": "RAJENDRAN METRICULATION SCHOOL, ERODE",
-      "status": "scheduled",
-      "kickoff": "2026-12-17T10:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-17T10:00:00.000Z",
+      "homeScore": 4,
+      "awayScore": 1
     },
     {
       "id": "aiff-78201",
@@ -3448,5 +3450,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-17T12:16:58.568Z"
+  "updatedAt": "2026-12-17T12:31:24.856Z"
 }
