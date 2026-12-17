@@ -1439,8 +1439,10 @@
       "away": "KFTC Football Academy Kozhikode",
       "home": "New Football Club Kerala",
       "venue": "Thrissur Corporation Stadium",
-      "status": "scheduled",
-      "kickoff": "2026-12-17T10:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-17T10:00:00.000Z",
+      "homeScore": 7,
+      "awayScore": 2
     },
     {
       "id": "aiff-78970",
@@ -1562,5 +1564,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-17T12:22:49.542Z"
+  "updatedAt": "2026-12-17T12:41:21.889Z"
 }
