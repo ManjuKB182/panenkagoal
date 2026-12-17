@@ -1459,8 +1459,10 @@
       "away": "Sporting Club Delhi",
       "home": "Northern United Football Club",
       "venue": "Mahamaya Northern United Sports Arena, Sector 44, Noida",
-      "status": "scheduled",
-      "kickoff": "2026-12-17T07:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-17T07:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 1
     },
     {
       "id": "aiff-79270",
@@ -1564,5 +1566,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-17T13:56:35.123Z"
+  "updatedAt": "2026-12-17T13:57:58.067Z"
 }
