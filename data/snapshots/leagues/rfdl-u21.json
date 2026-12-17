@@ -5431,9 +5431,25 @@
       "kickoff": "2026-12-17T14:00:00+05:30",
       "home": "Shillong Lajong FC",
       "away": "Sudeva Delhi FC",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "MFA Ground",
-      "round": "Zonal Group Stage"
+      "round": "Zonal Group Stage",
+      "homeScore": 1,
+      "awayScore": 2,
+      "goals": [
+        {
+          "player": "Ningthoujam Mukundo Singh",
+          "team": "Sudeva Delhi FC"
+        },
+        {
+          "player": "Christopher Zaithantluanga",
+          "team": "Sudeva Delhi FC"
+        },
+        {
+          "player": "Deibormame Tongper",
+          "team": "Shillong Lajong FC"
+        }
+      ]
     },
     {
       "id": "aiff-78796",
@@ -5994,6 +6010,11 @@
       "goals": 3
     },
     {
+      "player": "Christopher Zaithantluanga",
+      "team": "Sudeva Delhi FC",
+      "goals": 3
+    },
+    {
       "team": "Shillong Lajong FC",
       "player": "Freddy Banteilang Jyrwa",
       "goals": 3
@@ -6176,11 +6197,6 @@
     {
       "team": "Dempo Sports Club",
       "player": "Vedant Gadekar",
-      "goals": 2
-    },
-    {
-      "team": "Sudeva Delhi FC",
-      "player": "Christopher Zaithantluanga",
       "goals": 2
     },
     {
@@ -6416,6 +6432,11 @@
     {
       "team": "Shillong Lajong FC",
       "player": "Emanbha Marbaniang",
+      "goals": 2
+    },
+    {
+      "player": "Ningthoujam Mukundo Singh",
+      "team": "Sudeva Delhi FC",
       "goals": 2
     },
     {
@@ -7299,11 +7320,6 @@
       "goals": 1
     },
     {
-      "team": "Sudeva Delhi FC",
-      "player": "Ningthoujam Mukundo Singh",
-      "goals": 1
-    },
-    {
       "team": "Classic Football Academy",
       "player": "Ningreiso Kasar",
       "goals": 1
@@ -7379,10 +7395,15 @@
       "goals": 1
     },
     {
+      "player": "Deibormame Tongper",
+      "team": "Shillong Lajong FC",
+      "goals": 1
+    },
+    {
       "player": "Sukhwinder Singh",
       "team": "BBFS Garhwal Heroes Football Club",
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-17T10:52:35.638Z"
+  "updatedAt": "2026-12-17T11:01:25.241Z"
 }
