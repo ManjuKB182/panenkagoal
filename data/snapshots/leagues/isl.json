@@ -945,7 +945,9 @@
       "away": "Mohun Bagan Super Giant",
       "homeShort": "MCFC",
       "awayShort": "MBSG",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
       "venue": "Mumbai Football Arena, Mumbai",
       "round": "Match 56"
     },
@@ -2508,5 +2510,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-16T16:47:17.735Z"
+  "updatedAt": "2026-12-17T11:31:14.804Z"
 }
