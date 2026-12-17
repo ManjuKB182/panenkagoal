@@ -1403,8 +1403,10 @@
       "away": "Conscient Football Bangalore",
       "home": "Roots Football Club",
       "venue": "HAL Ground",
-      "status": "scheduled",
-      "kickoff": "2026-12-17T14:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-17T14:00:00.000Z",
+      "homeScore": 15,
+      "awayScore": 0
     },
     {
       "id": "aiff-78965",
@@ -1566,5 +1568,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-17T16:27:31.489Z"
+  "updatedAt": "2026-12-17T16:31:33.983Z"
 }
