@@ -1419,8 +1419,10 @@
       "away": "North East United FC",
       "home": "BBFS Shillong",
       "venue": "DGAR Laitkor Football Ground",
-      "status": "scheduled",
-      "kickoff": "2026-12-17T07:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-17T07:30:00.000Z",
+      "homeScore": 3,
+      "awayScore": 9
     },
     {
       "id": "aiff-79042",
@@ -1578,5 +1580,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-17T10:02:45.350Z"
+  "updatedAt": "2026-12-17T10:07:39.147Z"
 }
