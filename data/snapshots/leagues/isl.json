@@ -11,6 +11,22 @@
           "rows": [
             {
               "pos": 1,
+              "prevPos": 8,
+              "team": "Mohun Bagan Super Giant",
+              "short": "MBSG",
+              "logo": "/logos/isl/1874.png",
+              "played": 9,
+              "won": 6,
+              "drawn": 1,
+              "lost": 2,
+              "gf": 15,
+              "ga": 11,
+              "gd": 4,
+              "points": 19,
+              "form": "WWDLD"
+            },
+            {
+              "pos": 2,
               "prevPos": 1,
               "team": "Bengaluru FC",
               "short": "BFC",
@@ -24,22 +40,6 @@
               "gd": 8,
               "points": 19,
               "form": "DWWWW"
-            },
-            {
-              "pos": 2,
-              "prevPos": 8,
-              "team": "Mohun Bagan Super Giant",
-              "short": "MBSG",
-              "logo": "/logos/isl/1874.png",
-              "played": 9,
-              "won": 6,
-              "drawn": 1,
-              "lost": 2,
-              "gf": 13,
-              "ga": 9,
-              "gd": 4,
-              "points": 19,
-              "form": "WWWDL"
             },
             {
               "pos": 3,
@@ -171,6 +171,22 @@
             },
             {
               "pos": 11,
+              "prevPos": 9,
+              "team": "Mumbai City FC",
+              "short": "MCFC",
+              "logo": "/logos/isl/506.png",
+              "played": 8,
+              "won": 0,
+              "drawn": 2,
+              "lost": 6,
+              "gf": 6,
+              "ga": 16,
+              "gd": -10,
+              "points": 2,
+              "form": "LLLLD"
+            },
+            {
+              "pos": 12,
               "prevPos": 11,
               "team": "Odisha FC",
               "short": "OFC",
@@ -184,22 +200,6 @@
               "gd": -6,
               "points": 2,
               "form": "DLLLL"
-            },
-            {
-              "pos": 12,
-              "prevPos": 9,
-              "team": "Mumbai City FC",
-              "short": "MCFC",
-              "logo": "/logos/isl/506.png",
-              "played": 8,
-              "won": 0,
-              "drawn": 2,
-              "lost": 6,
-              "gf": 4,
-              "ga": 14,
-              "gd": -10,
-              "points": 2,
-              "form": "LLLLL"
             },
             {
               "pos": 13,
@@ -2510,5 +2510,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-17T13:26:07.992Z"
+  "updatedAt": "2026-12-17T13:27:15.085Z"
 }
