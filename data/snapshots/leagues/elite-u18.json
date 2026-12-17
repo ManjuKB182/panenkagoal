@@ -3319,8 +3319,10 @@
       "away": "Minerva Academy FC",
       "home": "Punjab FC",
       "venue": "ROUNDGLASS SPORTS ACADEMY",
-      "status": "scheduled",
-      "kickoff": "2026-12-17T09:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-17T09:00:00.000Z",
+      "homeScore": 5,
+      "awayScore": 3
     },
     {
       "id": "aiff-77880",
@@ -3446,5 +3448,5 @@
       "goals": 10
     }
   ],
-  "updatedAt": "2026-12-17T11:33:01.390Z"
+  "updatedAt": "2026-12-17T11:46:23.960Z"
 }
