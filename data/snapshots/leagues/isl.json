@@ -958,7 +958,9 @@
       "away": "East Bengal FC",
       "homeShort": "BFC",
       "awayShort": "EBFC",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
       "venue": "Sree Kanteerava Stadium, Bengaluru",
       "round": "Match 57"
     },
@@ -2510,5 +2512,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-17T13:32:31.203Z"
+  "updatedAt": "2026-12-17T14:01:09.648Z"
 }
