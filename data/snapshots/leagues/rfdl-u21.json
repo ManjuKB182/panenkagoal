@@ -855,6 +855,19 @@
             },
             {
               "pos": 2,
+              "team": "Classic Football Academy",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_CFALOGO_1635601830.png",
+              "played": 3,
+              "won": 2,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 7,
+              "ga": 5,
+              "gd": 2,
+              "points": 6
+            },
+            {
+              "pos": 3,
               "team": "Rangdajied United Football Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_8013-logo_small-1776328116.jpeg",
               "played": 3,
@@ -865,19 +878,6 @@
               "ga": 9,
               "gd": -1,
               "points": 4
-            },
-            {
-              "pos": 3,
-              "team": "Classic Football Academy",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_CFALOGO_1635601830.png",
-              "played": 2,
-              "won": 1,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 4,
-              "ga": 4,
-              "gd": 0,
-              "points": 3
             },
             {
               "pos": 4,
@@ -896,13 +896,13 @@
               "pos": 5,
               "team": "Asufii Fa",
               "logo": "https://aiff.b-cdn.net/logos/sm_16748-logo_small-1698472781.JPG",
-              "played": 2,
+              "played": 3,
               "won": 0,
               "drawn": 1,
-              "lost": 1,
-              "gf": 5,
-              "ga": 6,
-              "gd": -1,
+              "lost": 2,
+              "gf": 6,
+              "ga": 9,
+              "gd": -3,
               "points": 1
             },
             {
@@ -7359,5 +7359,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-17T07:17:28.519Z"
+  "updatedAt": "2026-12-17T07:26:20.311Z"
 }
