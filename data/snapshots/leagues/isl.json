@@ -11,6 +11,22 @@
           "rows": [
             {
               "pos": 1,
+              "prevPos": 1,
+              "team": "Bengaluru FC",
+              "short": "BFC",
+              "logo": "/logos/isl/656.png",
+              "played": 8,
+              "won": 6,
+              "drawn": 2,
+              "lost": 0,
+              "gf": 16,
+              "ga": 8,
+              "gd": 8,
+              "points": 20,
+              "form": "WWWWD"
+            },
+            {
+              "pos": 2,
               "prevPos": 8,
               "team": "Mohun Bagan Super Giant",
               "short": "MBSG",
@@ -24,22 +40,6 @@
               "gd": 4,
               "points": 20,
               "form": "WWDLD"
-            },
-            {
-              "pos": 2,
-              "prevPos": 1,
-              "team": "Bengaluru FC",
-              "short": "BFC",
-              "logo": "/logos/isl/656.png",
-              "played": 7,
-              "won": 6,
-              "drawn": 1,
-              "lost": 0,
-              "gf": 13,
-              "ga": 5,
-              "gd": 8,
-              "points": 19,
-              "form": "DWWWW"
             },
             {
               "pos": 3,
@@ -143,15 +143,15 @@
               "team": "East Bengal FC",
               "short": "EBFC",
               "logo": "/logos/isl/1102.png",
-              "played": 7,
+              "played": 8,
               "won": 3,
-              "drawn": 1,
+              "drawn": 2,
               "lost": 3,
-              "gf": 16,
-              "ga": 10,
+              "gf": 19,
+              "ga": 13,
               "gd": 6,
-              "points": 10,
-              "form": "LDLLW"
+              "points": 11,
+              "form": "DLLWD"
             },
             {
               "pos": 10,
@@ -2512,5 +2512,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-17T15:56:06.064Z"
+  "updatedAt": "2026-12-17T15:57:14.412Z"
 }
