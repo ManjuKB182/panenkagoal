@@ -1540,8 +1540,8 @@
       "venue": "Ground No. 1, Turf Ground",
       "status": "ft",
       "kickoff": "2026-12-18T03:00:00.000Z",
-      "homeScore": 4,
-      "awayScore": 0
+      "awayScore": 0,
+      "homeScore": 4
     },
     {
       "id": "aiff-79698",
@@ -1658,6 +1658,11 @@
   ],
   "scorers": [
     {
+      "player": "CHINGLEMBA MONGJAM",
+      "team": "South United FC",
+      "goals": 5
+    },
+    {
       "player": "Rajendar",
       "team": "South United FC",
       "goals": 5
@@ -1668,20 +1673,15 @@
       "goals": 5
     },
     {
-      "player": "CHINGLEMBA MONGJAM",
-      "team": "South United FC",
-      "goals": 5
-    },
-    {
-      "player": "Roshan Bhunia",
-      "team": "Roots Football Club",
+      "player": "Aibannangkhraw Kharumnuid",
+      "team": "Shillong Lajong FC",
       "goals": 4
     },
     {
-      "player": "Tathagat Anuj Eleswarapu",
-      "team": "Bravo Football",
+      "player": "Aarav Navin Mallan",
+      "team": "PUNE-UKM Kothrud FC",
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-18T06:31:30.657Z"
+  "updatedAt": "2026-12-18T06:32:32.136Z"
 }
