@@ -5560,9 +5560,17 @@
       "kickoff": "2026-12-18T19:30:00+05:30",
       "home": "PFC Kerala",
       "away": "Kerala United FC",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "TMK Arena, Vadakkencherry",
-      "round": "Zonal Group Stage"
+      "round": "Zonal Group Stage",
+      "homeScore": 1,
+      "awayScore": 0,
+      "goals": [
+        {
+          "player": "Athul M",
+          "team": "PFC Kerala"
+        }
+      ]
     },
     {
       "id": "aiff-78810",
@@ -7482,7 +7490,12 @@
       "team": "BBFS Garhwal Heroes Football Club",
       "player": "Sukhwinder Singh",
       "goals": 1
+    },
+    {
+      "player": "Athul M",
+      "team": "PFC Kerala",
+      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-18T04:27:45.288Z"
+  "updatedAt": "2026-12-18T04:31:33.970Z"
 }
