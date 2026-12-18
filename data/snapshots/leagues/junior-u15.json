@@ -1564,8 +1564,10 @@
       "away": "Shillong Lajong FC",
       "home": "4 For All Football Academy",
       "venue": "DGAR LAITKOR",
-      "status": "scheduled",
-      "kickoff": "2026-12-18T04:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-18T04:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 5
     },
     {
       "id": "aiff-78986",
@@ -1683,5 +1685,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-18T06:42:40.816Z"
+  "updatedAt": "2026-12-18T07:02:36.083Z"
 }
