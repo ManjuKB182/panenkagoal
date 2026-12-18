@@ -926,6 +926,32 @@
           "rows": [
             {
               "pos": 1,
+              "team": "RKM FOOTBALL ACADEMY",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_RKMFA_1675477867.jpeg",
+              "played": 1,
+              "won": 1,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 4,
+              "ga": 0,
+              "gd": 4,
+              "points": 3
+            },
+            {
+              "pos": 2,
+              "team": "BRAHMAVID FOOTBALL ACADEMY",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_BFAWhitelogo_1676264479.jpeg",
+              "played": 1,
+              "won": 0,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 0,
+              "ga": 4,
+              "gd": -4,
+              "points": 0
+            },
+            {
+              "pos": 3,
               "team": "Adamas United Sports Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20240402211655_1712072860.jpg",
               "played": 0,
@@ -938,35 +964,9 @@
               "points": 0
             },
             {
-              "pos": 2,
-              "team": "BRAHMAVID FOOTBALL ACADEMY",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_BFAWhitelogo_1676264479.jpeg",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
-              "pos": 3,
+              "pos": 4,
               "team": "ODM FOOTBALL SCHOOLS",
               "logo": "https://aiff.b-cdn.net/uploads/sm_ODMFootballSchoolsLogo_1785305626.jpeg",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
-              "pos": 4,
-              "team": "RKM FOOTBALL ACADEMY",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_RKMFA_1675477867.jpeg",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -1624,5 +1624,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-18T05:17:41.357Z"
+  "updatedAt": "2026-12-18T05:23:05.335Z"
 }
