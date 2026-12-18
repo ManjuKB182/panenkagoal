@@ -536,26 +536,26 @@
               "pos": 1,
               "team": "Bangalore City FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_bcfclogo2_1597415004.jpg",
-              "played": 1,
-              "won": 1,
+              "played": 2,
+              "won": 2,
               "drawn": 0,
               "lost": 0,
-              "gf": 9,
-              "ga": 0,
-              "gd": 9,
-              "points": 3
+              "gf": 12,
+              "ga": 2,
+              "gd": 10,
+              "points": 6
             },
             {
               "pos": 2,
               "team": "Kickstart FC Karnataka",
               "logo": "https://aiff.b-cdn.net/logos/sm_12772-logo_small-1683175136.png",
-              "played": 1,
+              "played": 2,
               "won": 1,
               "drawn": 0,
-              "lost": 0,
-              "gf": 8,
-              "ga": 0,
-              "gd": 8,
+              "lost": 1,
+              "gf": 10,
+              "ga": 3,
+              "gd": 7,
               "points": 3
             },
             {
@@ -1565,7 +1565,7 @@
     {
       "player": "CHRISTOPHER THANGMINLEN DOUNGEL",
       "team": "Bangalore City FC",
-      "goals": 5
+      "goals": 6
     },
     {
       "player": "Naman Advani",
@@ -1573,20 +1573,20 @@
       "goals": 5
     },
     {
+      "player": "Darren Jason Nongpyiur",
+      "team": "Shillong Lajong FC",
+      "goals": 4
+    },
+    {
+      "player": "Moirangthem Yaiphaba Meetei",
+      "team": "Kickstart FC Karnataka",
+      "goals": 4
+    },
+    {
       "player": "Sarthak Pawar",
       "team": "Maharashtra Oranje FC",
       "goals": 4
-    },
-    {
-      "player": "Davidson Lyngdoh Marshilong",
-      "team": "Little Star Academy",
-      "goals": 4
-    },
-    {
-      "player": "MRITYUMJAY ROHIT MITHAPRA",
-      "team": "MUM - Dsouza Football Academy",
-      "goals": 4
     }
   ],
-  "updatedAt": "2026-12-18T06:02:46.803Z"
+  "updatedAt": "2026-12-18T06:26:26.315Z"
 }
