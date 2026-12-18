@@ -5586,9 +5586,12 @@
       "kickoff": "2026-12-18T10:00:00+05:30",
       "home": "Sreenidhi Sports Academy",
       "away": "Bengaluru Football Club",
-      "status": "scheduled",
+      "status": "ft",
       "venue": "TMK Arena, Vadakkencherry",
-      "round": "Zonal Group Stage"
+      "round": "Zonal Group Stage",
+      "homeScore": 0,
+      "awayScore": 1,
+      "goals": []
     },
     {
       "id": "aiff-78801",
@@ -7497,5 +7500,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-18T06:57:14.787Z"
+  "updatedAt": "2026-12-18T07:01:24.677Z"
 }
