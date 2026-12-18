@@ -125,6 +125,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Sudeva Delhi FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11400-logo_small-1635259548.png",
+              "played": 1,
+              "won": 1,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 14,
+              "ga": 0,
+              "gd": 14,
+              "points": 3
+            },
+            {
+              "pos": 2,
               "team": "Sporting Club Delhi",
               "logo": "https://aiff.b-cdn.net/logos/sm_13371-logo_small-1766751972.png",
               "played": 1,
@@ -137,7 +150,7 @@
               "points": 3
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "Northern United Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_fc_1677561965.jpg",
               "played": 1,
@@ -150,29 +163,16 @@
               "points": 0
             },
             {
-              "pos": 3,
+              "pos": 4,
               "team": "Juba Sangha FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_IMG0350_1660244694.jpg",
-              "played": 0,
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
-              "pos": 4,
-              "team": "Sudeva Delhi FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11400-logo_small-1635259548.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 14,
+              "gd": -14,
               "points": 0
             }
           ]
@@ -1685,5 +1685,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-18T07:07:36.808Z"
+  "updatedAt": "2026-12-18T07:12:36.561Z"
 }
