@@ -239,6 +239,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Bravo Football",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_BravoFootballLogo_1707119780.png",
+              "played": 2,
+              "won": 1,
+              "drawn": 1,
+              "lost": 0,
+              "gf": 12,
+              "ga": 4,
+              "gd": 8,
+              "points": 4
+            },
+            {
+              "pos": 2,
               "team": "MUM - Dsouza Football Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_DFALogoNew012Copy_1750333655.png",
               "played": 2,
@@ -251,7 +264,7 @@
               "points": 4
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "Sporting Club de Thane ",
               "logo": "https://aiff.b-cdn.net/logos/sm_15707-logo_small-1693058521.png",
               "played": 2,
@@ -264,7 +277,7 @@
               "points": 3
             },
             {
-              "pos": 3,
+              "pos": 4,
               "team": "Mumbai Soccer Prodigies",
               "logo": "https://aiff.b-cdn.net/uploads/sm_MSPFINALLOGO_1782219330.png",
               "played": 2,
@@ -1599,6 +1612,11 @@
   ],
   "scorers": [
     {
+      "player": "CHINGLEMBA MONGJAM",
+      "team": "South United FC",
+      "goals": 5
+    },
+    {
       "player": "Rajendar",
       "team": "South United FC",
       "goals": 5
@@ -1609,20 +1627,15 @@
       "goals": 5
     },
     {
-      "player": "CHINGLEMBA MONGJAM",
-      "team": "South United FC",
-      "goals": 5
+      "player": "Aarav Navin Mallan",
+      "team": "PUNE-UKM Kothrud FC",
+      "goals": 4
     },
     {
       "player": "Roshan Bhunia",
       "team": "Roots Football Club",
       "goals": 4
-    },
-    {
-      "player": "Tathagat Anuj Eleswarapu",
-      "team": "Bravo Football",
-      "goals": 4
     }
   ],
-  "updatedAt": "2026-12-18T05:23:05.335Z"
+  "updatedAt": "2026-12-18T05:31:39.780Z"
 }
