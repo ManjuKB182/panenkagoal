@@ -303,15 +303,15 @@
               "pos": 2,
               "team": "Sporting Club Bacaim",
               "logo": "https://administrator.the-aiff.com/uploads/sm_Logo_1649158170.jpg",
-              "played": 3,
+              "played": 4,
               "won": 1,
-              "drawn": 2,
+              "drawn": 3,
               "lost": 0,
               "gf": 3,
               "ga": 1,
               "gd": 2,
-              "points": 5,
-              "form": "WDD"
+              "points": 6,
+              "form": "WDDD"
             },
             {
               "pos": 3,
@@ -329,44 +329,44 @@
             },
             {
               "pos": 4,
+              "team": "Youth Welfare Club, Thambalkhong, Imphal",
+              "logo": "https://administrator.the-aiff.com/uploads/sm_ywclogo_1576738900.jpg",
+              "played": 4,
+              "won": 1,
+              "drawn": 1,
+              "lost": 2,
+              "gf": 5,
+              "ga": 7,
+              "gd": -2,
+              "points": 4,
+              "form": "LLDW"
+            },
+            {
+              "pos": 5,
               "team": "SESA Football Academy",
               "logo": "https://administrator.the-aiff.com/uploads/sm_SFANewLogo_1658138240.png",
-              "played": 3,
+              "played": 4,
               "won": 1,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 2,
               "gf": 3,
               "ga": 10,
               "gd": -7,
-              "points": 3,
-              "form": "LWL"
-            },
-            {
-              "pos": 5,
-              "team": "JAKREM SPORTS CLUB",
-              "played": 3,
-              "won": 0,
-              "drawn": 2,
-              "lost": 1,
-              "gf": 2,
-              "ga": 8,
-              "gd": -6,
-              "points": 2,
-              "form": "LDD"
+              "points": 4,
+              "form": "LWLD"
             },
             {
               "pos": 6,
-              "team": "Youth Welfare Club, Thambalkhong, Imphal",
-              "logo": "https://administrator.the-aiff.com/uploads/sm_ywclogo_1576738900.jpg",
-              "played": 3,
+              "team": "JAKREM SPORTS CLUB",
+              "played": 4,
               "won": 0,
-              "drawn": 1,
+              "drawn": 2,
               "lost": 2,
-              "gf": 4,
-              "ga": 7,
-              "gd": -3,
-              "points": 1,
-              "form": "LLD"
+              "gf": 2,
+              "ga": 9,
+              "gd": -7,
+              "points": 2,
+              "form": "LDDL"
             }
           ]
         }
@@ -489,7 +489,9 @@
       "kickoff": "2026-12-18T15:00:00+05:30",
       "home": "SESA Football Academy",
       "away": "Sporting Club Bacaim",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "ft",
       "venue": "DULER STADIUM, GOA",
       "round": "Final Round"
     },
@@ -498,7 +500,9 @@
       "kickoff": "2026-12-18T19:30:00+05:30",
       "home": "Youth Welfare Club, Thambalkhong, Imphal",
       "away": "JAKREM SPORTS CLUB",
-      "status": "scheduled",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "ft",
       "venue": "DULER STADIUM, GOA",
       "round": "Final Round"
     },
@@ -924,15 +928,15 @@
       "goals": 4
     },
     {
-      "player": "Senjam Alva Devi",
+      "player": "Rosy Thanga",
       "team": "Youth Welfare Club, Thambalkhong, Imphal",
       "goals": 4
     },
     {
-      "player": "Lalita",
-      "team": "Narmada Valley FC MANDLA",
+      "player": "Senjam Alva Devi",
+      "team": "Youth Welfare Club, Thambalkhong, Imphal",
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-18T05:17:26.580Z"
+  "updatedAt": "2026-12-18T22:22:47.235Z"
 }
