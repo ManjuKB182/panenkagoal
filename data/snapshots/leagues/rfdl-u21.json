@@ -842,8 +842,8 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Classic Football Academy",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_CFALOGO_1635601830.png",
+              "team": "Shillong Lajong FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8012-logo_small-1795593490.png",
               "played": 3,
               "won": 2,
               "drawn": 0,
@@ -855,8 +855,8 @@
             },
             {
               "pos": 2,
-              "team": "Shillong Lajong FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_8012-logo_small-1795593490.png",
+              "team": "Classic Football Academy",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_CFALOGO_1635601830.png",
               "played": 3,
               "won": 2,
               "drawn": 0,
@@ -925,6 +925,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Bengaluru Football Club",
+              "logo": "https://aiff.b-cdn.net/logos/sm_8021-logo_small-1578937550.png",
+              "played": 2,
+              "won": 2,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 5,
+              "ga": 0,
+              "gd": 5,
+              "points": 6
+            },
+            {
+              "pos": 2,
               "team": "FC Madras",
               "logo": "https://aiff.b-cdn.net/logos/sm_11396-logo_small-1732536353.png",
               "played": 1,
@@ -937,28 +950,15 @@
               "points": 3
             },
             {
-              "pos": 2,
-              "team": "Bengaluru Football Club",
-              "logo": "https://aiff.b-cdn.net/logos/sm_8021-logo_small-1578937550.png",
-              "played": 1,
-              "won": 1,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 4,
-              "ga": 0,
-              "gd": 4,
-              "points": 3
-            },
-            {
               "pos": 3,
               "team": "Sreenidhi Sports Academy",
-              "played": 1,
+              "played": 2,
               "won": 1,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 3,
-              "ga": 1,
-              "gd": 2,
+              "ga": 2,
+              "gd": 1,
               "points": 3
             },
             {
@@ -7497,5 +7497,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-18T06:42:39.304Z"
+  "updatedAt": "2026-12-18T06:47:25.682Z"
 }
