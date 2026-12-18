@@ -1538,8 +1538,10 @@
       "away": "BRAHMAVID FOOTBALL ACADEMY",
       "home": "RKM FOOTBALL ACADEMY",
       "venue": "Ground No. 1, Turf Ground",
-      "status": "scheduled",
-      "kickoff": "2026-12-18T03:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-18T03:00:00.000Z",
+      "homeScore": 4,
+      "awayScore": 0
     },
     {
       "id": "aiff-79698",
@@ -1681,5 +1683,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-18T05:41:28.295Z"
+  "updatedAt": "2026-12-18T05:42:29.312Z"
 }
