@@ -289,32 +289,18 @@
               "pos": 1,
               "team": "United Kolkata Sports Club",
               "logo": "https://administrator.the-aiff.com/uploads/sm_IMG0017_1751623067.jpeg",
-              "played": 3,
-              "won": 2,
+              "played": 4,
+              "won": 3,
               "drawn": 1,
               "lost": 0,
-              "gf": 10,
-              "ga": 1,
-              "gd": 9,
-              "points": 7,
-              "form": "WDW"
+              "gf": 17,
+              "ga": 2,
+              "gd": 15,
+              "points": 10,
+              "form": "WDWW"
             },
             {
               "pos": 2,
-              "team": "Kemp Football Club",
-              "logo": "https://administrator.the-aiff.com/uploads/sm_KempFinalColorPNG_1660214685.png",
-              "played": 3,
-              "won": 1,
-              "drawn": 2,
-              "lost": 0,
-              "gf": 11,
-              "ga": 6,
-              "gd": 5,
-              "points": 5,
-              "form": "WDD"
-            },
-            {
-              "pos": 3,
               "team": "Sporting Club Bacaim",
               "logo": "https://administrator.the-aiff.com/uploads/sm_Logo_1649158170.jpg",
               "played": 3,
@@ -326,6 +312,20 @@
               "gd": 2,
               "points": 5,
               "form": "WDD"
+            },
+            {
+              "pos": 3,
+              "team": "Kemp Football Club",
+              "logo": "https://administrator.the-aiff.com/uploads/sm_KempFinalColorPNG_1660214685.png",
+              "played": 4,
+              "won": 1,
+              "drawn": 2,
+              "lost": 1,
+              "gf": 12,
+              "ga": 13,
+              "gd": -1,
+              "points": 5,
+              "form": "WDDL"
             },
             {
               "pos": 4,
@@ -478,7 +478,9 @@
       "kickoff": "2026-12-18T08:30:00+05:30",
       "home": "Kemp Football Club",
       "away": "United Kolkata Sports Club",
-      "status": "scheduled",
+      "homeScore": 1,
+      "awayScore": 7,
+      "status": "ft",
       "venue": "DULER STADIUM, GOA",
       "round": "Final Round"
     },
@@ -932,5 +934,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-18T05:12:16.512Z"
+  "updatedAt": "2026-12-18T05:16:14.193Z"
 }
