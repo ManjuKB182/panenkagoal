@@ -1289,6 +1289,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Community Football Club India ",
+              "logo": "https://aiff.b-cdn.net/logos/12356-Slogo-1576385887.png",
+              "played": 8,
+              "won": 6,
+              "drawn": 1,
+              "lost": 1,
+              "gf": 17,
+              "ga": 3,
+              "gd": 14,
+              "points": 19
+            },
+            {
+              "pos": 2,
               "team": "Reliance Foundation Young Champs",
               "logo": "https://aiff.b-cdn.net/logos/sm_11472-logo_small-1602054182.jpg",
               "played": 6,
@@ -1301,33 +1314,7 @@
               "points": 16
             },
             {
-              "pos": 2,
-              "team": "Community Football Club India ",
-              "logo": "https://aiff.b-cdn.net/logos/12356-Slogo-1576385887.png",
-              "played": 7,
-              "won": 5,
-              "drawn": 1,
-              "lost": 1,
-              "gf": 13,
-              "ga": 3,
-              "gd": 10,
-              "points": 16
-            },
-            {
               "pos": 3,
-              "team": "Bravo Football",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_BravoFootballLogo_1707119780.png",
-              "played": 7,
-              "won": 2,
-              "drawn": 3,
-              "lost": 2,
-              "gf": 11,
-              "ga": 11,
-              "gd": 0,
-              "points": 9
-            },
-            {
-              "pos": 4,
               "team": "MUM - Dsouza Football Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_DFALogoNew012Copy_1750333655.png",
               "played": 5,
@@ -1337,6 +1324,19 @@
               "gf": 9,
               "ga": 9,
               "gd": 0,
+              "points": 9
+            },
+            {
+              "pos": 4,
+              "team": "Bravo Football",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_BravoFootballLogo_1707119780.png",
+              "played": 8,
+              "won": 2,
+              "drawn": 3,
+              "lost": 3,
+              "gf": 11,
+              "ga": 15,
+              "gd": -4,
               "points": 9
             },
             {
@@ -1872,14 +1872,14 @@
               "pos": 1,
               "team": "North East United FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11042-logo_small-1576475847.png",
-              "played": 4,
-              "won": 4,
+              "played": 5,
+              "won": 5,
               "drawn": 0,
               "lost": 0,
-              "gf": 15,
-              "ga": 5,
-              "gd": 10,
-              "points": 12
+              "gf": 19,
+              "ga": 7,
+              "gd": 12,
+              "points": 15
             },
             {
               "pos": 2,
@@ -1924,13 +1924,13 @@
               "pos": 5,
               "team": "Shillong Lajong FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_8012-logo_small-1795593490.png",
-              "played": 5,
+              "played": 6,
               "won": 1,
               "drawn": 2,
-              "lost": 2,
-              "gf": 9,
-              "ga": 9,
-              "gd": 0,
+              "lost": 3,
+              "gf": 11,
+              "ga": 13,
+              "gd": -2,
               "points": 5
             },
             {
@@ -3331,8 +3331,10 @@
       "away": "North East United FC",
       "home": "Shillong Lajong FC",
       "venue": "MEGHALAYA FOOTBALL ASSOCIATION (MFA) GROUND SHILLONG",
-      "status": "scheduled",
-      "kickoff": "2026-12-18T08:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-18T08:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 4
     },
     {
       "id": "aiff-76034",
@@ -3356,7 +3358,7 @@
       "home": "Community Football Club India ",
       "venue": "Neville D'Souza Football Turf, Bandra West",
       "status": "scheduled",
-      "kickoff": "2026-12-19T02:30:00.000Z"
+      "kickoff": "2026-12-19T03:30:00.000Z"
     },
     {
       "id": "aiff-76576",
@@ -3364,7 +3366,7 @@
       "home": "Vels Football Club",
       "venue": "Home Game Sports Arena",
       "status": "scheduled",
-      "kickoff": "2026-12-18T18:30:00.000Z"
+      "kickoff": "2026-12-19T09:30:00.000Z"
     },
     {
       "id": "aiff-75958",
@@ -3445,6 +3447,30 @@
       "away": "RKM FOOTBALL ACADEMY",
       "status": "scheduled",
       "venue": "ODISHA FOOTBALL ACADEMY GROUND, BHUBANESWAR, ODISHA"
+    },
+    {
+      "id": "aiff-75972",
+      "kickoff": "2026-12-20T08:30:00.000Z",
+      "home": "Awadh Mutineers Sports Club",
+      "away": "Sudeva Delhi FC",
+      "status": "scheduled",
+      "venue": "AMBEDKAR NAGAR, AKBARPUR."
+    },
+    {
+      "id": "aiff-77882",
+      "kickoff": "2026-12-21T04:30:00.000Z",
+      "home": "PEHLUM LAMHIL LAWM",
+      "away": "Shillong Lajong FC",
+      "status": "scheduled",
+      "venue": "DURTLANG FOOTBALL STADIUM "
+    },
+    {
+      "id": "aiff-76002",
+      "kickoff": "2026-12-21T05:00:00.000Z",
+      "home": "South United FC",
+      "away": "Alchemy International FA",
+      "status": "scheduled",
+      "venue": "SOUTH UNITED FC, ULSOOR"
     }
   ],
   "scorers": [
@@ -3454,13 +3480,13 @@
       "goals": 14
     },
     {
-      "player": "Rajveer Sujit Gurav",
-      "team": "Pune Krida Prabhodhini Academy",
+      "player": "Piyush Bhattarai",
+      "team": "The Sports School",
       "goals": 13
     },
     {
-      "player": "Piyush Bhattarai",
-      "team": "The Sports School",
+      "player": "Rajveer Sujit Gurav",
+      "team": "Pune Krida Prabhodhini Academy",
       "goals": 13
     },
     {
@@ -3469,10 +3495,10 @@
       "goals": 12
     },
     {
-      "player": "TAKHELLAMBAM NEWTON MEITEI",
-      "team": "Football Club Mangalore",
-      "goals": 10
+      "player": "Nirvaan Bhatt",
+      "team": "Community Football Club India ",
+      "goals": 11
     }
   ],
-  "updatedAt": "2026-12-18T06:29:16.110Z"
+  "updatedAt": "2026-12-19T06:05:14.619Z"
 }

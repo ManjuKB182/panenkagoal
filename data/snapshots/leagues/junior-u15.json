@@ -24,6 +24,19 @@
             },
             {
               "pos": 2,
+              "team": "J&K Sports Council Football Academy Srinagar",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1680170556.jpg",
+              "played": 2,
+              "won": 1,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 3,
+              "ga": 2,
+              "gd": 1,
+              "points": 3
+            },
+            {
+              "pos": 3,
               "team": "Real Kashmir FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 1,
@@ -36,29 +49,16 @@
               "points": 0
             },
             {
-              "pos": 3,
-              "team": "J&K Sports Council Football Academy Srinagar",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1680170556.jpg",
+              "pos": 4,
+              "team": "Namdhari Sports Academy",
+              "logo": "https://aiff.b-cdn.net/logos/lr_12488-logo-1655547091.png",
               "played": 1,
               "won": 0,
               "drawn": 0,
               "lost": 1,
               "gf": 0,
-              "ga": 2,
-              "gd": -2,
-              "points": 0
-            },
-            {
-              "pos": 4,
-              "team": "Namdhari Sports Academy",
-              "logo": "https://aiff.b-cdn.net/logos/lr_12488-logo-1655547091.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 3,
+              "gd": -3,
               "points": 0
             }
           ]
@@ -182,6 +182,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Rudra FC",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_RudraLogo_1783949748.jpg",
+              "played": 3,
+              "won": 1,
+              "drawn": 0,
+              "lost": 2,
+              "gf": 9,
+              "ga": 5,
+              "gd": 4,
+              "points": 3
+            },
+            {
+              "pos": 2,
               "team": "Community Football Club India ",
               "logo": "https://aiff.b-cdn.net/logos/12356-Slogo-1576385887.png",
               "played": 1,
@@ -194,7 +207,7 @@
               "points": 3
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "Maharashtra Oranje FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_MaharashtraOranjeFootballClub_1694505500.jpg",
               "played": 1,
@@ -207,29 +220,16 @@
               "points": 3
             },
             {
-              "pos": 3,
-              "team": "Rudra FC",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_RudraLogo_1783949748.jpg",
-              "played": 2,
-              "won": 0,
-              "drawn": 0,
-              "lost": 2,
-              "gf": 1,
-              "ga": 4,
-              "gd": -3,
-              "points": 0
-            },
-            {
               "pos": 4,
               "team": "MUM -Somaiya Sports Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_SomaiyaSportsAcademy_1679728894.jpg",
-              "played": 0,
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "lost": 1,
+              "gf": 1,
+              "ga": 8,
+              "gd": -7,
               "points": 0
             }
           ]
@@ -998,27 +998,27 @@
               "pos": 1,
               "team": "North East United FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11042-logo_small-1576475847.png",
-              "played": 1,
+              "played": 2,
               "won": 1,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 0,
-              "gf": 7,
-              "ga": 2,
+              "gf": 9,
+              "ga": 4,
               "gd": 5,
-              "points": 3
+              "points": 4
             },
             {
               "pos": 2,
               "team": "Numaligarh Refinery Limited Football Academy",
               "logo": "https://aiff.b-cdn.net/logos/sm_11414-logo_small-1723632587.jpg",
-              "played": 1,
+              "played": 2,
               "won": 1,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 0,
-              "gf": 4,
-              "ga": 0,
+              "gf": 6,
+              "ga": 2,
               "gd": 4,
-              "points": 3
+              "points": 4
             },
             {
               "pos": 3,
@@ -1548,16 +1548,20 @@
       "away": "Juba Sangha FC",
       "home": "Sudeva Delhi FC",
       "venue": "Sudeva Delhi Football Ground, Civil Lines",
-      "status": "scheduled",
-      "kickoff": "2026-12-18T05:00:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-18T05:00:00.000Z",
+      "homeScore": 14,
+      "awayScore": 0
     },
     {
       "id": "aiff-79007",
       "away": "Numaligarh Refinery Limited Football Academy",
       "home": "North East United FC",
       "venue": "IGAS Practice Field, Guwahati",
-      "status": "scheduled",
-      "kickoff": "2026-12-18T05:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-18T05:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 2
     },
     {
       "id": "aiff-78971",
@@ -1574,8 +1578,10 @@
       "away": "MUM -Somaiya Sports Academy",
       "home": "Rudra FC",
       "venue": "Neville D'souza Ground, Bandra",
-      "status": "scheduled",
-      "kickoff": "2026-12-18T10:15:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-18T10:15:00.000Z",
+      "homeScore": 8,
+      "awayScore": 1
     },
     {
       "id": "aiff-78993",
@@ -1656,9 +1662,59 @@
       "venue": "Bidhannagar MSA",
       "status": "scheduled",
       "kickoff": "2026-12-20T08:30:00.000Z"
+    },
+    {
+      "id": "aiff-79011",
+      "kickoff": "2026-12-20T02:30:00.000Z",
+      "home": "Dream Big Soccer School India, Karur",
+      "away": "Aazura Football Academy",
+      "status": "scheduled",
+      "venue": "DBSS Football Ground, Erode"
+    },
+    {
+      "id": "aiff-79699",
+      "kickoff": "2026-12-20T05:30:00.000Z",
+      "home": "Northern United Football Club",
+      "away": "Sudeva Delhi FC",
+      "status": "scheduled",
+      "venue": "Sudeva Delhi Football Ground, Civil Lines"
+    },
+    {
+      "id": "aiff-79700",
+      "kickoff": "2026-12-20T08:30:00.000Z",
+      "home": "Juba Sangha FC",
+      "away": "Sporting Club Delhi",
+      "status": "scheduled",
+      "venue": "Juba Sangha FC home ground Noida, sec 163"
+    },
+    {
+      "id": "aiff-79021",
+      "kickoff": "2026-12-20T10:30:00.000Z",
+      "home": "Sporting Club de Thane ",
+      "away": "MUM - Dsouza Football Academy",
+      "status": "scheduled",
+      "venue": "All Saints Turf, Bhiwandi"
+    },
+    {
+      "id": "aiff-79275",
+      "kickoff": "2026-12-20T10:30:00.000Z",
+      "home": "Young Blues Elite FC",
+      "away": "The Sports School",
+      "status": "scheduled",
+      "venue": "The Sports School"
     }
   ],
   "scorers": [
+    {
+      "player": "AYAANSH MATHUR",
+      "team": "Rudra FC",
+      "goals": 5
+    },
+    {
+      "player": "CHINGLEMBA MONGJAM",
+      "team": "South United FC",
+      "goals": 5
+    },
     {
       "player": "Rajendar",
       "team": "South United FC",
@@ -1670,20 +1726,10 @@
       "goals": 5
     },
     {
-      "player": "CHINGLEMBA MONGJAM",
-      "team": "South United FC",
-      "goals": 5
-    },
-    {
       "player": "Roshan Bhunia",
       "team": "Roots Football Club",
       "goals": 4
-    },
-    {
-      "player": "Tathagat Anuj Eleswarapu",
-      "team": "Bravo Football",
-      "goals": 4
     }
   ],
-  "updatedAt": "2026-12-18T07:26:56.637Z"
+  "updatedAt": "2026-12-19T06:05:14.960Z"
 }
