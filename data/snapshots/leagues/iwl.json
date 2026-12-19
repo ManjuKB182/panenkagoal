@@ -89,29 +89,29 @@
             },
             {
               "pos": 7,
-              "team": "Juba Sangha FC",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_IMG0350_1660244694.jpg",
+              "team": "HOPS Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_0001_1616604252.jpg",
               "played": 7,
               "won": 1,
               "drawn": 0,
               "lost": 6,
-              "gf": 2,
-              "ga": 38,
-              "gd": -36,
+              "gf": 4,
+              "ga": 20,
+              "gd": -16,
               "points": 3
             },
             {
               "pos": 8,
-              "team": "HOPS Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_0001_1616604252.jpg",
-              "played": 6,
-              "won": 0,
+              "team": "Juba Sangha FC",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_IMG0350_1660244694.jpg",
+              "played": 8,
+              "won": 1,
               "drawn": 0,
-              "lost": 6,
-              "gf": 3,
-              "ga": 20,
-              "gd": -17,
-              "points": 0
+              "lost": 7,
+              "gf": 2,
+              "ga": 39,
+              "gd": -37,
+              "points": 3
             }
           ]
         }
@@ -412,8 +412,10 @@
       "away": "Juba Sangha FC",
       "home": "HOPS Football Club",
       "venue": "JRD Tata Sports Complex",
-      "status": "scheduled",
-      "kickoff": "2026-12-19T13:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-19T13:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 0
     },
     {
       "id": "aiff-75624",
@@ -534,6 +536,14 @@
       "away": "HOPS Football Club",
       "status": "scheduled",
       "venue": "Bengaluru, Venue TBC"
+    },
+    {
+      "id": "aiff-75638",
+      "kickoff": "2027-01-11T13:30:00.000Z",
+      "home": "SETHU, MADURAI",
+      "away": "East Bengal FC",
+      "status": "scheduled",
+      "venue": "Bengaluru, Venue TBC"
     }
   ],
   "scorers": [
@@ -548,20 +558,20 @@
       "goals": 6
     },
     {
-      "player": "NONGMEIKAPAM SIBANI DEVI",
-      "team": "NITA FOOTBALL ACADEMY",
-      "goals": 5
-    },
-    {
       "player": "VANESSA MBINHO CHIKUPILA",
       "team": "Gokulam Kerala FC",
       "goals": 5
     },
     {
-      "player": "DJAFARI ASHA",
-      "team": "Gokulam Kerala FC",
+      "player": "NONGMEIKAPAM SIBANI DEVI",
+      "team": "NITA FOOTBALL ACADEMY",
+      "goals": 5
+    },
+    {
+      "player": "JUANITA AGUADZE",
+      "team": "SETHU, MADURAI",
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-18T22:22:46.518Z"
+  "updatedAt": "2026-12-19T21:38:16.936Z"
 }
