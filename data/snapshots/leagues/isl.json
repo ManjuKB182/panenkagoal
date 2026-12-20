@@ -91,35 +91,35 @@
             },
             {
               "pos": 6,
-              "prevPos": 13,
-              "team": "Sporting Club Delhi",
-              "short": "SCD",
-              "logo": "/logos/isl/3234.png",
-              "played": 9,
-              "won": 3,
-              "drawn": 4,
-              "lost": 2,
-              "gf": 15,
-              "ga": 12,
-              "gd": 3,
-              "points": 13,
-              "form": "WDDDW"
-            },
-            {
-              "pos": 7,
               "prevPos": 7,
               "team": "Kerala Blasters FC",
               "short": "KBFC",
               "logo": "/logos/isl/498.png",
-              "played": 8,
+              "played": 9,
               "won": 3,
-              "drawn": 4,
+              "drawn": 5,
               "lost": 1,
               "gf": 11,
               "ga": 8,
               "gd": 3,
+              "points": 14,
+              "form": "WWDDD"
+            },
+            {
+              "pos": 7,
+              "prevPos": 13,
+              "team": "Sporting Club Delhi",
+              "short": "SCD",
+              "logo": "/logos/isl/3234.png",
+              "played": 10,
+              "won": 3,
+              "drawn": 4,
+              "lost": 3,
+              "gf": 16,
+              "ga": 14,
+              "gd": 2,
               "points": 13,
-              "form": "DWWDD"
+              "form": "DDDWL"
             },
             {
               "pos": 8,
@@ -159,18 +159,34 @@
               "team": "Churchill Brothers SC",
               "short": "CBSC",
               "logo": "/logos/isl/1101.png",
-              "played": 9,
-              "won": 2,
+              "played": 10,
+              "won": 3,
               "drawn": 1,
               "lost": 6,
-              "gf": 9,
-              "ga": 22,
-              "gd": -13,
-              "points": 7,
-              "form": "LWLLD"
+              "gf": 11,
+              "ga": 23,
+              "gd": -12,
+              "points": 10,
+              "form": "WLLDW"
             },
             {
               "pos": 11,
+              "prevPos": 11,
+              "team": "Odisha FC",
+              "short": "OFC",
+              "logo": "/logos/isl/1499.png",
+              "played": 8,
+              "won": 0,
+              "drawn": 3,
+              "lost": 5,
+              "gf": 8,
+              "ga": 14,
+              "gd": -6,
+              "points": 3,
+              "form": "LLLLD"
+            },
+            {
+              "pos": 12,
               "prevPos": 9,
               "team": "Mumbai City FC",
               "short": "MCFC",
@@ -184,22 +200,6 @@
               "gd": -10,
               "points": 3,
               "form": "LLLLD"
-            },
-            {
-              "pos": 12,
-              "prevPos": 11,
-              "team": "Odisha FC",
-              "short": "OFC",
-              "logo": "/logos/isl/1499.png",
-              "played": 7,
-              "won": 0,
-              "drawn": 2,
-              "lost": 5,
-              "gf": 8,
-              "ga": 14,
-              "gd": -6,
-              "points": 2,
-              "form": "DLLLL"
             },
             {
               "pos": 13,
@@ -971,7 +971,9 @@
       "away": "Churchill Brothers SC",
       "homeShort": "SCD",
       "awayShort": "CBSC",
-      "status": "scheduled",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "ft",
       "venue": "Jawaharlal Nehru Stadium, New Delhi",
       "round": "Match 58"
     },
@@ -982,7 +984,9 @@
       "away": "Kerala Blasters FC",
       "homeShort": "OFC",
       "awayShort": "KBFC",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "ft",
       "venue": "Kalinga Stadium, Bhubaneswar",
       "round": "Match 59"
     },
@@ -2137,6 +2141,11 @@
       "goals": 6
     },
     {
+      "player": "Sebastian Gutierrez Atehortua",
+      "team": "Churchill Brothers SC",
+      "goals": 6
+    },
+    {
       "player": "Raphael Eric Messi Bouli",
       "team": "Punjab FC",
       "goals": 5
@@ -2144,11 +2153,6 @@
     {
       "player": "Daniel Ramirez Fernandez",
       "team": "East Bengal FC",
-      "goals": 5
-    },
-    {
-      "player": "Sebastian Gutierrez Atehortua",
-      "team": "Churchill Brothers SC",
       "goals": 5
     },
     {
@@ -2187,11 +2191,6 @@
       "goals": 3
     },
     {
-      "player": "Juan Sebastian Pena Bermudez",
-      "team": "Sporting Club Delhi",
-      "goals": 3
-    },
-    {
       "player": "Emmanuel Imanishimwe",
       "team": "Chennaiyin FC",
       "goals": 3
@@ -2209,6 +2208,16 @@
     {
       "player": "Ethyan Jesus Gonzalez Morales",
       "team": "NorthEast United FC",
+      "goals": 3
+    },
+    {
+      "player": "Juan Sebastian Pena Bermudez",
+      "team": "Sporting Club Delhi",
+      "goals": 3
+    },
+    {
+      "player": "Rodrigo Araujo da Silva Filho",
+      "team": "Sporting Club Delhi",
       "goals": 3
     },
     {
@@ -2232,6 +2241,11 @@
       "goals": 2
     },
     {
+      "player": "Bogdan Mandic",
+      "team": "Churchill Brothers SC",
+      "goals": 2
+    },
+    {
       "player": "Francisco Feuillassier Abalo",
       "team": "FC Goa",
       "goals": 2
@@ -2247,11 +2261,6 @@
       "goals": 2
     },
     {
-      "player": "Everton Nascimento de Mendonça",
-      "team": "Odisha FC",
-      "goals": 2
-    },
-    {
       "player": "Ramon de Andrade Souza",
       "team": "Chennaiyin FC",
       "goals": 2
@@ -2262,13 +2271,8 @@
       "goals": 2
     },
     {
-      "player": "Gaurav Bora",
-      "team": "Churchill Brothers SC",
-      "goals": 2
-    },
-    {
-      "player": "Nebojsa Kosovic",
-      "team": "Kerala Blasters FC",
+      "player": "Everton Nascimento de Mendonça",
+      "team": "Odisha FC",
       "goals": 2
     },
     {
@@ -2282,18 +2286,23 @@
       "goals": 2
     },
     {
-      "player": "Mohammed Aimen",
-      "team": "Sporting Club Delhi",
+      "player": "Gaurav Bora",
+      "team": "Churchill Brothers SC",
       "goals": 2
     },
     {
-      "player": "Rodrigo Araujo da Silva Filho",
-      "team": "Sporting Club Delhi",
+      "player": "Nebojsa Kosovic",
+      "team": "Kerala Blasters FC",
       "goals": 2
     },
     {
       "player": "Jithin Madathil Subran",
       "team": "NorthEast United FC",
+      "goals": 2
+    },
+    {
+      "player": "Mohammed Aimen",
+      "team": "Sporting Club Delhi",
       "goals": 2
     },
     {
@@ -2312,18 +2321,8 @@
       "goals": 1
     },
     {
-      "player": "Akshat Mehra",
-      "team": "Sporting Club Delhi",
-      "goals": 1
-    },
-    {
       "player": "Aman CK",
       "team": "NorthEast United FC",
-      "goals": 1
-    },
-    {
-      "player": "Rahul Kannoly Praveen",
-      "team": "Odisha FC",
       "goals": 1
     },
     {
@@ -2332,8 +2331,18 @@
       "goals": 1
     },
     {
-      "player": "Bogdan Mandic",
-      "team": "Churchill Brothers SC",
+      "player": "Akshat Mehra",
+      "team": "Sporting Club Delhi",
+      "goals": 1
+    },
+    {
+      "player": "Rahul Kannoly Praveen",
+      "team": "Odisha FC",
+      "goals": 1
+    },
+    {
+      "player": "Jorge Ortiz Mendoza",
+      "team": "FC Goa",
       "goals": 1
     },
     {
@@ -2347,16 +2356,6 @@
       "goals": 1
     },
     {
-      "player": "Jorge Ortiz Mendoza",
-      "team": "FC Goa",
-      "goals": 1
-    },
-    {
-      "player": "Rahim Ali",
-      "team": "Odisha FC",
-      "goals": 1
-    },
-    {
       "player": "Gurkirat Singh",
       "team": "Punjab FC",
       "goals": 1
@@ -2364,11 +2363,6 @@
     {
       "player": "Muhammed Ajsal",
       "team": "Mumbai City FC",
-      "goals": 1
-    },
-    {
-      "player": "Trijoy Savio Dias",
-      "team": "Churchill Brothers SC",
       "goals": 1
     },
     {
@@ -2387,27 +2381,7 @@
       "goals": 1
     },
     {
-      "player": "Andre Jay Green",
-      "team": "Kerala Blasters FC",
-      "goals": 1
-    },
-    {
-      "player": "Lamgoulen SemkholunS",
-      "team": "Sporting Club Delhi",
-      "goals": 1
-    },
-    {
-      "player": "Mahmoud Eid",
-      "team": "Odisha FC",
-      "goals": 1
-    },
-    {
-      "player": "Moirangthem Thoiba Singh",
-      "team": "Odisha FC",
-      "goals": 1
-    },
-    {
-      "player": "Giorgi Aburjania",
+      "player": "Rahim Ali",
       "team": "Odisha FC",
       "goals": 1
     },
@@ -2417,13 +2391,8 @@
       "goals": 1
     },
     {
-      "player": "Vibin Mohanan",
-      "team": "Kerala Blasters FC",
-      "goals": 1
-    },
-    {
-      "player": "Sanan Mohammed K",
-      "team": "Kerala Blasters FC",
+      "player": "Trijoy Savio Dias",
+      "team": "Churchill Brothers SC",
       "goals": 1
     },
     {
@@ -2437,8 +2406,18 @@
       "goals": 1
     },
     {
-      "player": "Ashutosh Mehta",
+      "player": "Lamgoulen SemkholunS",
       "team": "Sporting Club Delhi",
+      "goals": 1
+    },
+    {
+      "player": "Mahmoud Eid",
+      "team": "Odisha FC",
+      "goals": 1
+    },
+    {
+      "player": "Andre Jay Green",
+      "team": "Kerala Blasters FC",
       "goals": 1
     },
     {
@@ -2447,8 +2426,13 @@
       "goals": 1
     },
     {
-      "player": "Freddy Lallawmawma",
-      "team": "Kerala Blasters FC",
+      "player": "Moirangthem Thoiba Singh",
+      "team": "Odisha FC",
+      "goals": 1
+    },
+    {
+      "player": "Giorgi Aburjania",
+      "team": "Odisha FC",
       "goals": 1
     },
     {
@@ -2462,8 +2446,23 @@
       "goals": 1
     },
     {
+      "player": "Vibin Mohanan",
+      "team": "Kerala Blasters FC",
+      "goals": 1
+    },
+    {
+      "player": "Sanan Mohammed K",
+      "team": "Kerala Blasters FC",
+      "goals": 1
+    },
+    {
       "player": "Huidrom Thoi Singh",
       "team": "Inter Kashi",
+      "goals": 1
+    },
+    {
+      "player": "Ashutosh Mehta",
+      "team": "Sporting Club Delhi",
       "goals": 1
     },
     {
@@ -2482,11 +2481,6 @@
       "goals": 1
     },
     {
-      "player": "Lalrinliana Hnamte",
-      "team": "Sporting Club Delhi",
-      "goals": 1
-    },
-    {
       "player": "Sergio Llamas Pardo",
       "team": "Mumbai City FC",
       "goals": 1
@@ -2494,6 +2488,11 @@
     {
       "player": "Sandesh Jhingan",
       "team": "FC Goa",
+      "goals": 1
+    },
+    {
+      "player": "Freddy Lallawmawma",
+      "team": "Kerala Blasters FC",
       "goals": 1
     },
     {
@@ -2530,7 +2529,12 @@
       "player": "Anirudh Thapa",
       "team": "Mohun Bagan Super Giant",
       "goals": 1
+    },
+    {
+      "player": "Lalrinliana Hnamte",
+      "team": "Sporting Club Delhi",
+      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-17T16:42:28.298Z"
+  "updatedAt": "2026-12-20T21:53:25.623Z"
 }
