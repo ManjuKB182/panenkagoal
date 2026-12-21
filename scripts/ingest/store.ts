@@ -54,7 +54,9 @@ export async function writeDataset(key: string, data: unknown): Promise<boolean>
     await mkdir(dirname(fileFor(key)), { recursive: true });
     await writeFile(fileFor(key), JSON.stringify(data, null, 2) + '\n');
   }
-  if (sql) {
+  // Only mirror to Neon when this run actually changed the data. Identical content needs no Neon query, which keeps
+  // the free plan's compute hours for real updates. The repo snapshots stay the source of truth either way.
+  if (sql && changed) {
     const updated = await sql`
       insert into datasets (key, data, hash, updated_at)
       values (${key}, ${JSON.stringify(data)}::jsonb, ${hash}, now())

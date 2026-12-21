@@ -3,7 +3,7 @@
 name: ingest
 on:
   schedule:
-    - cron: '17,47 * * * *' # videos + news, every 30 min
+    - cron: '17 */2 * * *'  # videos + news, every 2 hours (match days are covered by the match-gate runs below)
     - cron: '35 18 * * *'   # 00:05 IST: refresh every fixture list + rebuild
     # Match-day runs are dispatched by the Cloudflare Worker in workers/match-gate (every 5 min, only while a match is in play).
   workflow_dispatch:
@@ -38,9 +38,8 @@ jobs:
       - uses: actions/setup-node@v7
         with: { node-version: 22, cache: npm }
       - run: npm ci
-      # Create the Neon tables if missing (idempotent), then restore the latest data so this run merges with earlier runs.
-      - run: npm run db:migrate
-      - run: npm run snapshots:pull
+      # No Neon pull here: the checkout already has the latest snapshots from main (the bot commits them below),
+      # so downloading the whole datasets table every run only spent the free plan's compute hours.
       - id: ingest
         # A non-empty leagues input (from the Worker) takes precedence over the job choice: only those leagues are fetched.
         run: npm run ingest -- --schedule "${{ github.event.schedule }}" --job "${{ inputs.job || 'auto' }}" ${{ inputs.leagues != '' && format('--leagues "{0}"', inputs.leagues) || '' }}
