@@ -171,6 +171,22 @@
             },
             {
               "pos": 11,
+              "prevPos": 9,
+              "team": "Mumbai City FC",
+              "short": "MCFC",
+              "logo": "/logos/isl/506.png",
+              "played": 10,
+              "won": 1,
+              "drawn": 3,
+              "lost": 6,
+              "gf": 7,
+              "ga": 16,
+              "gd": -9,
+              "points": 6,
+              "form": "LLLDW"
+            },
+            {
+              "pos": 12,
               "prevPos": 11,
               "team": "Odisha FC",
               "short": "OFC",
@@ -186,36 +202,20 @@
               "form": "LLLLD"
             },
             {
-              "pos": 12,
-              "prevPos": 9,
-              "team": "Mumbai City FC",
-              "short": "MCFC",
-              "logo": "/logos/isl/506.png",
-              "played": 9,
-              "won": 0,
-              "drawn": 3,
-              "lost": 6,
-              "gf": 6,
-              "ga": 16,
-              "gd": -10,
-              "points": 3,
-              "form": "LLLLD"
-            },
-            {
               "pos": 13,
               "prevPos": 6,
               "team": "Inter Kashi",
               "short": "KSHI",
               "logo": "/logos/isl/2354.png",
-              "played": 9,
+              "played": 10,
               "won": 0,
               "drawn": 2,
-              "lost": 7,
+              "lost": 8,
               "gf": 5,
-              "ga": 22,
-              "gd": -17,
+              "ga": 23,
+              "gd": -18,
               "points": 2,
-              "form": "LLDLL"
+              "form": "LDLLL"
             }
           ]
         }
@@ -997,7 +997,9 @@
       "away": "Inter Kashi",
       "homeShort": "MCFC",
       "awayShort": "KSHI",
-      "status": "scheduled",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "ft",
       "venue": "Mumbai Football Arena, Mumbai",
       "round": "Match 60"
     },
@@ -2376,11 +2378,6 @@
       "goals": 1
     },
     {
-      "player": "Wilmar Jordan Gil",
-      "team": "Mumbai City FC",
-      "goals": 1
-    },
-    {
       "player": "Rahim Ali",
       "team": "Odisha FC",
       "goals": 1
@@ -2393,6 +2390,11 @@
     {
       "player": "Trijoy Savio Dias",
       "team": "Churchill Brothers SC",
+      "goals": 1
+    },
+    {
+      "player": "Wilmar Jordan Gil",
+      "team": "Mumbai City FC",
       "goals": 1
     },
     {
@@ -2418,11 +2420,6 @@
     {
       "player": "Andre Jay Green",
       "team": "Kerala Blasters FC",
-      "goals": 1
-    },
-    {
-      "player": "Sumeet Passi",
-      "team": "Inter Kashi",
       "goals": 1
     },
     {
@@ -2456,13 +2453,13 @@
       "goals": 1
     },
     {
-      "player": "Huidrom Thoi Singh",
-      "team": "Inter Kashi",
+      "player": "Ashutosh Mehta",
+      "team": "Sporting Club Delhi",
       "goals": 1
     },
     {
-      "player": "Ashutosh Mehta",
-      "team": "Sporting Club Delhi",
+      "player": "Sumeet Passi",
+      "team": "Inter Kashi",
       "goals": 1
     },
     {
@@ -2471,22 +2468,7 @@
       "goals": 1
     },
     {
-      "player": "Zothanpuia",
-      "team": "Mumbai City FC",
-      "goals": 1
-    },
-    {
       "player": "Alexander Vallejo Minguez",
-      "team": "FC Goa",
-      "goals": 1
-    },
-    {
-      "player": "Sergio Llamas Pardo",
-      "team": "Mumbai City FC",
-      "goals": 1
-    },
-    {
-      "player": "Sandesh Jhingan",
       "team": "FC Goa",
       "goals": 1
     },
@@ -2501,8 +2483,8 @@
       "goals": 1
     },
     {
-      "player": "Jitendra Singh",
-      "team": "Inter Kashi",
+      "player": "Sandesh Jhingan",
+      "team": "FC Goa",
       "goals": 1
     },
     {
@@ -2526,15 +2508,40 @@
       "goals": 1
     },
     {
+      "player": "Huidrom Thoi Singh",
+      "team": "Inter Kashi",
+      "goals": 1
+    },
+    {
       "player": "Anirudh Thapa",
       "team": "Mohun Bagan Super Giant",
+      "goals": 1
+    },
+    {
+      "player": "Noufal P.N",
+      "team": "Mumbai City FC",
+      "goals": 1
+    },
+    {
+      "player": "Zothanpuia",
+      "team": "Mumbai City FC",
       "goals": 1
     },
     {
       "player": "Lalrinliana Hnamte",
       "team": "Sporting Club Delhi",
       "goals": 1
+    },
+    {
+      "player": "Sergio Llamas Pardo",
+      "team": "Mumbai City FC",
+      "goals": 1
+    },
+    {
+      "player": "Jitendra Singh",
+      "team": "Inter Kashi",
+      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-20T21:53:25.623Z"
+  "updatedAt": "2026-12-22T00:58:13.809Z"
 }
