@@ -15,15 +15,15 @@
               "team": "Bengaluru FC",
               "short": "BFC",
               "logo": "/logos/isl/656.png",
-              "played": 8,
+              "played": 9,
               "won": 6,
-              "drawn": 2,
+              "drawn": 3,
               "lost": 0,
               "gf": 16,
               "ga": 8,
               "gd": 8,
-              "points": 20,
-              "form": "WWWWD"
+              "points": 21,
+              "form": "WWWDD"
             },
             {
               "pos": 2,
@@ -31,15 +31,15 @@
               "team": "Mohun Bagan Super Giant",
               "short": "MBSG",
               "logo": "/logos/isl/1874.png",
-              "played": 10,
+              "played": 11,
               "won": 6,
               "drawn": 2,
-              "lost": 2,
-              "gf": 15,
-              "ga": 11,
-              "gd": 4,
+              "lost": 3,
+              "gf": 16,
+              "ga": 13,
+              "gd": 3,
               "points": 20,
-              "form": "WWDLD"
+              "form": "WDLDL"
             },
             {
               "pos": 3,
@@ -79,15 +79,15 @@
               "team": "FC Goa",
               "short": "FCG",
               "logo": "/logos/isl/496.png",
-              "played": 9,
-              "won": 4,
+              "played": 10,
+              "won": 5,
               "drawn": 3,
               "lost": 2,
-              "gf": 17,
-              "ga": 13,
-              "gd": 4,
-              "points": 15,
-              "form": "WLWWD"
+              "gf": 19,
+              "ga": 14,
+              "gd": 5,
+              "points": 18,
+              "form": "LWWDW"
             },
             {
               "pos": 6,
@@ -127,15 +127,15 @@
               "team": "Punjab FC",
               "short": "PFC",
               "logo": "/logos/isl/1252.png",
-              "played": 8,
+              "played": 9,
               "won": 3,
-              "drawn": 3,
+              "drawn": 4,
               "lost": 2,
               "gf": 9,
               "ga": 10,
               "gd": -1,
-              "points": 12,
-              "form": "LDLWD"
+              "points": 13,
+              "form": "DLWDD"
             },
             {
               "pos": 9,
@@ -1010,7 +1010,9 @@
       "away": "Punjab FC",
       "homeShort": "BFC",
       "awayShort": "PFC",
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "ft",
       "venue": "Sree Kanteerava Stadium, Bengaluru",
       "round": "Match 62"
     },
@@ -1021,7 +1023,9 @@
       "away": "Mohun Bagan Super Giant",
       "homeShort": "FCG",
       "awayShort": "MBSG",
-      "status": "scheduled",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "ft",
       "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
       "round": "Match 63"
     },
@@ -2130,7 +2134,7 @@
     {
       "player": "Christian Borrego Isabel",
       "team": "FC Goa",
-      "goals": 7
+      "goals": 8
     },
     {
       "player": "Borja Martinez Giner",
@@ -2148,13 +2152,18 @@
       "goals": 6
     },
     {
+      "player": "Daniel Ramirez Fernandez",
+      "team": "East Bengal FC",
+      "goals": 5
+    },
+    {
       "player": "Raphael Eric Messi Bouli",
       "team": "Punjab FC",
       "goals": 5
     },
     {
-      "player": "Daniel Ramirez Fernandez",
-      "team": "East Bengal FC",
+      "player": "Muhammed Nemil Valiyattil",
+      "team": "FC Goa",
       "goals": 5
     },
     {
@@ -2168,11 +2177,6 @@
       "goals": 4
     },
     {
-      "player": "Muhammed Nemil Valiyattil",
-      "team": "FC Goa",
-      "goals": 4
-    },
-    {
       "player": "Brison Deuben Fernandes",
       "team": "Chennaiyin FC",
       "goals": 4
@@ -2180,6 +2184,11 @@
     {
       "player": "Antonio Moyano",
       "team": "NorthEast United FC",
+      "goals": 4
+    },
+    {
+      "player": "Dejan Drazic",
+      "team": "Mohun Bagan Super Giant",
       "goals": 4
     },
     {
@@ -2198,16 +2207,6 @@
       "goals": 3
     },
     {
-      "player": "Lee Harry Erwin",
-      "team": "Mohun Bagan Super Giant",
-      "goals": 3
-    },
-    {
-      "player": "Dejan Drazic",
-      "team": "Mohun Bagan Super Giant",
-      "goals": 3
-    },
-    {
       "player": "Ethyan Jesus Gonzalez Morales",
       "team": "NorthEast United FC",
       "goals": 3
@@ -2223,13 +2222,18 @@
       "goals": 3
     },
     {
-      "player": "Miguel Figueira Damasceno",
+      "player": "Lee Harry Erwin",
       "team": "Mohun Bagan Super Giant",
-      "goals": 2
+      "goals": 3
     },
     {
       "player": "Edmund Lalrindika",
       "team": "East Bengal FC",
+      "goals": 2
+    },
+    {
+      "player": "Miguel Figueira Damasceno",
+      "team": "Mohun Bagan Super Giant",
       "goals": 2
     },
     {
@@ -2248,8 +2252,8 @@
       "goals": 2
     },
     {
-      "player": "Francisco Feuillassier Abalo",
-      "team": "FC Goa",
+      "player": "Momo Yansane",
+      "team": "Kerala Blasters FC",
       "goals": 2
     },
     {
@@ -2258,18 +2262,13 @@
       "goals": 2
     },
     {
-      "player": "Momo Yansane",
-      "team": "Kerala Blasters FC",
+      "player": "Francisco Feuillassier Abalo",
+      "team": "FC Goa",
       "goals": 2
     },
     {
       "player": "Ramon de Andrade Souza",
       "team": "Chennaiyin FC",
-      "goals": 2
-    },
-    {
-      "player": "Alfred Planas Moya",
-      "team": "Punjab FC",
       "goals": 2
     },
     {
@@ -2283,8 +2282,8 @@
       "goals": 2
     },
     {
-      "player": "Ryan Dale Williams",
-      "team": "Bengaluru FC",
+      "player": "Alfred Planas Moya",
+      "team": "Punjab FC",
       "goals": 2
     },
     {
@@ -2295,6 +2294,11 @@
     {
       "player": "Nebojsa Kosovic",
       "team": "Kerala Blasters FC",
+      "goals": 2
+    },
+    {
+      "player": "Ryan Dale Williams",
+      "team": "Bengaluru FC",
       "goals": 2
     },
     {
@@ -2358,18 +2362,8 @@
       "goals": 1
     },
     {
-      "player": "Gurkirat Singh",
-      "team": "Punjab FC",
-      "goals": 1
-    },
-    {
       "player": "Muhammed Ajsal",
       "team": "Mumbai City FC",
-      "goals": 1
-    },
-    {
-      "player": "Konsam Sanathoi Singh",
-      "team": "Punjab FC",
       "goals": 1
     },
     {
@@ -2383,6 +2377,11 @@
       "goals": 1
     },
     {
+      "player": "Gurkirat Singh",
+      "team": "Punjab FC",
+      "goals": 1
+    },
+    {
       "player": "David Lalhlansanga",
       "team": "East Bengal FC",
       "goals": 1
@@ -2393,18 +2392,13 @@
       "goals": 1
     },
     {
+      "player": "Konsam Sanathoi Singh",
+      "team": "Punjab FC",
+      "goals": 1
+    },
+    {
       "player": "Wilmar Jordan Gil",
       "team": "Mumbai City FC",
-      "goals": 1
-    },
-    {
-      "player": "Ronney Willson Kharbudon",
-      "team": "FC Goa",
-      "goals": 1
-    },
-    {
-      "player": "Soham Varshneya",
-      "team": "Bengaluru FC",
       "goals": 1
     },
     {
@@ -2433,11 +2427,6 @@
       "goals": 1
     },
     {
-      "player": "Menno Robert Maria Koch",
-      "team": "Bengaluru FC",
-      "goals": 1
-    },
-    {
       "player": "Bryce Brian Miranda",
       "team": "Chennaiyin FC",
       "goals": 1
@@ -2448,8 +2437,18 @@
       "goals": 1
     },
     {
+      "player": "Ronney Willson Kharbudon",
+      "team": "FC Goa",
+      "goals": 1
+    },
+    {
       "player": "Sanan Mohammed K",
       "team": "Kerala Blasters FC",
+      "goals": 1
+    },
+    {
+      "player": "Soham Varshneya",
+      "team": "Bengaluru FC",
       "goals": 1
     },
     {
@@ -2468,23 +2467,13 @@
       "goals": 1
     },
     {
-      "player": "Alexander Vallejo Minguez",
-      "team": "FC Goa",
-      "goals": 1
-    },
-    {
       "player": "Freddy Lallawmawma",
       "team": "Kerala Blasters FC",
       "goals": 1
     },
     {
-      "player": "Mehtab Singh",
-      "team": "Mohun Bagan Super Giant",
-      "goals": 1
-    },
-    {
-      "player": "Sandesh Jhingan",
-      "team": "FC Goa",
+      "player": "Menno Robert Maria Koch",
+      "team": "Bengaluru FC",
       "goals": 1
     },
     {
@@ -2493,28 +2482,13 @@
       "goals": 1
     },
     {
-      "player": "Liston Colaco",
-      "team": "Mohun Bagan Super Giant",
-      "goals": 1
-    },
-    {
       "player": "Lallianzuala Chhangte",
-      "team": "Mohun Bagan Super Giant",
-      "goals": 1
-    },
-    {
-      "player": "Manvir Singh",
       "team": "Mohun Bagan Super Giant",
       "goals": 1
     },
     {
       "player": "Huidrom Thoi Singh",
       "team": "Inter Kashi",
-      "goals": 1
-    },
-    {
-      "player": "Anirudh Thapa",
-      "team": "Mohun Bagan Super Giant",
       "goals": 1
     },
     {
@@ -2533,15 +2507,45 @@
       "goals": 1
     },
     {
-      "player": "Sergio Llamas Pardo",
-      "team": "Mumbai City FC",
+      "player": "Alexander Vallejo Minguez",
+      "team": "FC Goa",
+      "goals": 1
+    },
+    {
+      "player": "Mehtab Singh",
+      "team": "Mohun Bagan Super Giant",
       "goals": 1
     },
     {
       "player": "Jitendra Singh",
       "team": "Inter Kashi",
       "goals": 1
+    },
+    {
+      "player": "Sergio Llamas Pardo",
+      "team": "Mumbai City FC",
+      "goals": 1
+    },
+    {
+      "player": "Sandesh Jhingan",
+      "team": "FC Goa",
+      "goals": 1
+    },
+    {
+      "player": "Liston Colaco",
+      "team": "Mohun Bagan Super Giant",
+      "goals": 1
+    },
+    {
+      "player": "Manvir Singh",
+      "team": "Mohun Bagan Super Giant",
+      "goals": 1
+    },
+    {
+      "player": "Anirudh Thapa",
+      "team": "Mohun Bagan Super Giant",
+      "goals": 1
     }
   ],
-  "updatedAt": "2026-12-22T00:58:13.809Z"
+  "updatedAt": "2026-12-22T23:29:38.488Z"
 }
