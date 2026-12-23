@@ -121,7 +121,7 @@ const href = (p: string) => localePath(locale, p);
     if (p.yellow) marks.append(h('i', 'mc-card y'));
     if (p.red) marks.append(h('i', 'mc-card r'));
     if (p.off) marks.append(span('mc-off', `↓${digits(locale, p.off)}`));
-    return h('div', 'mc-pl', badge, h('span', 'mc-nm', personName(locale, p.name), ageTag(p)), marks);
+    return h('div', 'mc-pl', badge, h('span', 'mc-nm', personName(locale, p.name)), ageTag(p), marks);
   }
   // Goalkeeper chip sits in front of a small goal frame, like the goal behind the keeper on a real pitch.
   function gkChip(p: Player) {
