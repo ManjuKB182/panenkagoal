@@ -9,6 +9,7 @@
 import { FEED } from './live';
 import venues from '../../data/venues.json';
 import highlightsData from '../../data/highlights.json';
+import highlightsAuto from '../../data/snapshots/highlights.json';
 import { leagueResults } from './league-snapshots';
 import type { Lineup, MatchDetail, MatchEvent, MatchStatus, Player, Side, TeamStat } from './types';
 
@@ -221,7 +222,8 @@ export function parseIslGame(game: any, listing?: any, ages: Map<string, number>
 function addExtras(d: MatchDetail) {
   const vKey = Object.keys(venues).find((k) => (d.venue ?? '').includes(k));
   if (vKey) { const v = (venues as Record<string, { capacity?: number; surface?: string }>)[vKey]; d.venueInfo = { name: vKey.replace(/,\s*[^,]+$/, ''), capacity: v.capacity, surface: v.surface }; }
-  d.highlights = (highlightsData as Record<string, { id: string; title: string }[]>)[d.id] ?? [];
+  // Hand-picked entries win over the ones the ingest job matched automatically.
+  d.highlights = (highlightsData as Record<string, { id: string; title: string }[]>)[d.id] ?? (highlightsAuto.matches as Record<string, { id: string; title: string }[]>)[d.id] ?? [];
 }
 
 async function islMatch(gameId: string): Promise<MatchDetail> {

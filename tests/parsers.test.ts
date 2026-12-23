@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
-  classifyNews, iflKickoff, isIslHighlight, parseNewsSitemap, parseRss, toNewsItems, parseAiffArticles, parseAiffFixtures, parseAiffPointsTable, parseIflFixtures, parseIslFixtures,
+  classifyNews, matchHighlights, iflKickoff, isIslHighlight, parseNewsSitemap, parseRss, toNewsItems, parseAiffArticles, parseAiffFixtures, parseAiffPointsTable, parseIflFixtures, parseIslFixtures,
   parseIslStandings, parseKhelNowFeed, parseYouTubeFeed, seasonFromLabel,
   parseAiffMatchDetail, parseAiffTournamentSchedule, sumScorers, teamNamesFromTable, parseTransfermarktTable, latestSeasonMatches,
 } from '../scripts/ingest/parsers';
@@ -192,5 +192,28 @@ describe('AIFF scores that are not published yet', () => {
     expect(blank.homeScore).toBeUndefined();
     const done = parseAiffMatchDetail({ fixture: { ft: true }, team1_score: 0, team2_score: 0, events: [] }, new Map());
     expect(done).toMatchObject({ finished: true, homeScore: 0, awayScore: 0 });
+  });
+});
+
+describe('matchHighlights', () => {
+  const fx = [
+    { id: 'isl-1', kickoff: '2026-11-28T14:00+05:30', home: 'Chennaiyin FC', away: 'Mumbai City FC', homeShort: 'CFC', awayShort: 'MCFC', status: 'ft' },
+    { id: 'isl-2', kickoff: '2026-10-14T17:00+05:30', home: 'Punjab FC', away: 'Odisha FC', status: 'ft' },
+    { id: 'isl-3', kickoff: '2026-12-20T17:00+05:30', home: 'FC Goa', away: 'Odisha FC', status: 'ns' },
+  ];
+  const vids = [
+    { id: 'a', title: 'HIGHLIGHTS | Chennaiyin FC vs Mumbai City FC | MG ISL 26-27', publishedAt: '2026-11-28T17:54:36Z' },
+    { id: 'q', title: 'Quick Highlights | Punjab FC 2-1 Odisha FC', publishedAt: '2026-10-14T17:36:00Z' },
+    { id: 'b', title: 'Highlights | Punjab FC 2-1 Odisha FC', publishedAt: '2026-10-14T17:31:00Z' },
+    { id: 'c', title: 'Highlights | FC Goa vs Odisha FC', publishedAt: '2026-12-21T10:00:00Z' },
+    { id: 'd', title: 'Live: Punjab FC vs Odisha FC', publishedAt: '2026-10-14T10:00:00Z' },
+  ];
+  it('pairs by team names within the date window, full highlights first', () => {
+    const m = matchHighlights(fx, vids);
+    expect(m['isl-1'].map((v) => v.id)).toEqual(['a']);
+    expect(m['isl-2'].map((v) => v.id)).toEqual(['b', 'q']);
+  });
+  it('skips unfinished fixtures', () => {
+    expect(matchHighlights(fx, vids)['isl-3']).toBeUndefined();
   });
 });

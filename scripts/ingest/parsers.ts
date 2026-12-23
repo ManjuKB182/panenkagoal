@@ -404,3 +404,44 @@ export function sumScorers(goals: { player: string; team: string }[]): Scorer[] 
   }
   return [...map.values()].sort((a, b) => b.goals - a.goals);
 }
+
+// ---------- ISL highlights → fixture matching ----------
+
+const GENERIC = new Set(['city', 'united', 'giant', 'brothers', 'blasters', 'bengal', 'fc', 'sc', 'club']);
+const norm = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+
+/** Ways a team can appear in a video title: full name, first two words, short code, distinctive last word. */
+function teamAliases(name: string, short?: string): string[] {
+  const words = norm(name).replace(/\b(fc|sc|afc)\b/g, ' ').replace(/\s+/g, ' ').trim().split(' ').filter(Boolean);
+  const out = new Set<string>();
+  if (words.length) out.add(words.join(' '));
+  if (words.length > 1) out.add(words.slice(0, 2).join(' '));
+  const last = words[words.length - 1];
+  if (words.length > 1 && last.length >= 5 && !GENERIC.has(last)) out.add(last);
+  if (short && short.length >= 3) out.add(norm(short));
+  return [...out];
+}
+const mentions = (title: string, aliases: string[]) => aliases.some((a) => new RegExp(`(^| )${a}( |$)`).test(title));
+
+export interface HighlightFixture { id: string; kickoff: string; home: string; away: string; homeShort?: string; awayShort?: string; status?: string }
+export interface HighlightVideo { id: string; title: string; publishedAt: string }
+
+/** For each finished fixture, the channel's highlight videos naming both teams, published 0–5 days after kickoff (full highlights before "Quick" ones). */
+export function matchHighlights(fixtures: HighlightFixture[], videos: HighlightVideo[]): Record<string, { id: string; title: string }[]> {
+  const out: Record<string, { id: string; title: string }[]> = {};
+  const vids = videos.filter((v) => isIslHighlight(v.title)).map((v) => ({ ...v, n: norm(v.title) }));
+  for (const f of fixtures) {
+    if (f.status !== 'ft') continue;
+    const ko = Date.parse(f.kickoff);
+    const home = teamAliases(f.home, f.homeShort);
+    const away = teamAliases(f.away, f.awayShort);
+    const hits = vids
+      .filter((v) => {
+        const dt = Date.parse(v.publishedAt) - ko;
+        return dt >= 0 && dt <= 5 * 864e5 && mentions(v.n, home) && mentions(v.n, away);
+      })
+      .sort((a, b) => Number(/quick/i.test(a.title)) - Number(/quick/i.test(b.title)) || a.publishedAt.localeCompare(b.publishedAt));
+    if (hits.length) out[f.id] = hits.slice(0, 2).map(({ id, title }) => ({ id, title }));
+  }
+  return out;
+}
