@@ -84,7 +84,7 @@ async function islDob(id: string): Promise<string | undefined> {
     }
   } catch { /* edge cache unavailable: fall through to the feed */ }
   try {
-    const dob = String((await getJson(ISL_PLAYER(id)))?.date_of_birth ?? '');
+    const dob = String((await getJson(ISL_PLAYER(id)))?.bio?.date_of_birth ?? '');
     if (!dob) return undefined;
     dobMemo.set(id, dob);
     await edge?.put(key, new Response(JSON.stringify({ dob }), { headers: { 'cache-control': `public, max-age=${DOB_TTL}` } })).catch(() => undefined);
