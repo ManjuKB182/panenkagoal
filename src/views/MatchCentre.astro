@@ -217,11 +217,11 @@ const href = (p: string) => localePath(locale, p);
         v.capacity !== undefined ? [t(locale, 'mc.capacity'), digits(locale, v.capacity.toLocaleString('en-IN'))] : null,
         v.surface ? [t(locale, 'mc.surface'), v.surface] : null,
       ].filter(Boolean) as string[][];
-      out.push(h('section', 'mc-card', h('h3', null, t(locale, 'mc.stadium')), h('p', 'mc-card-sub', v.name),
+      out.push(h('section', 'mc-side-card', h('h3', null, t(locale, 'mc.stadium')), h('p', 'mc-card-sub', v.name),
         h('div', 'mc-facts', ...facts.map(([k, val]) => h('div', 'mc-fact', span('mc-fk', k), span('mc-fv', val))))));
     }
     if (d.highlights?.length) {
-      out.push(h('section', 'mc-card', h('h3', null, t(locale, 'mc.highlights')),
+      out.push(h('section', 'mc-side-card', h('h3', null, t(locale, 'mc.highlights')),
         h('div', 'mc-vids', ...d.highlights.map((x) => {
           const a = h('a', 'mc-vid', h('img', null), h('span', null, x.title));
           const img = a.querySelector('img') as HTMLImageElement;
@@ -233,12 +233,19 @@ const href = (p: string) => localePath(locale, p);
         }))));
     }
     if (d.results?.length) {
-      out.push(h('section', 'mc-card', h('h3', null, t(locale, 'mc.results')), h('p', 'mc-card-sub', d.competition),
+      out.push(h('section', 'mc-side-card', h('h3', null, t(locale, 'mc.results')), h('p', 'mc-card-sub', d.competition),
         h('div', 'mc-res', ...d.results.map((r) => {
+          const side = (name: string, logo: string | undefined, score: number | undefined, win: boolean) => {
+            const img = document.createElement('img');
+            img.alt = ''; img.width = 20; img.height = 20; img.loading = 'lazy';
+            if (logo) img.src = logo; else img.style.visibility = 'hidden';
+            img.onerror = () => { img.style.visibility = 'hidden'; };
+            return h('span', win ? 'mc-rt mc-win' : 'mc-rt', img, h('span', 'mc-rn', teamName(locale, name)), h('b', null, score === undefined ? '–' : digits(locale, score)));
+          };
+          const hw = (r.homeScore ?? 0) > (r.awayScore ?? 0), aw = (r.awayScore ?? 0) > (r.homeScore ?? 0);
           const a = h('a', 'mc-row',
-            h('span', 'mc-rteams', h('span', 'mc-rt', teamName(locale, r.home), h('b', null, r.homeScore === undefined ? '–' : digits(locale, r.homeScore))),
-              h('span', 'mc-rt', teamName(locale, r.away), h('b', null, r.awayScore === undefined ? '–' : digits(locale, r.awayScore)))),
-            h('span', 'mc-rd', fmtDate(r.kickoff)));
+            h('span', 'mc-rteams', side(r.home, r.homeLogo, r.homeScore, hw), side(r.away, r.awayLogo, r.awayScore, aw)),
+            h('span', 'mc-rft', t(locale, 'match.ft')));
           (a as HTMLAnchorElement).href = `/match?id=${r.id}`;
           return a;
         }))));
@@ -403,8 +410,8 @@ const href = (p: string) => localePath(locale, p);
   #mc-side { display: grid; gap: 14px; min-width: 0; }
   @media (min-width: 960px) { .mc-layout { grid-template-columns: minmax(0, 1fr) 320px; } }
   .mc.mc-wide #mc-side { display: none; }
-  .mc-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; display: grid; gap: 10px; }
-  .mc-card h3 { margin: 0; font: 700 16px var(--display); }
+  .mc-side-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; display: grid; gap: 10px; }
+  .mc-side-card h3 { margin: 0; font: 700 16px var(--display); }
   .mc-card-sub { margin: -6px 0 0; color: var(--text-3); font-size: 13px; }
   .mc-facts { display: grid; gap: 8px; }
   .mc-fact { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; }
@@ -414,11 +421,15 @@ const href = (p: string) => localePath(locale, p);
   .mc-vid { display: grid; gap: 6px; color: inherit; text-decoration: none; font-size: 14px; }
   .mc-vid img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; background: var(--surface-2); }
   .mc-res { display: grid; gap: 0; }
-  .mc-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); color: inherit; text-decoration: none; font-size: 14px; }
+  .mc-row { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); color: inherit; text-decoration: none; font-size: 14px; }
   .mc-rteams { display: grid; gap: 4px; min-width: 0; }
-  .mc-rt { display: flex; justify-content: space-between; gap: 8px; }
-  .mc-rt b { font-weight: 700; }
-  .mc-rd { color: var(--text-3); font-size: 12px; white-space: nowrap; }
+  .mc-rt { display: flex; align-items: center; gap: 8px; }
+  .mc-rt img { flex: none; object-fit: contain; }
+  .mc-rn { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .mc-rt b { font-weight: 600; min-width: 14px; text-align: right; }
+  .mc-rt.mc-win .mc-rn, .mc-rt.mc-win b { font-weight: 800; }
+  .mc-rteams { flex: 1; padding-right: 12px; border-right: 1px solid var(--line); gap: 8px; }
+  .mc-rft { width: 56px; text-align: center; color: var(--text-3); font-size: 13px; flex: none; }
   .mc-tabs { display: flex; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
   .mc-tab { flex: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; background: none; padding: 10px 16px; font: 600 15px var(--body); color: var(--text-2); cursor: pointer; }
   .mc-tab[aria-selected='true'] { color: var(--text); border-bottom-color: var(--brand); }

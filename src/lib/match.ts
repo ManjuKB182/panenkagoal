@@ -233,7 +233,7 @@ async function islMatch(gameId: string): Promise<MatchDetail> {
     .slice(0, 6)
     .map((m) => {
       const [h, a] = m.participants ?? [];
-      return { id: `isl-${m.game_id}`, home: String(h?.name ?? ''), away: String(a?.name ?? ''), homeScore: score(h), awayScore: score(a), kickoff: String(m.start_date ?? '') };
+      return { id: `isl-${m.game_id}`, home: String(h?.name ?? ''), away: String(a?.name ?? ''), homeLogo: h?.id ? `/logos/isl/${h.id}.png` : undefined, awayLogo: a?.id ? `/logos/isl/${a.id}.png` : undefined, homeScore: score(h), awayScore: score(a), kickoff: String(m.start_date ?? '') };
     });
   return d;
 }

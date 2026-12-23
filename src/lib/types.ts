@@ -160,6 +160,6 @@ export interface MatchDetail {
   /** Curated highlight videos from data/highlights.json. */
   highlights?: { id: string; title: string }[];
   /** Other completed league matches, newest first. */
-  results?: { id: string; home: string; away: string; homeScore?: number; awayScore?: number; kickoff: string }[];
+  results?: { id: string; home: string; away: string; homeLogo?: string; awayLogo?: string; homeScore?: number; awayScore?: number; kickoff: string }[];
   updatedAt: string;
 }
