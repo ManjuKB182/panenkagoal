@@ -113,15 +113,19 @@ const href = (p: string) => localePath(locale, p);
   // ---- lineups ----
   // Age in brackets after the name, only when the source publishes it.
   const ageTag = (p: Player) => (p.age === undefined ? null : span('mc-age', `(${digits(locale, String(p.age))})`));
+  // Age as a small pill on the shirt badge, like the match-stats pitch view.
+  const agePill = (p: Player) => (p.age === undefined ? null : span('mc-age-pill', digits(locale, String(p.age))));
   function chip(p: Player) {
     const badge = h('i', 'mc-pn', digits(locale, String(p.number ?? '')));
     if (p.captain) badge.append(h('em', null, 'C'));
+    const pill = agePill(p);
+    if (pill) badge.append(pill);
     const marks = h('span', 'mc-marks');
     if (p.goals) marks.append(span('mc-ic', '⚽' + (p.goals > 1 ? `×${digits(locale, p.goals)}` : '')));
     if (p.yellow) marks.append(h('i', 'mc-card y'));
     if (p.red) marks.append(h('i', 'mc-card r'));
     if (p.off) marks.append(span('mc-off', `↓${digits(locale, p.off)}`));
-    return h('div', 'mc-pl', badge, h('span', 'mc-nm', personName(locale, p.name)), ageTag(p), marks);
+    return h('div', 'mc-pl', badge, h('span', 'mc-nm', personName(locale, p.name)), marks);
   }
   // Goalkeeper chip sits in front of a small goal frame, like the goal behind the keeper on a real pitch.
   function gkChip(p: Player) {
@@ -359,6 +363,7 @@ const href = (p: string) => localePath(locale, p);
   .mc-marks { display: flex; gap: 4px; align-items: center; min-height: 14px; font-size: 11px; }
   .mc-off, .mc-on { font-size: 11px; font-weight: 700; }
   .mc-age { margin-left: 4px; font-size: 11px; font-weight: 600; opacity: 0.75; }
+  .mc-age-pill { position: absolute; bottom: -7px; right: -10px; background: #fff; color: #111; font-size: 10px; font-weight: 700; line-height: 1; padding: 3px 5px; border-radius: 999px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4); }
   .mc-off { color: #ffb4b7; }
   .mc-on { color: var(--win); }
   .mc-subs, .mc-list { display: grid; gap: 6px; font-size: 14px; }
