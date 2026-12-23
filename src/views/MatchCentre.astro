@@ -155,12 +155,35 @@ const href = (p: string) => localePath(locale, p);
     for (const line of lines) el.append(h('div', 'mc-line', ...line.map(hplayer)));
     return el;
   }
+  // Pitch markings in metres (105 x 68), drawn faintly behind the players: touchlines, halfway line, centre circle,
+  // both penalty areas, goal areas, penalty arcs, goals and corners. Right side is the mirror of the left.
+  function pitchMarks() {
+    const el = h('div', 'mc-pmarks');
+    el.innerHTML = `<svg viewBox="0 0 105 68" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="1.2" vector-effect="non-scaling-stroke">
+      <rect x="0" y="0" width="105" height="68"/>
+      <line x1="52.5" y1="0" x2="52.5" y2="68"/>
+      <circle cx="52.5" cy="34" r="9.15"/>
+      <circle cx="52.5" cy="34" r="0.4" fill="#fff"/>
+      <rect x="0" y="13.84" width="16.5" height="40.32"/>
+      <rect x="0" y="24.84" width="5.5" height="18.32"/>
+      <circle cx="11" cy="34" r="0.4" fill="#fff"/>
+      <path d="M16.5 26.69 A9.15 9.15 0 0 1 16.5 41.31"/>
+      <rect x="88.5" y="13.84" width="16.5" height="40.32"/>
+      <rect x="99.5" y="24.84" width="5.5" height="18.32"/>
+      <circle cx="94" cy="34" r="0.4" fill="#fff"/>
+      <path d="M88.5 26.69 A9.15 9.15 0 0 0 88.5 41.31"/>
+      <rect x="-1.5" y="30.34" width="1.5" height="7.32"/>
+      <rect x="105" y="30.34" width="1.5" height="7.32"/>
+      <path d="M0 1.5 A1.5 1.5 0 0 0 1.5 0 M103.5 0 A1.5 1.5 0 0 0 105 1.5 M0 66.5 A1.5 1.5 0 0 1 1.5 68 M103.5 68 A1.5 1.5 0 0 1 105 66.5"/>
+    </svg>`;
+    return el;
+  }
   function fullPitch(d: MatchDetail) {
     const l = d.lineups!;
     const home = linesOf(l.home);
     // Away lines run the other way: its goalkeeper sits on the right.
     const away = linesOf(l.away).reverse();
-    return h('div', 'mc-hpitch', half(home, 'home'), half(away, 'away'));
+    return h('div', 'mc-hpitch', pitchMarks(), half(home, 'home'), half(away, 'away'));
   }
   function teamHead(name: string, l: Lineup) {
     return h('div', 'mc-lteam',
@@ -350,8 +373,8 @@ const href = (p: string) => localePath(locale, p);
   .mc-badge { background: var(--accent); color: var(--on-accent); font: 700 12px var(--body); padding: 4px 8px; border-radius: 4px; }
   .mc-coach { margin: -4px 0 0; font-size: 13px; color: var(--text-3); }
   .mc-hpitch { position: relative; aspect-ratio: 105 / 68; background: var(--pitch); border: 2px solid var(--pitch-line); border-radius: 10px; overflow: hidden; }
-  .mc-hpitch::before { content: ''; position: absolute; left: 50%; top: 0; bottom: 0; border-left: 2px solid var(--pitch-line); }
-  .mc-hpitch::after { content: ''; position: absolute; left: 50%; top: 50%; width: 22%; aspect-ratio: 1; transform: translate(-50%, -50%); border: 2px solid var(--pitch-line); border-radius: 50%; }
+  .mc-pmarks { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+  .mc-pmarks svg { width: 100%; height: 100%; display: block; }
   .mc-half { position: absolute; top: 0; bottom: 0; width: 50%; display: flex; padding: 3% 1%; box-sizing: border-box; z-index: 1; }
   .mc-half-home { left: 0; }
   .mc-half-away { right: 0; flex-direction: row; }
