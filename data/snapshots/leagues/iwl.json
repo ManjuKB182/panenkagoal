@@ -7,7 +7,7 @@
       "name": "League",
       "groups": [
         {
-          "name": "",
+          "name": "League Stage",
           "rows": [
             {
               "pos": 1,
@@ -564,6 +564,78 @@
       "away": "Juba Sangha FC",
       "status": "scheduled",
       "venue": "Bengaluru, Venue TBC"
+    },
+    {
+      "id": "aiff-80381",
+      "kickoff": "2027-01-04T09:30:00.000Z",
+      "home": "Kickstart FC Karnataka",
+      "away": "HOPS Football Club",
+      "status": "scheduled",
+      "venue": "Kalyani Stadium"
+    },
+    {
+      "id": "aiff-80382",
+      "kickoff": "2027-01-04T13:30:00.000Z",
+      "home": "Juba Sangha FC",
+      "away": "NITA FOOTBALL ACADEMY",
+      "status": "scheduled",
+      "venue": "Kalyani Stadium"
+    },
+    {
+      "id": "aiff-80396",
+      "kickoff": "2027-01-05T13:30:00.000Z",
+      "home": "SETHU, MADURAI",
+      "away": "East Bengal FC",
+      "status": "scheduled",
+      "venue": "Kalyani Stadium"
+    },
+    {
+      "id": "aiff-80397",
+      "kickoff": "2027-01-08T09:30:00.000Z",
+      "home": "SETHU, MADURAI",
+      "away": "Juba Sangha FC",
+      "status": "scheduled",
+      "venue": "Kalyani Stadium"
+    },
+    {
+      "id": "aiff-80383",
+      "kickoff": "2027-01-08T13:30:00.000Z",
+      "home": "Gokulam Kerala FC",
+      "away": "Kickstart FC Karnataka",
+      "status": "scheduled",
+      "venue": "Kalyani Stadium"
+    },
+    {
+      "id": "aiff-80384",
+      "kickoff": "2027-01-09T09:30:00.000Z",
+      "home": "East Bengal FC",
+      "away": "BBFS Garhwal United Football Club",
+      "status": "scheduled",
+      "venue": "Kalyani Stadium"
+    },
+    {
+      "id": "aiff-80385",
+      "kickoff": "2027-01-09T13:30:00.000Z",
+      "home": "NITA FOOTBALL ACADEMY",
+      "away": "HOPS Football Club",
+      "status": "scheduled",
+      "venue": "Kalyani Stadium"
+    },
+    {
+      "id": "aiff-80398",
+      "kickoff": "2027-01-11T13:30:00.000Z",
+      "home": "Gokulam Kerala FC",
+      "away": "SETHU, MADURAI",
+      "status": "scheduled",
+      "venue": "Kalyani Stadium"
+    },
+    {
+      "id": "aiff-80387",
+      "kickoff": "2027-01-12T13:30:00.000Z",
+      "home": "HOPS Football Club",
+      "away": "BBFS Garhwal United Football Club",
+      "status": "scheduled",
+      "venue": "Kalyani Stadium"
     }
   ],
   "scorers": [
@@ -588,10 +660,10 @@
       "goals": 5
     },
     {
-      "player": "Sushmita Jadhav",
+      "player": "JUANITA AGUADZE",
       "team": "SETHU, MADURAI",
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-22T23:29:42.548Z"
+  "updatedAt": "2026-12-23T23:27:15.712Z"
 }
