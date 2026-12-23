@@ -137,7 +137,7 @@ const href = (p: string) => localePath(locale, p);
     if (p.age !== undefined) avatar.append(span('mc-age-pill', digits(locale, String(p.age))));
     if (p.off) avatar.append(span('mc-subt mc-off', `↓${digits(locale, p.off)}`));
     else if (p.on) avatar.append(span('mc-subt mc-on', `↑${digits(locale, p.on)}`));
-    const ev = h('span', 'mc-ev');
+    const ev = h('span', 'mc-pev');
     if (p.goals) ev.append(span('mc-ic', '⚽' + (p.goals > 1 ? `×${digits(locale, p.goals)}` : '')));
     if (p.yellow) ev.append(h('i', 'mc-card y'));
     if (p.red) ev.append(h('i', 'mc-card r'));
@@ -468,9 +468,8 @@ const href = (p: string) => localePath(locale, p);
   .mc-subt { position: absolute; top: -6px; left: -12px; align-self: start; justify-self: start; height: max-content; background: rgba(20, 22, 26, 0.85); font-size: 10px; font-weight: 700; line-height: 1; padding: 3px 5px; border-radius: 999px; white-space: nowrap; }
   .mc-subt.mc-off { color: #ffb4b7; }
   .mc-subt.mc-on { color: #8ff0a4; }
-  .mc-ev { position: absolute; bottom: -4px; left: -10px; display: flex; gap: 2px; align-items: center; font-size: 10px; }
-  .mc-ev > * { background: rgba(20, 22, 26, 0.85); border-radius: 6px; padding: 1px 3px; }
-  .mc-av .mc-ev { border-top: 0; }
+  .mc-pev { position: absolute; bottom: -4px; left: -10px; display: flex; gap: 2px; align-items: center; font-size: 10px; }
+  .mc-pev > * { background: rgba(20, 22, 26, 0.85); border-radius: 6px; padding: 1px 3px; }
   .mc-av em { position: absolute; bottom: -4px; right: -4px; font-style: normal; font-size: 9px; background: #fff; color: #111; border-radius: 50%; width: 15px; height: 15px; display: grid; place-items: center; }
   .mc-hn { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); }
   .mc-no { display: inline-block; background: #111318; color: #fff; font-weight: 700; border-radius: 4px; padding: 0 4px; line-height: 16px; margin-right: 2px; }

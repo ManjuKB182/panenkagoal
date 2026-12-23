@@ -9,6 +9,7 @@
 import { FEED } from './live';
 import venues from '../../data/venues.json';
 import highlightsData from '../../data/highlights.json';
+import { leagueResults } from './league-snapshots';
 import type { Lineup, MatchDetail, MatchEvent, MatchStatus, Player, Side, TeamStat } from './types';
 
 const UA = 'PanenkaGoalBot/0.1 (+https://panenkagoal.com/about)';
@@ -216,15 +217,19 @@ export function parseIslGame(game: any, listing?: any, ages: Map<string, number>
   };
 }
 
+/** Stadium facts (data/venues.json) and curated highlights (data/highlights.json), for any match source. */
+function addExtras(d: MatchDetail) {
+  const vKey = Object.keys(venues).find((k) => (d.venue ?? '').includes(k));
+  if (vKey) { const v = (venues as Record<string, { capacity?: number; surface?: string }>)[vKey]; d.venueInfo = { name: vKey.replace(/,\s*[^,]+$/, ''), capacity: v.capacity, surface: v.surface }; }
+  d.highlights = (highlightsData as Record<string, { id: string; title: string }[]>)[d.id] ?? [];
+}
+
 async function islMatch(gameId: string): Promise<MatchDetail> {
   const [game, feed] = await Promise.all([getJson(ISL_GAME(gameId)), getJson(FEED).catch(() => undefined)]);
   const all = arr<any>(feed?.matches);
   const listing = all.find((m) => String(m.game_id) === gameId);
   const d = parseIslGame(game, listing, await islAges(game));
-  // Stadium facts: match the venue name against data/venues.json (keys are a prefix of the feed's venue name).
-  const vKey = Object.keys(venues).find((k) => (d.venue ?? '').includes(k));
-  if (vKey) { const v = (venues as Record<string, { capacity?: number; surface?: string }>)[vKey]; d.venueInfo = { name: vKey, capacity: v.capacity, surface: v.surface }; }
-  d.highlights = (highlightsData as Record<string, { id: string; title: string }[]>)[d.id] ?? [];
+  addExtras(d);
   // Other finished ISL matches, newest first.
   const score = (p: any) => (p?.value === undefined || p.value === '' ? undefined : num(p.value));
   d.results = all
@@ -353,7 +358,11 @@ export function parseAiffMatch(j: any, id: string, now = Date.now()): MatchDetai
 export async function fetchMatch(id: string): Promise<MatchDetail> {
   const m = MATCH_ID.exec(id);
   if (!m) throw new NotFound('unknown match');
-  return m[1] === 'isl' ? islMatch(m[2]) : parseAiffMatch(await getJson(AIFF_MATCH(m[2])), id);
+  if (m[1] === 'isl') return islMatch(m[2]);
+  const d = parseAiffMatch(await getJson(AIFF_MATCH(m[2])), id);
+  addExtras(d);
+  d.results = leagueResults(id);
+  return d;
 }
 
 export async function matchResponse(id: string | null): Promise<Response> {
