@@ -55,54 +55,54 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Football Club Kumaon",
-              "logo": "https://aiff.b-cdn.net/logos/sm_17907-logo_small-1699033535.png",
-              "played": 0,
-              "won": 0,
+              "team": "Inter Kashi",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_PHOTO20231101180704_1698865826.jpg",
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gf": 7,
+              "ga": 1,
+              "gd": 6,
+              "points": 3
             },
             {
               "pos": 2,
               "team": "Himachal FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_HimachalFCLogowhiteborder_1606239551.png",
-              "played": 0,
-              "won": 0,
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
+              "gf": 4,
               "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gd": 4,
+              "points": 3
             },
             {
               "pos": 3,
-              "team": "Inter Awadh Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_AWADHLogos1_1776619862.png",
-              "played": 0,
+              "team": "Football Club Kumaon",
+              "logo": "https://aiff.b-cdn.net/logos/sm_17907-logo_small-1699033535.png",
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 4,
+              "gd": -4,
               "points": 0
             },
             {
               "pos": 4,
-              "team": "Inter Kashi",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_PHOTO20231101180704_1698865826.jpg",
-              "played": 0,
+              "team": "Inter Awadh Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_AWADHLogos1_1776619862.png",
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "lost": 1,
+              "gf": 1,
+              "ga": 7,
+              "gd": -6,
               "points": 0
             }
           ]
@@ -114,52 +114,52 @@
               "pos": 1,
               "team": "Bhaichung Bhutia Football Schools- Delhi",
               "logo": "https://aiff.b-cdn.net/uploads/sm_BBFSLogo_1577530334.png",
-              "played": 2,
+              "played": 3,
               "won": 2,
               "drawn": 0,
-              "lost": 0,
-              "gf": 13,
-              "ga": 3,
-              "gd": 10,
+              "lost": 1,
+              "gf": 14,
+              "ga": 5,
+              "gd": 9,
               "points": 6
             },
             {
               "pos": 2,
               "team": "Conscient Football",
               "logo": "https://aiff.b-cdn.net/uploads/sm_50PERCENTGRAY_1748928217.png",
-              "played": 2,
-              "won": 1,
+              "played": 3,
+              "won": 2,
               "drawn": 0,
               "lost": 1,
-              "gf": 6,
-              "ga": 5,
-              "gd": 1,
-              "points": 3
+              "gf": 12,
+              "ga": 7,
+              "gd": 5,
+              "points": 6
             },
             {
               "pos": 3,
               "team": "Northern United Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_fc_1677561965.jpg",
-              "played": 2,
-              "won": 1,
+              "played": 3,
+              "won": 2,
               "drawn": 0,
               "lost": 1,
-              "gf": 5,
-              "ga": 4,
-              "gd": 1,
-              "points": 3
+              "gf": 7,
+              "ga": 5,
+              "gd": 2,
+              "points": 6
             },
             {
               "pos": 4,
               "team": "Juba Sangha FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_IMG0350_1660244694.jpg",
-              "played": 2,
+              "played": 3,
               "won": 0,
               "drawn": 0,
-              "lost": 2,
-              "gf": 1,
-              "ga": 13,
-              "gd": -12,
+              "lost": 3,
+              "gf": 3,
+              "ga": 19,
+              "gd": -16,
               "points": 0
             }
           ]
@@ -169,6 +169,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Community Football Club India ",
+              "logo": "https://aiff.b-cdn.net/logos/12356-Slogo-1576385887.png",
+              "played": 2,
+              "won": 2,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 11,
+              "ga": 3,
+              "gd": 8,
+              "points": 6
+            },
+            {
+              "pos": 2,
               "team": "Maharashtra Oranje FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_MaharashtraOranjeFootballClub_1694505500.jpg",
               "played": 2,
@@ -181,29 +194,16 @@
               "points": 3
             },
             {
-              "pos": 2,
-              "team": "Community Football Club India ",
-              "logo": "https://aiff.b-cdn.net/logos/12356-Slogo-1576385887.png",
-              "played": 1,
-              "won": 1,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 6,
-              "ga": 1,
-              "gd": 5,
-              "points": 3
-            },
-            {
               "pos": 3,
               "team": "MUM -Somaiya Sports Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_SomaiyaSportsAcademy_1679728894.jpg",
-              "played": 1,
+              "played": 2,
               "won": 0,
               "drawn": 0,
-              "lost": 1,
-              "gf": 1,
-              "ga": 11,
-              "gd": -10,
+              "lost": 2,
+              "gf": 3,
+              "ga": 16,
+              "gd": -13,
               "points": 0
             }
           ]
@@ -391,27 +391,27 @@
               "pos": 1,
               "team": "Sports Mania",
               "logo": "https://aiff.b-cdn.net/uploads/sm_PHOTO20241026161637_1734967428.jpg",
-              "played": 1,
+              "played": 2,
               "won": 1,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 0,
-              "gf": 9,
-              "ga": 1,
+              "gf": 11,
+              "ga": 3,
               "gd": 8,
-              "points": 3
+              "points": 4
             },
             {
               "pos": 2,
               "team": "Adrenaline New Era",
               "logo": "https://aiff.b-cdn.net/uploads/sm_ASLogoFinal_1780767014.png",
-              "played": 1,
+              "played": 2,
               "won": 1,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 0,
-              "gf": 5,
-              "ga": 1,
+              "gf": 7,
+              "ga": 3,
               "gd": 4,
-              "points": 3
+              "points": 4
             },
             {
               "pos": 3,
@@ -433,6 +433,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Baroda Football Academy",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_1554125736347_1599897872.png",
+              "played": 2,
+              "won": 2,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 7,
+              "ga": 0,
+              "gd": 7,
+              "points": 6
+            },
+            {
+              "pos": 2,
               "team": "ARA FC",
               "logo": "https://aiff.b-cdn.net/logos/11783-logo-1494995964.png",
               "played": 2,
@@ -445,29 +458,16 @@
               "points": 3
             },
             {
-              "pos": 2,
-              "team": "Baroda Football Academy",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_1554125736347_1599897872.png",
-              "played": 1,
-              "won": 1,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 2,
-              "ga": 0,
-              "gd": 2,
-              "points": 3
-            },
-            {
               "pos": 3,
               "team": "Rajasthan United Football Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_13472-logo_small-1795593406.png",
-              "played": 1,
+              "played": 2,
               "won": 0,
               "drawn": 0,
-              "lost": 1,
+              "lost": 2,
               "gf": 1,
-              "ga": 6,
-              "gd": -5,
+              "ga": 11,
+              "gd": -10,
               "points": 0
             }
           ]
@@ -604,28 +604,28 @@
             },
             {
               "pos": 2,
-              "team": "Reeds FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_16526-logo_small-1766558565.png",
-              "played": 1,
-              "won": 0,
-              "drawn": 1,
-              "lost": 0,
-              "gf": 3,
-              "ga": 3,
-              "gd": 0,
-              "points": 1
+              "team": "Sporthood FC",
+              "played": 2,
+              "won": 1,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 6,
+              "ga": 5,
+              "gd": 1,
+              "points": 3
             },
             {
               "pos": 3,
-              "team": "Sporthood FC",
-              "played": 1,
+              "team": "Reeds FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_16526-logo_small-1766558565.png",
+              "played": 2,
               "won": 0,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 1,
-              "gf": 2,
-              "ga": 3,
-              "gd": -1,
-              "points": 0
+              "gf": 5,
+              "ga": 7,
+              "gd": -2,
+              "points": 1
             },
             {
               "pos": 4,
@@ -818,6 +818,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Raman Sports Academy",
+              "logo": "https://aiff.b-cdn.net/logos/sm_12361-logo_small-1754491550.jpg",
+              "played": 2,
+              "won": 1,
+              "drawn": 1,
+              "lost": 0,
+              "gf": 22,
+              "ga": 4,
+              "gd": 18,
+              "points": 4
+            },
+            {
+              "pos": 2,
               "team": "Thadam FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_TFC_1737099591.jpg",
               "played": 1,
@@ -830,35 +843,22 @@
               "points": 1
             },
             {
-              "pos": 2,
-              "team": "Raman Sports Academy",
-              "logo": "https://aiff.b-cdn.net/logos/sm_12361-logo_small-1754491550.jpg",
+              "pos": 3,
+              "team": "Sirukalathur Galatipet Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_SGFCAIFFLOGO_1732476701.jpg",
               "played": 1,
               "won": 0,
-              "drawn": 1,
-              "lost": 0,
-              "gf": 4,
-              "ga": 4,
-              "gd": 0,
-              "points": 1
-            },
-            {
-              "pos": 3,
-              "team": "Chennai Strikers Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20260927WA0014_1791205743.jpg",
-              "played": 0,
-              "won": 0,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 18,
+              "gd": -18,
               "points": 0
             },
             {
               "pos": 4,
-              "team": "Sirukalathur Galatipet Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_SGFCAIFFLOGO_1732476701.jpg",
+              "team": "Chennai Strikers Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20260927WA0014_1791205743.jpg",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -875,34 +875,34 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Adamas United Sports Academy",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20240402211655_1712072860.jpg",
-              "played": 0,
-              "won": 0,
+              "team": "BIDHANNAGAR MUNICIPAL SPORTS ACADEMY",
+              "logo": "https://aiff.b-cdn.net/logos/11644-Slogo-1576385866.png",
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
+              "gf": 5,
               "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gd": 5,
+              "points": 3
             },
             {
               "pos": 2,
               "team": "BENGAL FOOTBALL ACADEMY",
               "logo": "https://aiff.b-cdn.net/logos/sm_11777-logo_small-1784522354.png",
-              "played": 0,
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 5,
+              "gd": -5,
               "points": 0
             },
             {
               "pos": 3,
-              "team": "BIDHANNAGAR MUNICIPAL SPORTS ACADEMY",
-              "logo": "https://aiff.b-cdn.net/logos/11644-Slogo-1576385866.png",
+              "team": "Adamas United Sports Academy",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20240402211655_1712072860.jpg",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -1108,19 +1108,32 @@
           "rows": [
             {
               "pos": 1,
-              "team": "IMA FOOTBALL ACADEMY",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_IMAFOOTBALLACADEMYLOGO_1714804075.png",
-              "played": 0,
-              "won": 0,
+              "team": "TYDA",
+              "logo": "https://aiff.b-cdn.net/logos/12628-logo-1565619016.png",
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
+              "gf": 4,
               "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gd": 4,
+              "points": 3
             },
             {
               "pos": 2,
+              "team": "IMA FOOTBALL ACADEMY",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_IMAFOOTBALLACADEMYLOGO_1714804075.png",
+              "played": 1,
+              "won": 0,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 0,
+              "ga": 4,
+              "gd": -4,
+              "points": 0
+            },
+            {
+              "pos": 3,
               "team": "REGULAR FOOTBALL COACHING CENTER",
               "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20221002WA0011removebgpreview_1695996910.png",
               "played": 0,
@@ -1133,22 +1146,9 @@
               "points": 0
             },
             {
-              "pos": 3,
+              "pos": 4,
               "team": "TLT SPORTS ACADEMY",
               "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1749804598.jpg",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
-            },
-            {
-              "pos": 4,
-              "team": "TYDA",
-              "logo": "https://aiff.b-cdn.net/logos/12628-logo-1565619016.png",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -1436,9 +1436,9 @@
       "id": "aiff-79025",
       "away": "MUM - Dsouza Football Academy",
       "home": "Thane City FC",
-      "venue": "All Saints, Bhiwandi",
+      "venue": "Neville D'Souza Football Turf",
       "status": "scheduled",
-      "kickoff": "2026-12-17T10:15:00.000Z"
+      "kickoff": "2026-12-24T10:15:00.000Z"
     },
     {
       "id": "aiff-79369",
@@ -1675,24 +1675,30 @@
       "kickoff": "2026-12-22T07:30:00.000Z",
       "home": "Conscient Football",
       "away": "Juba Sangha FC",
-      "status": "scheduled",
-      "venue": "Conscient Sports Arena"
+      "status": "ft",
+      "venue": "Conscient Sports Arena",
+      "homeScore": 6,
+      "awayScore": 2
     },
     {
       "id": "aiff-79370",
       "kickoff": "2026-12-22T09:30:00.000Z",
       "home": "Bhaichung Bhutia Football Schools- Delhi",
       "away": "Northern United Football Club",
-      "status": "scheduled",
-      "venue": "Vedas International School, Sohna"
+      "status": "ft",
+      "venue": "Vedas International School, Sohna",
+      "homeScore": 1,
+      "awayScore": 2
     },
     {
       "id": "aiff-79804",
       "kickoff": "2026-12-22T07:30:00.000Z",
       "home": "TYDA",
       "away": "IMA FOOTBALL ACADEMY",
-      "status": "scheduled",
-      "venue": "TYDA Home Ground, Toubul"
+      "status": "ft",
+      "venue": "TYDA Home Ground, Toubul",
+      "homeScore": 4,
+      "awayScore": 0
     },
     {
       "id": "aiff-79805",
@@ -1707,8 +1713,10 @@
       "kickoff": "2026-12-22T08:30:00.000Z",
       "home": "BIDHANNAGAR MUNICIPAL SPORTS ACADEMY",
       "away": "BENGAL FOOTBALL ACADEMY",
-      "status": "scheduled",
-      "venue": "Bidhannagar Municipal Sports Complex Football Ground"
+      "status": "ft",
+      "venue": "Bidhannagar Municipal Sports Complex Football Ground",
+      "homeScore": 5,
+      "awayScore": 0
     },
     {
       "id": "aiff-79046",
@@ -1731,8 +1739,10 @@
       "kickoff": "2026-12-22T10:00:00.000Z",
       "home": "MUM -Somaiya Sports Academy",
       "away": "Community Football Club India ",
-      "status": "scheduled",
-      "venue": "Neville D'Souza Ground "
+      "status": "ft",
+      "venue": "Neville D'Souza Ground ",
+      "homeScore": 2,
+      "awayScore": 5
     },
     {
       "id": "aiff-79374",
@@ -1781,12 +1791,99 @@
       "away": "Dempo Sports Club",
       "status": "scheduled",
       "venue": "Guirim Football Ground"
+    },
+    {
+      "id": "aiff-78930",
+      "kickoff": "2026-12-23T04:30:00.000Z",
+      "home": "Adrenaline New Era",
+      "away": "Sports Mania",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "ft",
+      "venue": "CITY SPORTS ARENA, MOSHI"
+    },
+    {
+      "id": "aiff-79057",
+      "kickoff": "2026-12-23T08:00:00.000Z",
+      "home": "4 For All Football Academy",
+      "away": "PEHLUM LAMHIL LAWM",
+      "status": "scheduled",
+      "venue": "RG Stadium, Mualpui"
+    },
+    {
+      "id": "aiff-79819",
+      "kickoff": "2026-12-23T09:30:00.000Z",
+      "home": "Petra Sports Academy",
+      "away": "MINERVA ACADEMY FC BENGALURU",
+      "status": "scheduled",
+      "venue": "Gogzee Arena, Aziz nagar, Hyderabad"
+    },
+    {
+      "id": "aiff-79193",
+      "kickoff": "2026-12-24T02:30:00.000Z",
+      "home": "Vels Football Club",
+      "away": "Murugappa Youth Football Academy",
+      "status": "scheduled",
+      "venue": "Col.Dr.Jeppiaar Football Stadium, Chennai"
+    },
+    {
+      "id": "aiff-79376",
+      "kickoff": "2026-12-24T05:30:00.000Z",
+      "home": "Inter Awadh Football Club",
+      "away": "Himachal FC",
+      "status": "scheduled",
+      "venue": "Bareilly"
+    },
+    {
+      "id": "aiff-79632",
+      "kickoff": "2026-12-24T06:00:00.000Z",
+      "home": "SKM SPORTS FOUNDATION (KALNA)",
+      "away": "RKM FOOTBALL ACADEMY",
+      "status": "scheduled",
+      "venue": "Kalna Ground "
+    },
+    {
+      "id": "aiff-79298",
+      "kickoff": "2026-12-24T09:00:00.000Z",
+      "home": "Namdhari Sports Academy",
+      "away": "Real Kashmir FC",
+      "status": "scheduled",
+      "venue": "NAMDHARI FOOTBALL STADIUM, SRI BHAINI SAHIB, LUDHIANA"
+    },
+    {
+      "id": "aiff-79375",
+      "kickoff": "2026-12-24T09:30:00.000Z",
+      "home": "Football Club Kumaon",
+      "away": "Inter Kashi",
+      "status": "scheduled",
+      "venue": "Bareilly"
+    },
+    {
+      "id": "aiff-79261",
+      "kickoff": "2026-12-24T10:00:00.000Z",
+      "home": "Chennai Strikers Football Club",
+      "away": "Raman Sports Academy",
+      "status": "scheduled",
+      "venue": "Chennai Intercity Football Academy, Pothur, Chennai"
+    },
+    {
+      "id": "aiff-79806",
+      "kickoff": "2026-12-25T08:30:00.000Z",
+      "home": "TLT SPORTS ACADEMY",
+      "away": "TYDA",
+      "status": "scheduled",
+      "venue": "TLT SA Ground"
     }
   ],
   "scorers": [
     {
       "player": "Moirangthem Yaiphaba Meetei",
       "team": "Kickstart FC Karnataka",
+      "goals": 9
+    },
+    {
+      "player": "Abhay Nandagopal",
+      "team": "Raman Sports Academy",
       "goals": 9
     },
     {
@@ -1800,15 +1897,10 @@
       "goals": 7
     },
     {
-      "player": "VIVAAN SOUVIK BOSE",
-      "team": "SSE BFC Soccer Schools, Mumbai",
+      "player": "Karunavataram  Dhyani",
+      "team": "Conscient Football",
       "goals": 6
-    },
-    {
-      "player": "Shourya Srivastava",
-      "team": "Bangalore City FC",
-      "goals": 5
     }
   ],
-  "updatedAt": "2026-12-22T07:29:24.926Z"
+  "updatedAt": "2026-12-23T07:06:40.867Z"
 }

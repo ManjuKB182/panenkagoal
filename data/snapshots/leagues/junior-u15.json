@@ -153,27 +153,27 @@
               "pos": 3,
               "team": "Northern United Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_fc_1677561965.jpg",
-              "played": 2,
+              "played": 3,
               "won": 0,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 2,
-              "gf": 1,
-              "ga": 11,
+              "gf": 2,
+              "ga": 12,
               "gd": -10,
-              "points": 0
+              "points": 1
             },
             {
               "pos": 4,
               "team": "Juba Sangha FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_IMG0350_1660244694.jpg",
-              "played": 2,
+              "played": 3,
               "won": 0,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 2,
-              "gf": 0,
-              "ga": 18,
+              "gf": 1,
+              "ga": 19,
               "gd": -18,
-              "points": 0
+              "points": 1
             }
           ]
         },
@@ -340,28 +340,28 @@
           "rows": [
             {
               "pos": 1,
-              "team": "PUNE-UKM Kothrud FC",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_2420095074290820877632649863656194077511089n_1670578129.jpg",
-              "played": 1,
-              "won": 1,
+              "team": "Sports Mania",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_PHOTO20241026161637_1734967428.jpg",
+              "played": 2,
+              "won": 2,
               "drawn": 0,
               "lost": 0,
-              "gf": 10,
-              "ga": 0,
-              "gd": 10,
-              "points": 3
+              "gf": 8,
+              "ga": 2,
+              "gd": 6,
+              "points": 6
             },
             {
               "pos": 2,
-              "team": "Sports Mania",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_PHOTO20241026161637_1734967428.jpg",
-              "played": 1,
+              "team": "PUNE-UKM Kothrud FC",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_2420095074290820877632649863656194077511089n_1670578129.jpg",
+              "played": 2,
               "won": 1,
               "drawn": 0,
-              "lost": 0,
-              "gf": 5,
-              "ga": 1,
-              "gd": 4,
+              "lost": 1,
+              "gf": 11,
+              "ga": 3,
+              "gd": 8,
               "points": 3
             },
             {
@@ -612,14 +612,14 @@
               "pos": 1,
               "team": "PFC Kerala",
               "logo": "https://aiff.b-cdn.net/uploads/sm_PFCKeralaPngLogo_1747911403.png",
-              "played": 1,
-              "won": 1,
+              "played": 2,
+              "won": 2,
               "drawn": 0,
               "lost": 0,
-              "gf": 2,
+              "gf": 5,
               "ga": 1,
-              "gd": 1,
-              "points": 3
+              "gd": 4,
+              "points": 6
             },
             {
               "pos": 2,
@@ -638,13 +638,13 @@
               "pos": 3,
               "team": "Gokulam Kerala FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11821-logo_small-1795593246.png",
-              "played": 0,
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 3,
+              "gd": -3,
               "points": 0
             },
             {
@@ -796,32 +796,32 @@
               "pos": 2,
               "team": "Aazura Football Academy",
               "logo": "https://aiff.b-cdn.net/uploads/afalogo_1572080046.jpg",
+              "played": 2,
+              "won": 1,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 3,
+              "ga": 9,
+              "gd": -6,
+              "points": 3
+            },
+            {
+              "pos": 3,
+              "team": "SETHU, MADURAI",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_WhatsAppImage20250812at105652AM_1754986256.jpeg",
               "played": 1,
               "won": 0,
               "drawn": 0,
               "lost": 1,
               "gf": 1,
-              "ga": 8,
-              "gd": -7,
-              "points": 0
-            },
-            {
-              "pos": 3,
-              "team": "FC Marina Academy, Chennai",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_Untitleddesign1_1680783114.png",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 2,
+              "gd": -1,
               "points": 0
             },
             {
               "pos": 4,
-              "team": "SETHU, MADURAI",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_WhatsAppImage20250812at105652AM_1754986256.jpeg",
+              "team": "FC Marina Academy, Chennai",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Untitleddesign1_1680783114.png",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -1875,32 +1875,40 @@
       "kickoff": "2026-12-22T09:30:00.000Z",
       "home": "SETHU, MADURAI",
       "away": "Aazura Football Academy",
-      "status": "scheduled",
-      "venue": "Sethu Fc, Porur"
+      "status": "ft",
+      "venue": "Sethu Fc, Porur",
+      "homeScore": 1,
+      "awayScore": 2
     },
     {
       "id": "aiff-78997",
       "kickoff": "2026-12-22T10:00:00.000Z",
       "home": "Gokulam Kerala FC",
       "away": "PFC Kerala",
-      "status": "scheduled",
-      "venue": "Kottappadi Football Stadium, malappuram"
+      "status": "ft",
+      "venue": "Kottappadi Football Stadium, malappuram",
+      "homeScore": 0,
+      "awayScore": 3
     },
     {
       "id": "aiff-79271",
       "kickoff": "2026-12-22T10:30:00.000Z",
       "home": "PUNE-UKM Kothrud FC",
       "away": "Sports Mania",
-      "status": "scheduled",
-      "venue": "Hotfut Bavdhan"
+      "status": "ft",
+      "venue": "Hotfut Bavdhan",
+      "homeScore": 1,
+      "awayScore": 3
     },
     {
       "id": "aiff-80011",
       "kickoff": "2026-12-22T09:30:00.000Z",
       "home": "Juba Sangha FC",
       "away": "Northern United Football Club",
-      "status": "scheduled",
-      "venue": "Juba Sangha FC home ground Noida, sec 163"
+      "status": "ft",
+      "venue": "Juba Sangha FC home ground Noida, sec 163",
+      "homeScore": 1,
+      "awayScore": 1
     },
     {
       "id": "aiff-78995",
@@ -1989,6 +1997,38 @@
       "away": "Don Bosco Vaduthala",
       "status": "scheduled",
       "venue": "Kottappadi Football Stadium, malappuram"
+    },
+    {
+      "id": "aiff-79013",
+      "kickoff": "2026-12-24T03:30:00.000Z",
+      "home": "FC Marina Academy, Chennai",
+      "away": "SETHU, MADURAI",
+      "status": "scheduled",
+      "venue": "FC Marina, Vanagram, Chennai"
+    },
+    {
+      "id": "aiff-79120",
+      "kickoff": "2026-12-24T09:30:00.000Z",
+      "home": "Vels Football Club",
+      "away": "Murugappa Youth Football Academy",
+      "status": "scheduled",
+      "venue": "Col. Dr. Jeppiaar Football Stadium"
+    },
+    {
+      "id": "aiff-79278",
+      "kickoff": "2026-12-24T09:30:00.000Z",
+      "home": "Yazhi Football Club",
+      "away": "Sirukalathur Galatipet Football Club",
+      "status": "scheduled",
+      "venue": "YFC Arena"
+    },
+    {
+      "id": "aiff-79617",
+      "kickoff": "2026-12-24T10:30:00.000Z",
+      "home": "ODM FOOTBALL SCHOOLS",
+      "away": "Adamas United Sports Academy",
+      "status": "scheduled",
+      "venue": "Unit 1, Bhubaneswar Football Academy"
     }
   ],
   "scorers": [
@@ -2018,5 +2058,5 @@
       "goals": 6
     }
   ],
-  "updatedAt": "2026-12-22T07:29:24.505Z"
+  "updatedAt": "2026-12-23T07:06:39.430Z"
 }
