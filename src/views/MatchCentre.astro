@@ -205,6 +205,43 @@ const href = (p: string) => localePath(locale, p);
       h('div', 'mc-two', subsOf(l.home), subsOf(l.away)));
   }
 
+  // ---- stadium, highlights, league results (below the tabs) ----
+  function extraBlocks(d: MatchDetail): HTMLElement[] {
+    const out: HTMLElement[] = [];
+    const v = d.venueInfo;
+    if (v) {
+      const facts = [
+        v.capacity !== undefined ? [t(locale, 'mc.capacity'), digits(locale, v.capacity.toLocaleString('en-IN'))] : null,
+        v.surface ? [t(locale, 'mc.surface'), v.surface] : null,
+      ].filter(Boolean) as string[][];
+      out.push(h('section', 'mc-block', h('h3', null, `${t(locale, 'mc.stadium')}: ${v.name}`),
+        h('div', 'mc-facts', ...facts.map(([k, val]) => h('div', 'mc-fact', span('mc-fk', k), span('mc-fv', val))))));
+    }
+    if (d.highlights?.length) {
+      out.push(h('section', 'mc-block', h('h3', null, t(locale, 'mc.highlights')),
+        h('div', 'mc-vids', ...d.highlights.map((x) => {
+          const a = h('a', 'mc-vid', h('img', null), h('span', null, x.title));
+          const img = a.querySelector('img') as HTMLImageElement;
+          img.src = `https://i.ytimg.com/vi/${x.id}/hqdefault.jpg`; img.alt = ''; img.loading = 'lazy';
+          (a as HTMLAnchorElement).href = `https://www.youtube.com/watch?v=${x.id}`;
+          (a as HTMLAnchorElement).target = '_blank'; (a as HTMLAnchorElement).rel = 'noopener';
+          a.setAttribute('aria-label', `${t(locale, 'mc.watch')}: ${x.title}`);
+          return a;
+        }))));
+    }
+    if (d.results?.length) {
+      out.push(h('section', 'mc-block', h('h3', null, t(locale, 'mc.results')),
+        h('div', 'mc-res', ...d.results.map((r) => {
+          const a = h('a', 'mc-row', h('span', 'mc-rd', fmtDate(r.kickoff)),
+            h('span', 'mc-rt', teamName(locale, r.home), h('b', null, r.homeScore === undefined ? '–' : digits(locale, r.homeScore))),
+            h('span', 'mc-rt', teamName(locale, r.away), h('b', null, r.awayScore === undefined ? '–' : digits(locale, r.awayScore))));
+          (a as HTMLAnchorElement).href = `/match?id=${r.id}`;
+          return a;
+        }))));
+    }
+    return out;
+  }
+
   // ---- squads (before the lineups are out) ----
   function squadTeam(name: string, ps: Player[], side: MatchDetail['home']) {
     const card = h('div', 'mc-sq', h('div', 'mc-sq-head', crest(side), h('b', null, name), span('mc-sq-count', digits(locale, String(ps.length)))));
@@ -281,7 +318,7 @@ const href = (p: string) => localePath(locale, p);
       }
       const panel = h('div', 'mc-panel', tab === 'timeline' ? timeline(d) : tab === 'lineups' ? lineups(d) : tab === 'squads' ? squads(d) : stats(d));
       panel.setAttribute('role', 'tabpanel');
-      root.append(bar, panel);
+      root.append(bar, panel, ...extraBlocks(d));
       // Lineups are often missing before kick-off: say so rather than hiding it silently.
       if (!d.lineups && !d.squads && d.status !== 'ft') root.append(h('p', 'mc-hint', t(locale, 'mc.lineupsHint')));
       else if (!d.lineups && !d.squads) root.append(h('p', 'mc-hint', t(locale, 'mc.lineupsNA')));
@@ -356,6 +393,20 @@ const href = (p: string) => localePath(locale, p);
   .mc-crest { width: 44px; height: 44px; border-radius: 50%; margin: 0 auto 6px; display: grid; place-items: center; font: 700 13px var(--display); background: #fff; color: #111; overflow: hidden; }
   .mc-crest img { width: 100%; height: 100%; object-fit: contain; padding: 3px; }
   .mc-meta { margin: -4px 0 0; text-align: center; color: var(--text-3); font-size: 13.5px; }
+  .mc-block { display: grid; gap: 10px; }
+  .mc-block h3 { margin: 0; font: 700 16px var(--display); }
+  .mc-facts { display: flex; gap: 10px; flex-wrap: wrap; }
+  .mc-fact { background: var(--surface-2); border-radius: 8px; padding: 8px 12px; display: grid; gap: 2px; }
+  .mc-fk { font-size: 11px; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.06em; }
+  .mc-fv { font-weight: 700; }
+  .mc-vids { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+  .mc-vid { display: grid; gap: 6px; color: inherit; text-decoration: none; font-size: 14px; }
+  .mc-vid img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; background: var(--surface-2); }
+  .mc-res { display: grid; gap: 6px; }
+  .mc-row { display: grid; grid-template-columns: 90px 1fr 1fr; gap: 10px; padding: 10px 12px; background: var(--surface-2); border-radius: 8px; color: inherit; text-decoration: none; font-size: 14px; align-items: center; }
+  .mc-rd { color: var(--text-3); font-size: 12.5px; }
+  .mc-rt { display: flex; justify-content: space-between; gap: 8px; }
+  .mc-rt b { font-weight: 700; }
   .mc-tabs { display: flex; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
   .mc-tab { flex: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; background: none; padding: 10px 16px; font: 600 15px var(--body); color: var(--text-2); cursor: pointer; }
   .mc-tab[aria-selected='true'] { color: var(--text); border-bottom-color: var(--brand); }

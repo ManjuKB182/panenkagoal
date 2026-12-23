@@ -7,6 +7,8 @@
 //
 // Anything a source does not publish stays undefined; the page then hides that tab. Nothing is estimated.
 import { FEED } from './live';
+import venues from '../../data/venues.json';
+import highlightsData from '../../data/highlights.json';
 import type { Lineup, MatchDetail, MatchEvent, MatchStatus, Player, Side, TeamStat } from './types';
 
 const UA = 'PanenkaGoalBot/0.1 (+https://panenkagoal.com/about)';
@@ -215,11 +217,25 @@ export function parseIslGame(game: any, listing?: any, ages: Map<string, number>
 }
 
 async function islMatch(gameId: string): Promise<MatchDetail> {
-  const [game, listing] = await Promise.all([
-    getJson(ISL_GAME(gameId)),
-    getJson(FEED).then((j) => arr<any>(j?.matches).find((m) => String(m.game_id) === gameId)).catch(() => undefined),
-  ]);
-  return parseIslGame(game, listing, await islAges(game));
+  const [game, feed] = await Promise.all([getJson(ISL_GAME(gameId)), getJson(FEED).catch(() => undefined)]);
+  const all = arr<any>(feed?.matches);
+  const listing = all.find((m) => String(m.game_id) === gameId);
+  const d = parseIslGame(game, listing, await islAges(game));
+  // Stadium facts: match the venue name against data/venues.json (keys are a prefix of the feed's venue name).
+  const vKey = Object.keys(venues).find((k) => (d.venue ?? '').includes(k));
+  if (vKey) { const v = (venues as Record<string, { capacity?: number; surface?: string }>)[vKey]; d.venueInfo = { name: vKey, capacity: v.capacity, surface: v.surface }; }
+  d.highlights = (highlightsData as Record<string, { id: string; title: string }[]>)[d.id] ?? [];
+  // Other finished ISL matches, newest first.
+  const score = (p: any) => (p?.value === undefined || p.value === '' ? undefined : num(p.value));
+  d.results = all
+    .filter((m) => m.event_state === 'R' && String(m.game_id) !== gameId)
+    .sort((a, b) => String(b.start_date).localeCompare(String(a.start_date)))
+    .slice(0, 6)
+    .map((m) => {
+      const [h, a] = m.participants ?? [];
+      return { id: `isl-${m.game_id}`, home: String(h?.name ?? ''), away: String(a?.name ?? ''), homeScore: score(h), awayScore: score(a), kickoff: String(m.start_date ?? '') };
+    });
+  return d;
 }
 
 // ---------- AIFF (state leagues, youth leagues, women's leagues, I-League 2, IFL) ----------

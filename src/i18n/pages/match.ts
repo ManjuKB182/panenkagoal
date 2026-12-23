@@ -1,6 +1,12 @@
 // Strings for the match centre (src/views/MatchCentre.astro, including its client script).
 // Keys must exist in both en and kn (tests/i18n.test.ts).
 const en = {
+  'mc.stadium': 'Stadium',
+  'mc.capacity': 'Capacity',
+  'mc.surface': 'Surface',
+  'mc.highlights': 'Highlights',
+  'mc.watch': 'Watch on YouTube',
+  'mc.results': 'League results',
   'mc.pageTitle': 'Match centre',
   'mc.description': 'Timeline, lineups and stats for Indian football matches.',
   'mc.back': '← Fixtures & results',
@@ -40,6 +46,12 @@ const en = {
 };
 
 const kn = {
+  'mc.stadium': 'Stadium',
+  'mc.capacity': 'Capacity',
+  'mc.surface': 'Surface',
+  'mc.highlights': 'Highlights',
+  'mc.watch': 'Watch on YouTube',
+  'mc.results': 'League results',
   'mc.pageTitle': 'ಪಂದ್ಯ ಕೇಂದ್ರ',
   'mc.description': 'ಭಾರತೀಯ ಫುಟ್‌ಬಾಲ್ ಪಂದ್ಯಗಳ ಟೈಮ್‌ಲೈನ್, ತಂಡಗಳು ಮತ್ತು ಅಂಕಿಅಂಶಗಳು.',
   'mc.back': '← ಪಂದ್ಯಗಳು ಮತ್ತು ಫಲಿತಾಂಶಗಳು',
