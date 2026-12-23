@@ -103,6 +103,8 @@ export interface Player {
   yellow?: boolean;
   red?: boolean;
   goals?: number;
+  /** Age in whole years today, from the ISL player profile. Undefined when not published. */
+  age?: number;
 }
 
 export interface Lineup {

@@ -11,6 +11,7 @@ import type { Lineup, MatchDetail, MatchEvent, MatchStatus, Player, Side, TeamSt
 
 const UA = 'PanenkaGoalBot/0.1 (+https://panenkagoal.com/about)';
 const ISL_GAME = (id: string) => `https://www.indiansuperleague.com/football/live/india_sl/json/${id}.json`;
+const ISL_PLAYER = (id: string | number) => `https://www.indiansuperleague.com/football/static/india_sl/json/${id}_player.json`;
 const AIFF_MATCH = (id: string) => `https://www.the-aiff.com/api/fixtures/cms/${id}`;
 
 export const MATCH_ID = /^(isl|aiff|ifl)-(\d{1,9})$/;
@@ -53,7 +54,57 @@ function sortSquad(ps: Player[]): Player[] {
 
 const islPos = (p: any): Player['position'] => (p.is_goalkeeper ? 'GK' : ({ DEF: 'DEF', MF: 'MID', MID: 'MID', FWD: 'FWD' } as const)[p.position_short as string]);
 
-export function parseIslGame(game: any, listing?: any): MatchDetail {
+/** Whole years between a "DD-MM-YYYY hh:mm:ss" date of birth and today. */
+function ageFromDob(dob: unknown): number | undefined {
+  const m = /^(\d{2})-(\d{2})-(\d{4})/.exec(String(dob ?? ''));
+  if (!m) return undefined;
+  const born = Date.UTC(+m[3], +m[2] - 1, +m[1]);
+  if (Number.isNaN(born)) return undefined;
+  const now = new Date();
+  let years = now.getUTCFullYear() - +m[3];
+  if (now.getTime() < Date.UTC(now.getUTCFullYear(), +m[2] - 1, +m[1])) years--;
+  return years >= 0 ? years : undefined;
+}
+
+// A player's date of birth never changes, so it is kept: in memory for this worker instance, and in the
+// Cloudflare edge cache for a week so other instances and later match loads reuse it. Age is worked out from
+// the stored date at read time, so the cached value stays right on birthdays.
+const dobMemo = new Map<string, string>();
+const DOB_TTL = 7 * 24 * 3600;
+
+async function islDob(id: string): Promise<string | undefined> {
+  if (dobMemo.has(id)) return dobMemo.get(id);
+  const edge: Cache | undefined = (globalThis as any).caches?.default;
+  const key = new Request(ISL_PLAYER(id));
+  try {
+    const hit = await edge?.match(key);
+    if (hit) {
+      const dob = String((await hit.json() as any).dob ?? '');
+      if (dob) { dobMemo.set(id, dob); return dob; }
+    }
+  } catch { /* edge cache unavailable: fall through to the feed */ }
+  try {
+    const dob = String((await getJson(ISL_PLAYER(id)))?.date_of_birth ?? '');
+    if (!dob) return undefined;
+    dobMemo.set(id, dob);
+    await edge?.put(key, new Response(JSON.stringify({ dob }), { headers: { 'cache-control': `public, max-age=${DOB_TTL}` } })).catch(() => undefined);
+    return dob;
+  } catch { return undefined; } // profile not published: no age shown
+}
+
+/** Ages for every player in an ISL game. Only players with a published profile get one. */
+async function islAges(game: any): Promise<Map<string, number>> {
+  const ids = new Set<string>();
+  for (const t of arr<any>(game?.teams)) for (const p of arr<any>(t.players)) ids.add(String(p.id));
+  const ages = new Map<string, number>();
+  await Promise.all([...ids].map(async (id) => {
+    const age = ageFromDob(await islDob(id));
+    if (age !== undefined) ages.set(id, age);
+  }));
+  return ages;
+}
+
+export function parseIslGame(game: any, listing?: any, ages: Map<string, number> = new Map()): MatchDetail {
   const md = game?.match_detail ?? {};
   const [t1, t2] = arr<any>(game?.teams);
   if (!t1 || !t2) throw new NotFound('no teams');
@@ -100,6 +151,7 @@ export function parseIslGame(game: any, listing?: any): MatchDetail {
       return {
         name: cleanName(p.display_name ?? p.short_name ?? p.name), number: num(p.jersey_no) || undefined, position: islPos(p),
         captain: p.is_captain || undefined, off: m?.off, on: m?.on, yellow: m?.yellow, red: m?.red, goals: m?.goals || undefined,
+        age: ages.get(String(p.id)),
       };
     };
     const coach = arr<any>(team.support_staff).find((s) => /head coach/i.test(s.support_staff_type))?.name;
@@ -112,7 +164,7 @@ export function parseIslGame(game: any, listing?: any): MatchDetail {
   };
   const lh = lineup(home), la = lineup(away);
   const squadOf = (team: any): Player[] => sortSquad(arr<any>(team.players).map((p) => ({
-    name: cleanName(p.display_name ?? p.short_name ?? p.name), number: num(p.jersey_no) || undefined, position: islPos(p), captain: p.is_captain || undefined,
+    name: cleanName(p.display_name ?? p.short_name ?? p.name), number: num(p.jersey_no) || undefined, position: islPos(p), captain: p.is_captain || undefined, age: ages.get(String(p.id)),
   })).filter((p) => p.name));
   const sqH = squadOf(home), sqA = squadOf(away);
 
@@ -167,7 +219,7 @@ async function islMatch(gameId: string): Promise<MatchDetail> {
     getJson(ISL_GAME(gameId)),
     getJson(FEED).then((j) => arr<any>(j?.matches).find((m) => String(m.game_id) === gameId)).catch(() => undefined),
   ]);
-  return parseIslGame(game, listing);
+  return parseIslGame(game, listing, await islAges(game));
 }
 
 // ---------- AIFF (state leagues, youth leagues, women's leagues, I-League 2, IFL) ----------

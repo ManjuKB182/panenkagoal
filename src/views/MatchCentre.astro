@@ -111,6 +111,8 @@ const href = (p: string) => localePath(locale, p);
   }
 
   // ---- lineups ----
+  // Age in brackets after the name, only when the source publishes it.
+  const ageTag = (p: Player) => (p.age === undefined ? null : span('mc-age', `(${digits(locale, String(p.age))})`));
   function chip(p: Player) {
     const badge = h('i', 'mc-pn', digits(locale, String(p.number ?? '')));
     if (p.captain) badge.append(h('em', null, 'C'));
@@ -119,7 +121,7 @@ const href = (p: string) => localePath(locale, p);
     if (p.yellow) marks.append(h('i', 'mc-card y'));
     if (p.red) marks.append(h('i', 'mc-card r'));
     if (p.off) marks.append(span('mc-off', `↓${digits(locale, p.off)}`));
-    return h('div', 'mc-pl', badge, h('span', 'mc-nm', personName(locale, p.name)), marks);
+    return h('div', 'mc-pl', badge, h('span', 'mc-nm', personName(locale, p.name), ageTag(p)), marks);
   }
   // Goalkeeper chip sits in front of a small goal frame, like the goal behind the keeper on a real pitch.
   function gkChip(p: Player) {
@@ -164,7 +166,7 @@ const href = (p: string) => localePath(locale, p);
   }
   function team(name: string, l: Lineup) {
     const bench = l.bench.length
-      ? h('div', 'mc-subs', h('b', null, t(locale, 'mc.substitutes')), ...l.bench.map((p) => h('div', null, span('mc-no', digits(locale, String(p.number ?? ''))), personName(locale, p.name), p.on ? span('mc-on', `↑${digits(locale, p.on)}`) : null, p.yellow ? h('i', 'mc-card y') : null, p.red ? h('i', 'mc-card r') : null)))
+      ? h('div', 'mc-subs', h('b', null, t(locale, 'mc.substitutes')), ...l.bench.map((p) => h('div', null, span('mc-no', digits(locale, String(p.number ?? ''))), personName(locale, p.name), ageTag(p), p.on ? span('mc-on', `↑${digits(locale, p.on)}`) : null, p.yellow ? h('i', 'mc-card y') : null, p.red ? h('i', 'mc-card r') : null)))
       : null;
     return h('div', 'mc-lteam',
       h('div', 'mc-lhead', h('b', null, name), l.formation ? span('mc-badge', l.formation) : null),
@@ -356,6 +358,7 @@ const href = (p: string) => localePath(locale, p);
   .mc-nm { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5); }
   .mc-marks { display: flex; gap: 4px; align-items: center; min-height: 14px; font-size: 11px; }
   .mc-off, .mc-on { font-size: 11px; font-weight: 700; }
+  .mc-age { margin-left: 4px; font-size: 11px; font-weight: 600; opacity: 0.75; }
   .mc-off { color: #ffb4b7; }
   .mc-on { color: var(--win); }
   .mc-subs, .mc-list { display: grid; gap: 6px; font-size: 14px; }
