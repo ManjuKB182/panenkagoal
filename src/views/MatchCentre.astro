@@ -12,7 +12,10 @@ const href = (p: string) => localePath(locale, p);
 <Base title={t(locale, 'mc.pageTitle')} description={t(locale, 'mc.description')}>
   <section class="wrap module mc" id="mc" aria-live="polite" data-locale={locale}>
     <a class="mc-back" href={href('/stats')}>{t(locale, 'mc.back')}</a>
-    <div id="mc-body"><p class="mc-empty">{t(locale, 'mc.loading')}</p></div>
+    <div class="mc-layout">
+      <div id="mc-body"><p class="mc-empty">{t(locale, 'mc.loading')}</p></div>
+      <aside id="mc-side"></aside>
+    </div>
     <noscript><p class="mc-empty">{t(locale, 'mc.needJs')}</p></noscript>
   </section>
 </Base>
@@ -67,11 +70,12 @@ const href = (p: string) => localePath(locale, p);
       h('div', 'mc-score', played ? `${digits(locale, d.home.score ?? 0)} – ${digits(locale, d.away.score ?? 0)}` : d.status === 'scheduled' && d.kickoff ? fmtTime(d.kickoff) : '–'),
       h('small', d.status === 'live' ? 'mc-live' : '', state));
     const meta = [d.competition, d.round, d.kickoff && d.status !== 'scheduled' ? fmtDate(d.kickoff) : '', d.venue].filter(Boolean).join(' · ');
-    return h('div', null,
-      h('div', 'mc-head',
+    // FotMob-style: dark card, competition and venue on top, crests above names, score in the middle.
+    return h('div', 'mc-head',
+      h('p', 'mc-meta', meta),
+      h('div', 'mc-head-row',
         h('div', 'mc-team', crest(d.home), h('div', 'mc-tm', teamName(locale, d.home.name))), mid,
-        h('div', 'mc-team', crest(d.away), h('div', 'mc-tm', teamName(locale, d.away.name)))),
-      h('p', 'mc-meta', meta));
+        h('div', 'mc-team', crest(d.away), h('div', 'mc-tm', teamName(locale, d.away.name)))));
   }
 
   // ---- timeline ----
@@ -111,69 +115,142 @@ const href = (p: string) => localePath(locale, p);
   }
 
   // ---- lineups ----
-  function chip(p: Player) {
-    const badge = h('i', 'mc-pn', digits(locale, String(p.number ?? '')));
-    if (p.captain) badge.append(h('em', null, 'C'));
-    const marks = h('span', 'mc-marks');
-    if (p.goals) marks.append(span('mc-ic', '⚽' + (p.goals > 1 ? `×${digits(locale, p.goals)}` : '')));
-    if (p.yellow) marks.append(h('i', 'mc-card y'));
-    if (p.red) marks.append(h('i', 'mc-card r'));
-    if (p.off) marks.append(span('mc-off', `↓${digits(locale, p.off)}`));
-    return h('div', 'mc-pl', badge, h('span', 'mc-nm', personName(locale, p.name)), marks);
-  }
-  // Goalkeeper chip sits in front of a small goal frame, like the goal behind the keeper on a real pitch.
-  function gkChip(p: Player) {
-    const c = chip(p);
-    c.classList.add('mc-pl-gk');
-    c.prepend(h('span', 'mc-goal', svgGoal()));
-    return c;
-  }
-  function svgGoal() {
+  // One horizontal pitch for both teams: home attacks right, away attacks left. Photos are not published
+  // for every player yet, so each player gets a silhouette.
+  const ageTag = (p: Player) => (p.age === undefined ? null : span('mc-age', `(${digits(locale, String(p.age))})`));
+  function silhouette() {
     const ns = 'http://www.w3.org/2000/svg';
     const svg = document.createElementNS(ns, 'svg');
-    svg.setAttribute('viewBox', '0 0 48 30');
+    svg.setAttribute('viewBox', '0 0 48 48');
     svg.setAttribute('aria-hidden', 'true');
-    const frame = document.createElementNS(ns, 'path');
-    frame.setAttribute('d', 'M3 28 V3 H45 V28');
-    frame.setAttribute('fill', 'none');
-    frame.setAttribute('stroke', '#fff');
-    frame.setAttribute('stroke-width', '3');
-    frame.setAttribute('stroke-linejoin', 'miter');
-    const net = document.createElementNS(ns, 'path');
-    net.setAttribute('d', 'M8 3 L12 28 M16 3 L19 28 M24 3 V28 M32 3 L29 28 M40 3 L36 28 M3 9 H45 M3 16 H45 M3 22 H45');
-    net.setAttribute('fill', 'none');
-    net.setAttribute('stroke', 'rgba(255,255,255,0.45)');
-    net.setAttribute('stroke-width', '1');
-    svg.append(net, frame);
+    const head = document.createElementNS(ns, 'circle');
+    head.setAttribute('cx', '24'); head.setAttribute('cy', '17'); head.setAttribute('r', '8');
+    const body = document.createElementNS(ns, 'path');
+    body.setAttribute('d', 'M8 44 C8 32 14 27 24 27 C34 27 40 32 40 44 Z');
+    svg.append(head, body);
     return svg;
   }
-  function pitch(l: Lineup) {
+  function hplayer(p: Player) {
+    // Silhouette; age top-right, substitution time top-left (only when there is one), cards and goals
+    // bottom-left, captain bottom-right. Below: shirt number and name.
+    const avatar = h('span', 'mc-av', silhouette());
+    if (p.age !== undefined) avatar.append(span('mc-age-pill', digits(locale, String(p.age))));
+    if (p.off) avatar.append(span('mc-subt mc-off', `↓${digits(locale, p.off)}`));
+    else if (p.on) avatar.append(span('mc-subt mc-on', `↑${digits(locale, p.on)}`));
+    const ev = h('span', 'mc-pev');
+    if (p.goals) ev.append(span('mc-ic', '⚽' + (p.goals > 1 ? `×${digits(locale, p.goals)}` : '')));
+    if (p.yellow) ev.append(h('i', 'mc-card y'));
+    if (p.red) ev.append(h('i', 'mc-card r'));
+    if (ev.childNodes.length) avatar.append(ev);
+    if (p.captain) avatar.append(h('em', null, 'C'));
+    const name = h('span', 'mc-hn', span('mc-no', digits(locale, String(p.number ?? ''))), ' ', personName(locale, p.name));
+    return h('div', 'mc-hp', avatar, name);
+  }
+  // Lines of the side, goalkeeper first. Without a usable formation all starters go in one line.
+  function linesOf(l: Lineup): Player[][] {
     const parts = l.formation ? l.formation.split('-').map(Number) : [];
-    if (!parts.length || l.starters.length !== 11) {
-      return h('div', 'mc-list', ...l.starters.map((p) => h('div', null, span('mc-no', digits(locale, String(p.number ?? ''))), personName(locale, p.name), p.position ? span('mc-pos', p.position) : null)));
-    }
+    if (!parts.length || l.starters.length !== 11) return [l.starters];
     const rows: Player[][] = [[l.starters[0]]];
     let i = 1;
     for (const n of parts) { rows.push(l.starters.slice(i, i + n)); i += n; }
-    const el = h('div', 'mc-pitch');
-    el.style.gridTemplateRows = `repeat(${rows.length}, 1fr)`;
-    // Forwards at the top, goalkeeper at the bottom.
-    const gk = rows[0];
-    for (const r of rows.reverse()) el.append(h('div', 'mc-prow', ...r.map((p) => (gk.includes(p) ? gkChip(p) : chip(p)))));
+    return rows;
+  }
+  function half(lines: Player[][], side: 'home' | 'away') {
+    const el = h('div', `mc-half mc-half-${side}`);
+    for (const line of lines) el.append(h('div', 'mc-line', ...line.map(hplayer)));
     return el;
   }
-  function team(name: string, l: Lineup) {
-    const bench = l.bench.length
-      ? h('div', 'mc-subs', h('b', null, t(locale, 'mc.substitutes')), ...l.bench.map((p) => h('div', null, span('mc-no', digits(locale, String(p.number ?? ''))), personName(locale, p.name), p.on ? span('mc-on', `↑${digits(locale, p.on)}`) : null, p.yellow ? h('i', 'mc-card y') : null, p.red ? h('i', 'mc-card r') : null)))
-      : null;
+  // Pitch markings in metres (105 x 68), drawn faintly behind the players: touchlines, halfway line, centre circle,
+  // both penalty areas, goal areas, penalty arcs, goals and corners. Right side is the mirror of the left.
+  function pitchMarks() {
+    const el = h('div', 'mc-pmarks');
+    el.innerHTML = `<svg viewBox="0 0 105 68" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="#fff" stroke-opacity=".05" stroke-width="1.2" vector-effect="non-scaling-stroke">
+      <rect x="0" y="0" width="105" height="68"/>
+      <line x1="52.5" y1="0" x2="52.5" y2="68"/>
+      <circle cx="52.5" cy="34" r="9.15"/>
+      <circle cx="52.5" cy="34" r="0.4" fill="#fff"/>
+      <rect x="0" y="13.84" width="16.5" height="40.32"/>
+      <rect x="0" y="24.84" width="5.5" height="18.32"/>
+      <circle cx="11" cy="34" r="0.4" fill="#fff"/>
+      <path d="M16.5 26.69 A9.15 9.15 0 0 1 16.5 41.31"/>
+      <rect x="88.5" y="13.84" width="16.5" height="40.32"/>
+      <rect x="99.5" y="24.84" width="5.5" height="18.32"/>
+      <circle cx="94" cy="34" r="0.4" fill="#fff"/>
+      <path d="M88.5 26.69 A9.15 9.15 0 0 0 88.5 41.31"/>
+      <rect x="-1.5" y="30.34" width="1.5" height="7.32"/>
+      <rect x="105" y="30.34" width="1.5" height="7.32"/>
+      <path d="M0 1.5 A1.5 1.5 0 0 0 1.5 0 M103.5 0 A1.5 1.5 0 0 0 105 1.5 M0 66.5 A1.5 1.5 0 0 1 1.5 68 M103.5 68 A1.5 1.5 0 0 1 105 66.5"/>
+    </svg>`;
+    return el;
+  }
+  function fullPitch(d: MatchDetail) {
+    const l = d.lineups!;
+    const home = linesOf(l.home);
+    // Away lines run the other way: its goalkeeper sits on the right.
+    const away = linesOf(l.away).reverse();
+    return h('div', 'mc-hpitch', pitchMarks(), half(home, 'home'), half(away, 'away'));
+  }
+  function teamHead(name: string, l: Lineup) {
     return h('div', 'mc-lteam',
       h('div', 'mc-lhead', h('b', null, name), l.formation ? span('mc-badge', l.formation) : null),
-      l.coach ? h('p', 'mc-coach', t(locale, 'mc.coach', { name: personName(locale, l.coach) })) : null,
-      pitch(l), bench);
+      l.coach ? h('p', 'mc-coach', t(locale, 'mc.coach', { name: personName(locale, l.coach) })) : null);
+  }
+  function subsOf(l: Lineup) {
+    return l.bench.length
+      ? h('div', 'mc-subs', h('b', null, t(locale, 'mc.substitutes')), ...l.bench.map((p) => h('div', null, span('mc-no', digits(locale, String(p.number ?? ''))), personName(locale, p.name), ageTag(p), p.on ? span('mc-on', `↑${digits(locale, p.on)}`) : null, p.yellow ? h('i', 'mc-card y') : null, p.red ? h('i', 'mc-card r') : null)))
+      : h('div');
   }
   function lineups(d: MatchDetail) {
     const l = d.lineups!;
-    return h('div', 'mc-two', team(teamName(locale, d.home.name), l.home), team(teamName(locale, d.away.name), l.away));
+    return h('div', 'mc-lu',
+      h('div', 'mc-two', teamHead(teamName(locale, d.home.name), l.home), teamHead(teamName(locale, d.away.name), l.away)),
+      fullPitch(d),
+      h('div', 'mc-two', subsOf(l.home), subsOf(l.away)));
+  }
+
+  // ---- stadium, highlights, league results (below the tabs) ----
+  function extraBlocks(d: MatchDetail): HTMLElement[] {
+    const out: HTMLElement[] = [];
+    const v = d.venueInfo;
+    if (v) {
+      const facts = [
+        v.capacity !== undefined ? [t(locale, 'mc.capacity'), digits(locale, v.capacity.toLocaleString('en-IN'))] : null,
+        v.surface ? [t(locale, 'mc.surface'), v.surface] : null,
+      ].filter(Boolean) as string[][];
+      out.push(h('section', 'mc-side-card', h('h3', null, t(locale, 'mc.stadium')), h('p', 'mc-card-sub', v.name),
+        h('div', 'mc-facts', ...facts.map(([k, val]) => h('div', 'mc-fact', span('mc-fk', k), span('mc-fv', val))))));
+    }
+    if (d.highlights?.length) {
+      out.push(h('section', 'mc-side-card', h('h3', null, t(locale, 'mc.highlights')),
+        h('div', 'mc-vids', ...d.highlights.map((x) => {
+          const a = h('a', 'mc-vid', h('img', null), h('span', null, x.title));
+          const img = a.querySelector('img') as HTMLImageElement;
+          img.src = `https://i.ytimg.com/vi/${x.id}/hqdefault.jpg`; img.alt = ''; img.loading = 'lazy';
+          (a as HTMLAnchorElement).href = `https://www.youtube.com/watch?v=${x.id}`;
+          (a as HTMLAnchorElement).target = '_blank'; (a as HTMLAnchorElement).rel = 'noopener';
+          a.setAttribute('aria-label', `${t(locale, 'mc.watch')}: ${x.title}`);
+          return a;
+        }))));
+    }
+    if (d.results?.length) {
+      out.push(h('section', 'mc-side-card', h('h3', null, t(locale, 'mc.results')), h('p', 'mc-card-sub', d.competition),
+        h('div', 'mc-res', ...d.results.map((r) => {
+          const side = (name: string, logo: string | undefined, score: number | undefined, win: boolean) => {
+            const img = document.createElement('img');
+            img.alt = ''; img.width = 20; img.height = 20; img.loading = 'lazy';
+            if (logo) img.src = logo; else img.style.visibility = 'hidden';
+            img.onerror = () => { img.style.visibility = 'hidden'; };
+            return h('span', win ? 'mc-rt mc-win' : 'mc-rt', img, h('span', 'mc-rn', teamName(locale, name)), h('b', null, score === undefined ? '–' : digits(locale, score)));
+          };
+          const hw = (r.homeScore ?? 0) > (r.awayScore ?? 0), aw = (r.awayScore ?? 0) > (r.homeScore ?? 0);
+          const a = h('a', 'mc-row',
+            h('span', 'mc-rteams', side(r.home, r.homeLogo, r.homeScore, hw), side(r.away, r.awayLogo, r.awayScore, aw)),
+            h('span', 'mc-rft', t(locale, 'match.ft')));
+          (a as HTMLAnchorElement).href = `/match?id=${r.id}`;
+          return a;
+        }))));
+    }
+    return out;
   }
 
   // ---- squads (before the lineups are out) ----
@@ -230,6 +307,7 @@ const href = (p: string) => localePath(locale, p);
   }
 
   function render() {
+    const side = document.getElementById('mc-side')!;
     if (!detail) return;
     const d = detail;
     const tabs = available(d);
@@ -253,6 +331,7 @@ const href = (p: string) => localePath(locale, p);
       const panel = h('div', 'mc-panel', tab === 'timeline' ? timeline(d) : tab === 'lineups' ? lineups(d) : tab === 'squads' ? squads(d) : stats(d));
       panel.setAttribute('role', 'tabpanel');
       root.append(bar, panel);
+      side.replaceChildren(...extraBlocks(d));
       // Lineups are often missing before kick-off: say so rather than hiding it silently.
       if (!d.lineups && !d.squads && d.status !== 'ft') root.append(h('p', 'mc-hint', t(locale, 'mc.lineupsHint')));
       else if (!d.lineups && !d.squads) root.append(h('p', 'mc-hint', t(locale, 'mc.lineupsNA')));
@@ -307,7 +386,7 @@ const href = (p: string) => localePath(locale, p);
 </script>
 
 <style is:global>
-  .mc { --pitch: #4f7a5a; --pitch-line: #7ea287; display: grid; gap: 14px; padding-block: 24px 40px; max-width: 1100px; }
+  .mc { --pitch: #4f7a5a; --pitch-line: #7ea287; display: grid; gap: 14px; padding-block: 24px 40px; max-width: min(1380px, 100%); }
   :root[data-theme='dark'] .mc { --pitch: #3d5f46; --pitch-line: #5e8368; }
   @media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .mc { --pitch: #3d5f46; --pitch-line: #5e8368; } }
   .mc-back { font-size: 14px; font-weight: 600; text-decoration: none; color: var(--text-2); justify-self: start; }
@@ -316,7 +395,10 @@ const href = (p: string) => localePath(locale, p);
   .mc-empty, .mc-hint { color: var(--text-3); font-size: 14.5px; margin: 0; }
   .mc-empty { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 22px 18px; text-align: center; }
   .mc-hint { text-align: center; }
-  .mc-head { background: var(--ink); color: #fff; border-radius: var(--r); padding: 18px 12px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; text-align: center; }
+  .mc-head { background: #15171b; color: #fff; border-radius: var(--r); padding: 14px 16px 18px; display: grid; gap: 14px; text-align: center; }
+  .mc-head-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; }
+  .mc-head .mc-meta { margin: 0; padding-bottom: 12px; border-bottom: 1px solid #2a2d32; color: #9aa0a8; font-size: 12.5px; }
+  .mc-head .mc-crest { width: 56px; height: 56px; margin: 0 auto 8px; }
   .mc-tm { font: 700 clamp(15px, 3.6vw, 22px)/1.15 var(--display); overflow-wrap: anywhere; }
   .mc-score { font: 700 clamp(30px, 8vw, 42px)/1 var(--display); letter-spacing: 0.04em; white-space: nowrap; }
   .mc-mid small { display: block; font-size: 11.5px; letter-spacing: 0.1em; font-weight: 700; opacity: 0.85; margin-top: 6px; text-transform: uppercase; }
@@ -324,6 +406,30 @@ const href = (p: string) => localePath(locale, p);
   .mc-crest { width: 44px; height: 44px; border-radius: 50%; margin: 0 auto 6px; display: grid; place-items: center; font: 700 13px var(--display); background: #fff; color: #111; overflow: hidden; }
   .mc-crest img { width: 100%; height: 100%; object-fit: contain; padding: 3px; }
   .mc-meta { margin: -4px 0 0; text-align: center; color: var(--text-3); font-size: 13.5px; }
+  .mc-layout { display: grid; gap: 20px; align-items: start; }
+  #mc-side { display: grid; gap: 14px; min-width: 0; }
+  @media (min-width: 960px) { .mc-layout { grid-template-columns: minmax(0, 1fr) 340px; } }
+  .mc.mc-wide #mc-side { display: none; }
+  .mc-side-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; display: grid; gap: 10px; }
+  .mc-side-card h3 { margin: 0; font: 700 16px var(--display); }
+  .mc-card-sub { margin: -6px 0 0; color: var(--text-3); font-size: 13px; }
+  .mc-facts { display: grid; gap: 8px; }
+  .mc-fact { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; }
+  .mc-fk { color: var(--text-3); }
+  .mc-fv { font-weight: 700; }
+  .mc-vids { display: grid; gap: 10px; }
+  .mc-vid { display: grid; gap: 6px; color: inherit; text-decoration: none; font-size: 14px; }
+  .mc-vid img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; background: var(--surface-2); }
+  .mc-res { display: grid; gap: 0; }
+  .mc-row { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); color: inherit; text-decoration: none; font-size: 14px; }
+  .mc-rteams { display: grid; gap: 4px; min-width: 0; }
+  .mc-rt { display: flex; align-items: center; gap: 8px; }
+  .mc-rt img { flex: none; object-fit: contain; }
+  .mc-rn { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .mc-rt b { font-weight: 600; min-width: 14px; text-align: right; }
+  .mc-rt.mc-win .mc-rn, .mc-rt.mc-win b { font-weight: 800; }
+  .mc-rteams { flex: 1; padding-right: 12px; border-right: 1px solid var(--line); gap: 8px; }
+  .mc-rft { width: 56px; text-align: center; color: var(--text-3); font-size: 13px; flex: none; }
   .mc-tabs { display: flex; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
   .mc-tab { flex: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; background: none; padding: 10px 16px; font: 600 15px var(--body); color: var(--text-2); cursor: pointer; }
   .mc-tab[aria-selected='true'] { color: var(--text); border-bottom-color: var(--brand); }
@@ -340,26 +446,39 @@ const href = (p: string) => localePath(locale, p);
   .mc-card { display: inline-block; width: 10px; height: 14px; border-radius: 2px; flex: none; vertical-align: -2px; }
   .mc-card.y { background: #f5c400; } .mc-card.r { background: #d3202f; }
   .mc-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 20px; }
-  .mc-lteam { display: grid; gap: 10px; align-content: start; }
+  .mc-lteam { display: grid; gap: 6px; align-content: start; }
+  .mc-lu { display: grid; gap: 14px; }
+  /* Team headers and benches sit side by side, one per team, matching the two halves of the pitch. */
+  .mc-lu .mc-two { grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
   .mc-lhead { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 16px; }
   .mc-badge { background: var(--accent); color: var(--on-accent); font: 700 12px var(--body); padding: 4px 8px; border-radius: 4px; }
   .mc-coach { margin: -4px 0 0; font-size: 13px; color: var(--text-3); }
-  .mc-pitch { background: var(--pitch); border: 2px solid var(--pitch-line); border-radius: 10px; padding: 14px 6px; display: grid; min-height: 460px; position: relative; }
-  .mc-pitch::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; border-top: 2px solid var(--pitch-line); }
-  .mc-prow { display: flex; justify-content: space-around; align-items: center; position: relative; z-index: 1; gap: 2px; }
-  .mc-pl { display: grid; justify-items: center; gap: 2px; font-size: 11.5px; color: #fff; font-weight: 600; text-align: center; min-width: 0; flex: 1 1 0; max-width: 92px; }
-  .mc-pl-gk { position: relative; }
-  .mc-goal { position: absolute; left: 50%; top: -20px; width: 46px; height: 28px; transform: translateX(-50%); z-index: 0; pointer-events: none; opacity: 0.9; }
-  .mc-goal svg { width: 100%; height: 100%; display: block; }
-  .mc-pn { width: 38px; height: 38px; border-radius: 12px; background: #23262b; display: grid; place-items: center; font-style: normal; font-weight: 700; font-size: 14px; position: relative; color: #fff; }
-  .mc-pn em { position: absolute; top: -5px; right: -5px; font-style: normal; font-size: 9.5px; background: #fff; color: #111; border-radius: 50%; width: 16px; height: 16px; display: grid; place-items: center; }
-  .mc-nm { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5); }
-  .mc-marks { display: flex; gap: 4px; align-items: center; min-height: 14px; font-size: 11px; }
-  .mc-off, .mc-on { font-size: 11px; font-weight: 700; }
+  .mc-hpitch { position: relative; aspect-ratio: 105 / 74; min-height: 520px; background: var(--pitch); border: 2px solid var(--pitch-line); border-radius: 10px; overflow: hidden; }
+  .mc-pmarks { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+  .mc-pmarks svg { width: 100%; height: 100%; display: block; }
+  .mc-half { position: absolute; top: 0; bottom: 0; width: 50%; display: flex; padding: 3% 2%; box-sizing: border-box; z-index: 1; }
+  .mc-half-home { left: 0; }
+  .mc-half-away { right: 0; flex-direction: row; }
+  .mc-line { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: space-around; align-items: center; }
+  .mc-hp { display: grid; justify-items: center; gap: 4px; font-size: 11px; color: #fff; font-weight: 600; text-align: center; min-width: 0; width: 100%; max-width: 92px; }
+  .mc-av { position: relative; width: clamp(34px, 5.5vw, 44px); aspect-ratio: 1; border-radius: 50%; background: #e6e9ec; display: grid; place-items: center; }
+  .mc-av svg { width: 78%; height: 78%; fill: #8d96a0; }
+  .mc-av > span, .mc-av > em, .mc-av > i { align-self: start; justify-self: end; height: max-content; }
+  .mc-age-pill { position: absolute; top: -6px; right: -10px; background: #fff; color: #111; font-size: 10px; font-weight: 700; line-height: 1; padding: 3px 5px; border-radius: 999px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35); }
+  .mc-subt { position: absolute; top: -6px; left: -12px; align-self: start; justify-self: start; height: max-content; background: rgba(20, 22, 26, 0.85); font-size: 10px; font-weight: 700; line-height: 1; padding: 3px 5px; border-radius: 999px; white-space: nowrap; }
+  .mc-subt.mc-off { color: #ffb4b7; }
+  .mc-subt.mc-on { color: #8ff0a4; }
+  .mc-pev { position: absolute; bottom: -4px; left: -10px; display: flex; gap: 2px; align-items: center; font-size: 10px; }
+  .mc-pev > * { background: rgba(20, 22, 26, 0.85); border-radius: 6px; padding: 1px 3px; }
+  .mc-av em { position: absolute; bottom: -4px; right: -4px; font-style: normal; font-size: 9px; background: #fff; color: #111; border-radius: 50%; width: 15px; height: 15px; display: grid; place-items: center; }
+  .mc-hn { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); }
+  .mc-no { display: inline-block; background: #111318; color: #fff; font-weight: 700; border-radius: 4px; padding: 0 4px; line-height: 16px; margin-right: 2px; }
+  .mc-age { margin-left: 4px; font-size: 11px; font-weight: 600; opacity: 0.75; }
+  .mc-age-pill { position: absolute; bottom: -7px; right: -10px; background: #fff; color: #111; font-size: 10px; font-weight: 700; line-height: 1; padding: 3px 5px; border-radius: 999px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4); }
   .mc-off { color: #ffb4b7; }
   .mc-on { color: var(--win); }
-  .mc-subs, .mc-list { display: grid; gap: 6px; font-size: 14px; }
-  .mc-subs > div, .mc-list > div { display: flex; align-items: center; gap: 10px; padding: 8px 12px; background: var(--surface-2); border-radius: 8px; }
+  .mc-subs { display: grid; gap: 6px; font-size: 14px; }
+  .mc-subs > div { display: flex; align-items: center; gap: 10px; padding: 8px 12px; background: var(--surface-2); border-radius: 8px; }
   .mc-no { min-width: 22px; color: var(--text-3); font-weight: 700; }
   .mc-pos { margin-left: auto; font-size: 12px; color: var(--text-3); }
   .mc-subs .mc-on { margin-left: auto; }

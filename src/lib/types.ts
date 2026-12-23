@@ -103,6 +103,8 @@ export interface Player {
   yellow?: boolean;
   red?: boolean;
   goals?: number;
+  /** Age in whole years today, from the ISL player profile. Undefined when not published. */
+  age?: number;
 }
 
 export interface Lineup {
@@ -153,5 +155,11 @@ export interface MatchDetail {
   squads?: { home: Player[]; away: Player[] };
   stats?: TeamStat[];
   playerOfTheMatch?: string;
+  /** Stadium facts from data/venues.json. Only set when the venue is in that file. */
+  venueInfo?: { name: string; capacity?: number; surface?: string };
+  /** Curated highlight videos from data/highlights.json. */
+  highlights?: { id: string; title: string }[];
+  /** Other completed league matches, newest first. */
+  results?: { id: string; home: string; away: string; homeLogo?: string; awayLogo?: string; homeScore?: number; awayScore?: number; kickoff: string }[];
   updatedAt: string;
 }

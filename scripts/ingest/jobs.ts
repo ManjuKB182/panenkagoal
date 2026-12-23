@@ -5,7 +5,7 @@ import { SITE } from '../../src/config/site';
 import type { LeagueSnapshot, Match, NewsItem, Video } from '../../src/lib/types';
 import { get, getJson, postForm, postJson } from './http';
 import {
-  isIslHighlight, parseNewsSitemap, parseRss, toNewsItems, parseAiffArticles, parseAiffFixtures, parseAiffPointsTable, parseAiffScorers, parseIflFixtures, parseIflScorers,
+  isIslHighlight, matchHighlights, parseNewsSitemap, parseRss, toNewsItems, parseAiffArticles, parseAiffFixtures, parseAiffPointsTable, parseAiffScorers, parseIflFixtures, parseIflScorers,
   parseAiffMatchDetail, parseAiffTournamentSchedule, parseAiffTournamentStages, sumScorers, teamNamesFromTable,
   parseIslFixtures, parseIslScorers, parseIslStandings, parseKhelNowFeed, parseYouTubeFeed, seasonFromLabel, currentSeason, zeroStages, parseTransfermarktTable, latestSeasonMatches,
 } from './parsers';
@@ -61,6 +61,29 @@ export async function videosJob(): Promise<boolean> {
   const isl = newestFirst(mergeById(prev?.isl, islAll.filter((v) => isIslHighlight(v.title)))).slice(0, 60);
 
   return writeDataset('videos', { updatedAt: now(), panenka, isl });
+}
+
+/** Pair finished ISL fixtures with the channel's highlight videos. RSS covers new uploads; YT_API_KEY (optional) backfills older ones. */
+export async function highlightsJob(): Promise<boolean> {
+  const fixtures = (await readDataset<{ fixtures: any[] }>('leagues/isl'))?.fixtures ?? [];
+  const videos: { id: string; title: string; publishedAt: string }[] = [];
+  const rss = parseYouTubeFeed(await get(`https://www.youtube.com/feeds/videos.xml?channel_id=${SITE.islChannelId}`), 'isl');
+  videos.push(...rss);
+  videos.push(...((await readDataset<{ isl: Video[] }>('videos'))?.isl ?? []));
+  const key = process.env.YT_API_KEY;
+  if (key) {
+    const uploads = 'UU' + SITE.islChannelId.slice(2);
+    let page = '';
+    for (let i = 0; i < 12; i++) {
+      const r: any = await getJson(`https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=50&playlistId=${uploads}&key=${key}${page ? `&pageToken=${page}` : ''}`);
+      for (const it of r.items ?? []) videos.push({ id: it.snippet.resourceId.videoId, title: it.snippet.title, publishedAt: it.snippet.publishedAt });
+      page = r.nextPageToken;
+      if (!page) break;
+    }
+  }
+  const prev = (await readDataset<{ matches: Record<string, { id: string; title: string }[]> }>('highlights'))?.matches ?? {};
+  const matches = { ...prev, ...matchHighlights(fixtures, videos) };
+  return writeDataset('highlights', { updatedAt: now(), matches });
 }
 
 // ---------- news ----------

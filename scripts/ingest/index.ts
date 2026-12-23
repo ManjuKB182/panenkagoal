@@ -4,11 +4,12 @@
 //   npm run ingest -- --schedule "23 */2 * * *"   # jobs mapped to a GitHub Actions cron line
 //   npm run ingest -- --leagues isl,iwl           # only those leagues (the match-day gate passes the ones in play)
 import { appendFile } from 'node:fs/promises';
-import { aiffIflJob, islJob, leaguesJob, newsJob, stateLeagueJob, videosJob, youthJob } from './jobs';
+import { aiffIflJob, highlightsJob, islJob, leaguesJob, newsJob, stateLeagueJob, videosJob, youthJob } from './jobs';
 import { recordRun } from './store';
 
 const JOBS: Record<string, () => Promise<boolean>> = {
   videos: videosJob,
+  highlights: highlightsJob,
   news: newsJob,
   isl: islJob,
   'aiff-ifl': aiffIflJob,
@@ -19,7 +20,7 @@ const JOBS: Record<string, () => Promise<boolean>> = {
 // Must match the cron lines in .github/workflows/ingest.yml
 // League jobs no longer run on a blind timer: the match-day gate (scripts/ingest/gate.mjs) passes --leagues only while a match is in play.
 const SCHEDULES: Record<string, string[]> = {
-  '17 */2 * * *': ['videos', 'news'],
+  '17 */2 * * *': ['videos', 'highlights', 'news'],
   // 00:05 IST: refresh every fixture list (so the gate knows today's kickoffs) and rebuild so "Today" and the ticker move to the new day.
   '35 18 * * *': ['isl', 'aiff-ifl', 'karnataka'],
 };
