@@ -67,11 +67,12 @@ const href = (p: string) => localePath(locale, p);
       h('div', 'mc-score', played ? `${digits(locale, d.home.score ?? 0)} – ${digits(locale, d.away.score ?? 0)}` : d.status === 'scheduled' && d.kickoff ? fmtTime(d.kickoff) : '–'),
       h('small', d.status === 'live' ? 'mc-live' : '', state));
     const meta = [d.competition, d.round, d.kickoff && d.status !== 'scheduled' ? fmtDate(d.kickoff) : '', d.venue].filter(Boolean).join(' · ');
-    return h('div', null,
-      h('div', 'mc-head',
+    // FotMob-style: dark card, competition and venue on top, crests above names, score in the middle.
+    return h('div', 'mc-head',
+      h('p', 'mc-meta', meta),
+      h('div', 'mc-head-row',
         h('div', 'mc-team', crest(d.home), h('div', 'mc-tm', teamName(locale, d.home.name))), mid,
-        h('div', 'mc-team', crest(d.away), h('div', 'mc-tm', teamName(locale, d.away.name)))),
-      h('p', 'mc-meta', meta));
+        h('div', 'mc-team', crest(d.away), h('div', 'mc-tm', teamName(locale, d.away.name)))));
   }
 
   // ---- timeline ----
@@ -159,7 +160,7 @@ const href = (p: string) => localePath(locale, p);
   // both penalty areas, goal areas, penalty arcs, goals and corners. Right side is the mirror of the left.
   function pitchMarks() {
     const el = h('div', 'mc-pmarks');
-    el.innerHTML = `<svg viewBox="0 0 105 68" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="1.2" vector-effect="non-scaling-stroke">
+    el.innerHTML = `<svg viewBox="0 0 105 68" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="1.2" vector-effect="non-scaling-stroke">
       <rect x="0" y="0" width="105" height="68"/>
       <line x1="52.5" y1="0" x2="52.5" y2="68"/>
       <circle cx="52.5" cy="34" r="9.15"/>
@@ -343,7 +344,10 @@ const href = (p: string) => localePath(locale, p);
   .mc-empty, .mc-hint { color: var(--text-3); font-size: 14.5px; margin: 0; }
   .mc-empty { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 22px 18px; text-align: center; }
   .mc-hint { text-align: center; }
-  .mc-head { background: var(--ink); color: #fff; border-radius: var(--r); padding: 18px 12px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; text-align: center; }
+  .mc-head { background: #15171b; color: #fff; border-radius: var(--r); padding: 14px 16px 18px; display: grid; gap: 14px; text-align: center; }
+  .mc-head-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; }
+  .mc-head .mc-meta { margin: 0; padding-bottom: 12px; border-bottom: 1px solid #2a2d32; color: #9aa0a8; font-size: 12.5px; }
+  .mc-head .mc-crest { width: 56px; height: 56px; margin: 0 auto 8px; }
   .mc-tm { font: 700 clamp(15px, 3.6vw, 22px)/1.15 var(--display); overflow-wrap: anywhere; }
   .mc-score { font: 700 clamp(30px, 8vw, 42px)/1 var(--display); letter-spacing: 0.04em; white-space: nowrap; }
   .mc-mid small { display: block; font-size: 11.5px; letter-spacing: 0.1em; font-weight: 700; opacity: 0.85; margin-top: 6px; text-transform: uppercase; }
