@@ -386,7 +386,7 @@ const href = (p: string) => localePath(locale, p);
 </script>
 
 <style is:global>
-  .mc { --pitch: #4f7a5a; --pitch-line: #7ea287; display: grid; gap: 14px; padding-block: 24px 40px; max-width: 1100px; }
+  .mc { --pitch: #4f7a5a; --pitch-line: #7ea287; display: grid; gap: 14px; padding-block: 24px 40px; max-width: min(1380px, 100%); }
   :root[data-theme='dark'] .mc { --pitch: #3d5f46; --pitch-line: #5e8368; }
   @media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .mc { --pitch: #3d5f46; --pitch-line: #5e8368; } }
   .mc-back { font-size: 14px; font-weight: 600; text-decoration: none; color: var(--text-2); justify-self: start; }
@@ -408,7 +408,7 @@ const href = (p: string) => localePath(locale, p);
   .mc-meta { margin: -4px 0 0; text-align: center; color: var(--text-3); font-size: 13.5px; }
   .mc-layout { display: grid; gap: 20px; align-items: start; }
   #mc-side { display: grid; gap: 14px; min-width: 0; }
-  @media (min-width: 960px) { .mc-layout { grid-template-columns: minmax(0, 1fr) 320px; } }
+  @media (min-width: 960px) { .mc-layout { grid-template-columns: minmax(0, 1fr) 340px; } }
   .mc.mc-wide #mc-side { display: none; }
   .mc-side-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; display: grid; gap: 10px; }
   .mc-side-card h3 { margin: 0; font: 700 16px var(--display); }
@@ -448,10 +448,12 @@ const href = (p: string) => localePath(locale, p);
   .mc-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 20px; }
   .mc-lteam { display: grid; gap: 6px; align-content: start; }
   .mc-lu { display: grid; gap: 14px; }
+  /* Team headers and benches sit side by side, one per team, matching the two halves of the pitch. */
+  .mc-lu .mc-two { grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
   .mc-lhead { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 16px; }
   .mc-badge { background: var(--accent); color: var(--on-accent); font: 700 12px var(--body); padding: 4px 8px; border-radius: 4px; }
   .mc-coach { margin: -4px 0 0; font-size: 13px; color: var(--text-3); }
-  .mc-hpitch { position: relative; aspect-ratio: 105 / 68; background: var(--pitch); border: 2px solid var(--pitch-line); border-radius: 10px; overflow: hidden; }
+  .mc-hpitch { position: relative; aspect-ratio: 105 / 74; min-height: 520px; background: var(--pitch); border: 2px solid var(--pitch-line); border-radius: 10px; overflow: hidden; }
   .mc-pmarks { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
   .mc-pmarks svg { width: 100%; height: 100%; display: block; }
   .mc-half { position: absolute; top: 0; bottom: 0; width: 50%; display: flex; padding: 3% 2%; box-sizing: border-box; z-index: 1; }
