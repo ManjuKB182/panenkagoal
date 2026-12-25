@@ -9,6 +9,7 @@ import {
   parseAiffMatchDetail, parseAiffTournamentSchedule, parseAiffTournamentStages, sumScorers, teamNamesFromTable,
   parseIslFixtures, parseIslScorers, parseIslStandings, parseKhelNowFeed, parseYouTubeFeed, seasonFromLabel, currentSeason, zeroStages, parseTransfermarktTable, latestSeasonMatches,
 } from './parsers';
+import { FEED as FEED_URL } from '../../src/lib/live';
 import { readDataset, writeDataset } from './store';
 
 const now = () => new Date().toISOString();
@@ -84,6 +85,47 @@ export async function highlightsJob(): Promise<boolean> {
   const prev = (await readDataset<{ matches: Record<string, { id: string; title: string }[]> }>('highlights'))?.matches ?? {};
   const matches = { ...prev, ...matchHighlights(fixtures, videos) };
   return writeDataset('highlights', { updatedAt: now(), matches });
+}
+
+// ---------- ISL player dates of birth ----------
+
+const ISL_GAME_URL = (id: string) => `https://www.indiansuperleague.com/football/live/india_sl/json/${id}.json`;
+const ISL_PLAYER_URL = (id: string) => `https://www.indiansuperleague.com/football/static/india_sl/json/${id}_player.json`;
+
+/**
+ * Date of birth for every player in an ISL match, so the match page can show ages without calling the league
+ * site once per player at request time (that fan-out blew the Worker's subrequest limit and dropped ages).
+ * A finished match is recorded in `done` once all its players were looked up, so it is never fetched again.
+ * Players without a published profile are remembered in `missing` and retried a few times at most.
+ */
+export async function islDobsJob(): Promise<boolean> {
+  type Dobs = { dobs: Record<string, string>; missing: Record<string, number>; done: string[] };
+  const prev = (await readDataset<Dobs & { updatedAt: string }>('isl-dobs')) ?? { dobs: {}, missing: {}, done: [] };
+  const dobs = { ...prev.dobs };
+  const missing = { ...prev.missing };
+  const done = new Set(prev.done);
+  const feed: any = await getJson(FEED_URL);
+  const horizon = Date.now() + 36 * 3600_000;
+  const matches = (feed?.matches ?? []).filter((m: any) => !done.has(String(m.game_id)) && Date.parse(String(m.start_date)) <= horizon);
+  for (const m of matches) {
+    const gameId = String(m.game_id);
+    let game: any;
+    try { game = await getJson(ISL_GAME_URL(gameId)); } catch { continue; } // not published yet
+    const ids = new Set<string>();
+    for (const t of game?.teams ?? []) for (const p of t.players ?? []) ids.add(String(p.id));
+    let complete = ids.size > 0;
+    for (const id of ids) {
+      if (dobs[id] || (missing[id] ?? 0) >= 3) continue;
+      try {
+        const dob = String((await getJson(ISL_PLAYER_URL(id)))?.bio?.date_of_birth ?? '');
+        if (dob) { dobs[id] = dob; delete missing[id]; continue; }
+      } catch { /* fall through: count it as missing */ }
+      missing[id] = (missing[id] ?? 0) + 1;
+      complete = false;
+    }
+    if (complete && m.event_state === 'R') done.add(gameId);
+  }
+  return writeDataset('isl-dobs', { updatedAt: now(), dobs, missing, done: [...done].sort() });
 }
 
 // ---------- news ----------

@@ -11,7 +11,7 @@ on:
       job:
         description: Job to run
         type: choice
-        options: [all, videos, news, isl, aiff-ifl, youth, karnataka]
+        options: [all, videos, news, isl, isl-dobs, aiff-ifl, youth, karnataka]
         default: all
       leagues:
         description: Comma-separated league slugs to fetch live (set by the match-gate Worker)

@@ -10,6 +10,7 @@ import { FEED } from './live';
 import venues from '../../data/venues.json';
 import highlightsData from '../../data/highlights.json';
 import highlightsAuto from '../../data/snapshots/highlights.json';
+import islDobsData from '../../data/snapshots/isl-dobs.json';
 import { leagueResults } from './league-snapshots';
 import type { Lineup, MatchDetail, MatchEvent, MatchStatus, Player, Side, TeamStat } from './types';
 
@@ -70,41 +71,38 @@ function ageFromDob(dob: unknown): number | undefined {
   return years >= 0 ? years : undefined;
 }
 
-// A player's date of birth never changes, so it is kept: in memory for this worker instance, and in the
-// Cloudflare edge cache for a week so other instances and later match loads reuse it. Age is worked out from
-// the stored date at read time, so the cached value stays right on birthdays.
+// Dates of birth are collected by the ingest job (data/snapshots/isl-dobs.json), so a match request makes no
+// per-player calls. Age is worked out from the stored date at read time, so it stays right on birthdays.
+// A few players of a brand-new match may not be stored yet: those are fetched live, capped so a request
+// stays far below the Worker's subrequest limit, and the rest show no age until the next ingest run.
+const LIVE_DOB_CAP = 12;
 const dobMemo = new Map<string, string>();
-const DOB_TTL = 7 * 24 * 3600;
+const storedDobs = (islDobsData as { dobs: Record<string, string> }).dobs;
 
-async function islDob(id: string): Promise<string | undefined> {
-  if (dobMemo.has(id)) return dobMemo.get(id);
-  const edge: Cache | undefined = (globalThis as any).caches?.default;
-  const key = new Request(ISL_PLAYER(id));
-  try {
-    const hit = await edge?.match(key);
-    if (hit) {
-      const dob = String((await hit.json() as any).dob ?? '');
-      if (dob) { dobMemo.set(id, dob); return dob; }
-    }
-  } catch { /* edge cache unavailable: fall through to the feed */ }
+async function liveDob(id: string): Promise<string | undefined> {
   try {
     const dob = String((await getJson(ISL_PLAYER(id)))?.bio?.date_of_birth ?? '');
-    if (!dob) return undefined;
-    dobMemo.set(id, dob);
-    await edge?.put(key, new Response(JSON.stringify({ dob }), { headers: { 'cache-control': `public, max-age=${DOB_TTL}` } })).catch(() => undefined);
-    return dob;
+    if (dob) dobMemo.set(id, dob);
+    return dob || undefined;
   } catch { return undefined; } // profile not published: no age shown
 }
 
-/** Ages for every player in an ISL game. Only players with a published profile get one. */
+/** Ages for every player in an ISL game. Only players with a known date of birth get one. */
 async function islAges(game: any): Promise<Map<string, number>> {
   const ids = new Set<string>();
   for (const t of arr<any>(game?.teams)) for (const p of arr<any>(t.players)) ids.add(String(p.id));
+  const dobs = new Map<string, string | undefined>();
+  const unknown: string[] = [];
+  for (const id of ids) {
+    const known = storedDobs[id] ?? dobMemo.get(id);
+    if (known) dobs.set(id, known); else unknown.push(id);
+  }
+  await Promise.all(unknown.slice(0, LIVE_DOB_CAP).map(async (id) => { dobs.set(id, await liveDob(id)); }));
   const ages = new Map<string, number>();
-  await Promise.all([...ids].map(async (id) => {
-    const age = ageFromDob(await islDob(id));
+  for (const [id, dob] of dobs) {
+    const age = ageFromDob(dob);
     if (age !== undefined) ages.set(id, age);
-  }));
+  }
   return ages;
 }
 
