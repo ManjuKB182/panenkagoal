@@ -831,6 +831,19 @@
             },
             {
               "pos": 2,
+              "team": "Chennai Strikers Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20260927WA0014_1791205743.jpg",
+              "played": 2,
+              "won": 1,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 21,
+              "ga": 6,
+              "gd": 15,
+              "points": 3
+            },
+            {
+              "pos": 3,
               "team": "Thadam FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_TFC_1737099591.jpg",
               "played": 1,
@@ -843,29 +856,16 @@
               "points": 1
             },
             {
-              "pos": 3,
-              "team": "Chennai Strikers Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20260927WA0014_1791205743.jpg",
-              "played": 1,
-              "won": 0,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 1,
-              "ga": 6,
-              "gd": -5,
-              "points": 0
-            },
-            {
               "pos": 4,
               "team": "Sirukalathur Galatipet Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_SGFCAIFFLOGO_1732476701.jpg",
-              "played": 1,
+              "played": 2,
               "won": 0,
               "drawn": 0,
-              "lost": 1,
+              "lost": 2,
               "gf": 0,
-              "ga": 18,
-              "gd": -18,
+              "ga": 38,
+              "gd": -38,
               "points": 0
             }
           ]
@@ -1110,26 +1110,26 @@
               "pos": 1,
               "team": "TYDA",
               "logo": "https://aiff.b-cdn.net/logos/12628-logo-1565619016.png",
-              "played": 1,
-              "won": 1,
+              "played": 2,
+              "won": 2,
               "drawn": 0,
               "lost": 0,
-              "gf": 4,
+              "gf": 8,
               "ga": 0,
-              "gd": 4,
-              "points": 3
+              "gd": 8,
+              "points": 6
             },
             {
               "pos": 2,
               "team": "TLT SPORTS ACADEMY",
               "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1749804598.jpg",
-              "played": 1,
+              "played": 2,
               "won": 1,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 3,
-              "ga": 1,
-              "gd": 2,
+              "ga": 5,
+              "gd": -2,
               "points": 3
             },
             {
@@ -1889,16 +1889,20 @@
       "kickoff": "2026-12-25T08:30:00.000Z",
       "home": "TLT SPORTS ACADEMY",
       "away": "TYDA",
-      "status": "scheduled",
-      "venue": "TLT SA Ground"
+      "status": "ft",
+      "venue": "TLT SA Ground",
+      "homeScore": 0,
+      "awayScore": 4
     },
     {
       "id": "aiff-79262",
       "kickoff": "2026-12-26T03:00:00.000Z",
       "home": "Chennai Strikers Football Club",
       "away": "Sirukalathur Galatipet Football Club",
-      "status": "scheduled",
-      "venue": "Chennai Intercity Football Academy, Pothur, Chennai"
+      "status": "ft",
+      "venue": "Chennai Intercity Football Academy, Pothur, Chennai",
+      "homeScore": 20,
+      "awayScore": 0
     },
     {
       "id": "aiff-79373",
@@ -2003,6 +2007,14 @@
       "away": "Dream Big Soccer School India, Karur",
       "status": "scheduled",
       "venue": "Sports Arena, Siruseri Ground"
+    },
+    {
+      "id": "aiff-79200",
+      "kickoff": "2026-12-30T08:30:00.000Z",
+      "home": "BENGAL FOOTBALL ACADEMY",
+      "away": "Adamas United Sports Academy",
+      "status": "scheduled",
+      "venue": "Vivekananda Stadium, Khardaha"
     }
   ],
   "scorers": [
@@ -2017,6 +2029,11 @@
       "goals": 9
     },
     {
+      "player": "S MONISH",
+      "team": "Chennai Strikers Football Club",
+      "goals": 9
+    },
+    {
       "player": "TANUSH SHIV PAL",
       "team": "Inter Kashi",
       "goals": 9
@@ -2025,12 +2042,7 @@
       "player": "Naman Advani",
       "team": "The Sports School",
       "goals": 8
-    },
-    {
-      "player": "Khushal Deepak Bagale",
-      "team": "PUNE-UKM Kothrud FC",
-      "goals": 7
     }
   ],
-  "updatedAt": "2026-12-25T07:36:28.532Z"
+  "updatedAt": "2026-12-26T07:11:09.379Z"
 }

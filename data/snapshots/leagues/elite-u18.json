@@ -1953,6 +1953,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Punjab FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11135-logo_small-1757679563.png",
+              "played": 4,
+              "won": 4,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 12,
+              "ga": 4,
+              "gd": 8,
+              "points": 12
+            },
+            {
+              "pos": 2,
               "team": "Minerva Academy FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_13797-logo_small-1790845672.png",
               "played": 5,
@@ -1963,19 +1976,6 @@
               "ga": 6,
               "gd": 9,
               "points": 10
-            },
-            {
-              "pos": 2,
-              "team": "Punjab FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11135-logo_small-1757679563.png",
-              "played": 3,
-              "won": 3,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 11,
-              "ga": 4,
-              "gd": 7,
-              "points": 9
             },
             {
               "pos": 3,
@@ -2007,13 +2007,13 @@
               "pos": 5,
               "team": "Real Kashmir FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
-              "played": 4,
+              "played": 5,
               "won": 1,
               "drawn": 0,
-              "lost": 3,
+              "lost": 4,
               "gf": 1,
-              "ga": 11,
-              "gd": -10,
+              "ga": 12,
+              "gd": -11,
               "points": 3
             },
             {
@@ -3581,12 +3581,14 @@
       "kickoff": "2026-12-25T09:00:00.000Z",
       "home": "Punjab FC",
       "away": "Real Kashmir FC",
-      "status": "scheduled",
-      "venue": "ROUNDGLASS SPORTS ACADEMY"
+      "status": "ft",
+      "venue": "ROUNDGLASS SPORTS ACADEMY",
+      "homeScore": 1,
+      "awayScore": 0
     },
     {
       "id": "aiff-76579",
-      "kickoff": "2026-12-25T18:30:00.000Z",
+      "kickoff": "2026-12-26T09:30:00.000Z",
       "home": "PFC Kerala",
       "away": "FC Madras",
       "status": "scheduled",
@@ -3674,7 +3676,7 @@
     },
     {
       "id": "aiff-78212",
-      "kickoff": "2026-12-27T05:30:00.000Z",
+      "kickoff": "2026-12-27T08:30:00.000Z",
       "home": "Doon City Football Club",
       "away": "Real Kashmir FC",
       "status": "scheduled",
@@ -3695,6 +3697,22 @@
       "away": "Vels Football Club",
       "status": "scheduled",
       "venue": "VINYAKA MISSION FOUNDATION"
+    },
+    {
+      "id": "aiff-75976",
+      "kickoff": "2026-12-27T05:30:00.000Z",
+      "home": "Awadh Mutineers Sports Club",
+      "away": "Zinc Football Academy",
+      "status": "scheduled",
+      "venue": "AMBEDKAR NAGAR, AKBARPUR."
+    },
+    {
+      "id": "aiff-78219",
+      "kickoff": "2026-12-28T09:00:00.000Z",
+      "home": "Punjab FC",
+      "away": "Downtown Heroes Football Club",
+      "status": "scheduled",
+      "venue": "ROUNDGLASS SPORTS ACADEMY"
     }
   ],
   "scorers": [
@@ -3709,11 +3727,6 @@
       "goals": 14
     },
     {
-      "player": "Piyush Bhattarai",
-      "team": "The Sports School",
-      "goals": 13
-    },
-    {
       "player": "Rajveer Sujit Gurav",
       "team": "Pune Krida Prabhodhini Academy",
       "goals": 13
@@ -3722,7 +3735,12 @@
       "player": "Dallalmuon Gangte",
       "team": "North East United FC",
       "goals": 13
+    },
+    {
+      "player": "Piyush Bhattarai",
+      "team": "The Sports School",
+      "goals": 13
     }
   ],
-  "updatedAt": "2026-12-25T07:36:26.720Z"
+  "updatedAt": "2026-12-26T07:11:07.626Z"
 }
