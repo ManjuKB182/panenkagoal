@@ -55,54 +55,54 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Inter Kashi",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_PHOTO20231101180704_1698865826.jpg",
-              "played": 2,
+              "team": "Himachal FC",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_HimachalFCLogowhiteborder_1606239551.png",
+              "played": 3,
               "won": 2,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 0,
-              "gf": 19,
-              "ga": 1,
-              "gd": 18,
-              "points": 6
+              "gf": 9,
+              "ga": 3,
+              "gd": 6,
+              "points": 7
             },
             {
               "pos": 2,
-              "team": "Himachal FC",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_HimachalFCLogowhiteborder_1606239551.png",
-              "played": 2,
-              "won": 1,
-              "drawn": 1,
-              "lost": 0,
-              "gf": 5,
-              "ga": 1,
-              "gd": 4,
-              "points": 4
+              "team": "Inter Kashi",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_PHOTO20231101180704_1698865826.jpg",
+              "played": 3,
+              "won": 2,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 21,
+              "ga": 5,
+              "gd": 16,
+              "points": 6
             },
             {
               "pos": 3,
               "team": "Inter Awadh Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_AWADHLogos1_1776619862.png",
-              "played": 2,
-              "won": 0,
+              "played": 3,
+              "won": 1,
               "drawn": 1,
               "lost": 1,
-              "gf": 2,
+              "gf": 11,
               "ga": 8,
-              "gd": -6,
-              "points": 1
+              "gd": 3,
+              "points": 4
             },
             {
               "pos": 4,
               "team": "Football Club Kumaon",
               "logo": "https://aiff.b-cdn.net/logos/sm_17907-logo_small-1699033535.png",
-              "played": 2,
+              "played": 3,
               "won": 0,
               "drawn": 0,
-              "lost": 2,
+              "lost": 3,
               "gf": 0,
-              "ga": 16,
-              "gd": -16,
+              "ga": 25,
+              "gd": -25,
               "points": 0
             }
           ]
@@ -763,27 +763,27 @@
               "pos": 1,
               "team": "Vels Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_Velslogo_1753695301.jpg",
-              "played": 1,
+              "played": 2,
               "won": 1,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 0,
-              "gf": 7,
-              "ga": 0,
+              "gf": 9,
+              "ga": 2,
               "gd": 7,
-              "points": 3
+              "points": 4
             },
             {
               "pos": 2,
               "team": "LFP FOOTBALL ACADEMIE",
               "logo": "https://aiff.b-cdn.net/uploads/sm_LFPFOOTBALLACADEMIEFOTO_1695621703.jpeg",
-              "played": 1,
+              "played": 2,
               "won": 1,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 0,
-              "gf": 7,
-              "ga": 1,
+              "gf": 9,
+              "ga": 3,
               "gd": 6,
-              "points": 3
+              "points": 4
             },
             {
               "pos": 3,
@@ -877,17 +877,30 @@
               "pos": 1,
               "team": "BIDHANNAGAR MUNICIPAL SPORTS ACADEMY",
               "logo": "https://aiff.b-cdn.net/logos/11644-Slogo-1576385866.png",
-              "played": 1,
-              "won": 1,
+              "played": 2,
+              "won": 2,
               "drawn": 0,
               "lost": 0,
-              "gf": 5,
+              "gf": 9,
               "ga": 0,
-              "gd": 5,
-              "points": 3
+              "gd": 9,
+              "points": 6
             },
             {
               "pos": 2,
+              "team": "Adamas United Sports Academy",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20240402211655_1712072860.jpg",
+              "played": 1,
+              "won": 0,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 0,
+              "ga": 4,
+              "gd": -4,
+              "points": 0
+            },
+            {
+              "pos": 3,
               "team": "BENGAL FOOTBALL ACADEMY",
               "logo": "https://aiff.b-cdn.net/logos/sm_11777-logo_small-1784522354.png",
               "played": 1,
@@ -898,19 +911,6 @@
               "ga": 5,
               "gd": -5,
               "points": 0
-            },
-            {
-              "pos": 3,
-              "team": "Adamas United Sports Academy",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20240402211655_1712072860.jpg",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
-              "points": 0
             }
           ]
         },
@@ -919,6 +919,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "ODM FOOTBALL SCHOOLS",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_ODMFootballSchoolsLogo_1785305626.jpeg",
+              "played": 2,
+              "won": 2,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 8,
+              "ga": 1,
+              "gd": 7,
+              "points": 6
+            },
+            {
+              "pos": 2,
               "team": "SKM SPORTS FOUNDATION (KALNA)",
               "logo": "https://aiff.b-cdn.net/uploads/sm_SKMSFlogo_1720508654.jpeg",
               "played": 1,
@@ -927,19 +940,6 @@
               "lost": 0,
               "gf": 4,
               "ga": 3,
-              "gd": 1,
-              "points": 3
-            },
-            {
-              "pos": 2,
-              "team": "ODM FOOTBALL SCHOOLS",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_ODMFootballSchoolsLogo_1785305626.jpeg",
-              "played": 1,
-              "won": 1,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 2,
-              "ga": 1,
               "gd": 1,
               "points": 3
             },
@@ -960,13 +960,13 @@
               "pos": 4,
               "team": "Infocus Sports Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_logoISA_1769058970.png",
-              "played": 0,
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 6,
+              "gd": -6,
               "points": 0
             }
           ]
@@ -1121,6 +1121,19 @@
             },
             {
               "pos": 2,
+              "team": "IMA FOOTBALL ACADEMY",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_IMAFOOTBALLACADEMYLOGO_1714804075.png",
+              "played": 2,
+              "won": 1,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 5,
+              "ga": 4,
+              "gd": 1,
+              "points": 3
+            },
+            {
+              "pos": 3,
               "team": "TLT SPORTS ACADEMY",
               "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1749804598.jpg",
               "played": 2,
@@ -1133,29 +1146,16 @@
               "points": 3
             },
             {
-              "pos": 3,
+              "pos": 4,
               "team": "REGULAR FOOTBALL COACHING CENTER",
               "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20221002WA0011removebgpreview_1695996910.png",
-              "played": 1,
+              "played": 2,
               "won": 0,
               "drawn": 0,
-              "lost": 1,
+              "lost": 2,
               "gf": 1,
-              "ga": 3,
-              "gd": -2,
-              "points": 0
-            },
-            {
-              "pos": 4,
-              "team": "IMA FOOTBALL ACADEMY",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_IMAFOOTBALLACADEMYLOGO_1714804075.png",
-              "played": 1,
-              "won": 0,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 0,
-              "ga": 4,
-              "gd": -4,
+              "ga": 8,
+              "gd": -7,
               "points": 0
             }
           ]
@@ -1909,40 +1909,50 @@
       "kickoff": "2026-12-26T05:30:00.000Z",
       "home": "Inter Kashi",
       "away": "Himachal FC",
-      "status": "scheduled",
-      "venue": "Bareilly"
+      "status": "ft",
+      "venue": "Bareilly",
+      "homeScore": 2,
+      "awayScore": 4
     },
     {
       "id": "aiff-79807",
       "kickoff": "2026-12-26T07:30:00.000Z",
       "home": "IMA FOOTBALL ACADEMY",
       "away": "REGULAR FOOTBALL COACHING CENTER",
-      "status": "scheduled",
-      "venue": "AMFA Turf Ground"
+      "status": "ft",
+      "venue": "AMFA Turf Ground",
+      "homeScore": 5,
+      "awayScore": 0
     },
     {
       "id": "aiff-79199",
       "kickoff": "2026-12-26T08:30:00.000Z",
       "home": "Adamas United Sports Academy",
       "away": "BIDHANNAGAR MUNICIPAL SPORTS ACADEMY",
-      "status": "scheduled",
-      "venue": "Barrackpore Stadium, Kolkata"
+      "status": "ft",
+      "venue": "Barrackpore Stadium, Kolkata",
+      "homeScore": 0,
+      "awayScore": 4
     },
     {
       "id": "aiff-79372",
       "kickoff": "2026-12-26T09:30:00.000Z",
       "home": "Football Club Kumaon",
       "away": "Inter Awadh Football Club",
-      "status": "scheduled",
-      "venue": "Bareilly"
+      "status": "ft",
+      "venue": "Bareilly",
+      "homeScore": 0,
+      "awayScore": 9
     },
     {
       "id": "aiff-79194",
       "kickoff": "2026-12-26T09:30:00.000Z",
       "home": "Vels Football Club",
       "away": "LFP FOOTBALL ACADEMIE",
-      "status": "scheduled",
-      "venue": "Col.Dr.Jeppiaar Football Stadium, Chennai"
+      "status": "ft",
+      "venue": "Col.Dr.Jeppiaar Football Stadium, Chennai",
+      "homeScore": 2,
+      "awayScore": 2
     },
     {
       "id": "aiff-79633",
@@ -2015,6 +2025,62 @@
       "away": "Adamas United Sports Academy",
       "status": "scheduled",
       "venue": "Vivekananda Stadium, Khardaha"
+    },
+    {
+      "id": "aiff-79264",
+      "kickoff": "2026-12-30T03:30:00.000Z",
+      "home": "Sirukalathur Galatipet Football Club",
+      "away": "Thadam FC",
+      "status": "scheduled",
+      "venue": "DR. AMBEDKAR FOOTBALL GROUND GALATIPET SIRUKALATHUR "
+    },
+    {
+      "id": "aiff-79635",
+      "kickoff": "2026-12-30T08:30:00.000Z",
+      "home": "SKM SPORTS FOUNDATION (KALNA)",
+      "away": "Infocus Sports Academy",
+      "status": "scheduled",
+      "venue": "Kalna Ground "
+    },
+    {
+      "id": "aiff-79832",
+      "kickoff": "2026-12-30T10:00:00.000Z",
+      "home": "Sporthood FC",
+      "away": "MINERVA ACADEMY FC BENGALURU",
+      "status": "scheduled",
+      "venue": "HAL Ground, Bengaluru"
+    },
+    {
+      "id": "aiff-79197",
+      "kickoff": "2026-12-31T02:30:00.000Z",
+      "home": "Dream Big Soccer School India, Karur",
+      "away": "Vels Football Club",
+      "status": "scheduled",
+      "venue": "DBSS Rajendran Matriculation School, Erode"
+    },
+    {
+      "id": "aiff-79808",
+      "kickoff": "2026-12-31T07:30:00.000Z",
+      "home": "TYDA",
+      "away": "REGULAR FOOTBALL COACHING CENTER",
+      "status": "scheduled",
+      "venue": "TYDA Home Ground, Toubul"
+    },
+    {
+      "id": "aiff-79809",
+      "kickoff": "2026-12-31T07:30:00.000Z",
+      "home": "IMA FOOTBALL ACADEMY",
+      "away": "TLT SPORTS ACADEMY",
+      "status": "scheduled",
+      "venue": "AMFA Turf Ground"
+    },
+    {
+      "id": "aiff-79636",
+      "kickoff": "2027-01-04T03:00:00.000Z",
+      "home": "RKM FOOTBALL ACADEMY",
+      "away": "Infocus Sports Academy",
+      "status": "scheduled",
+      "venue": "Ground no.1 Turf ground"
     }
   ],
   "scorers": [
@@ -2022,6 +2088,11 @@
       "player": "Abhay Nandagopal",
       "team": "Raman Sports Academy",
       "goals": 11
+    },
+    {
+      "player": "TANUSH SHIV PAL",
+      "team": "Inter Kashi",
+      "goals": 10
     },
     {
       "player": "Moirangthem Yaiphaba Meetei",
@@ -2034,15 +2105,10 @@
       "goals": 9
     },
     {
-      "player": "TANUSH SHIV PAL",
-      "team": "Inter Kashi",
-      "goals": 9
-    },
-    {
       "player": "Naman Advani",
       "team": "The Sports School",
       "goals": 8
     }
   ],
-  "updatedAt": "2026-12-26T07:11:09.379Z"
+  "updatedAt": "2026-12-27T07:02:21.173Z"
 }
