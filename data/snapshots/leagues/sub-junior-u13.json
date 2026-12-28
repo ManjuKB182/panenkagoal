@@ -706,14 +706,14 @@
               "pos": 1,
               "team": "First Kick School of Soccer Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_Untitleddesign18_1787205735.png",
-              "played": 1,
-              "won": 1,
+              "played": 2,
+              "won": 2,
               "drawn": 0,
               "lost": 0,
-              "gf": 4,
-              "ga": 2,
-              "gd": 2,
-              "points": 3
+              "gf": 7,
+              "ga": 3,
+              "gd": 4,
+              "points": 6
             },
             {
               "pos": 2,
@@ -732,13 +732,13 @@
               "pos": 3,
               "team": "FC Marina Academy, Chennai",
               "logo": "https://aiff.b-cdn.net/uploads/sm_Untitleddesign1_1680783114.png",
-              "played": 1,
+              "played": 2,
               "won": 0,
               "drawn": 0,
-              "lost": 1,
-              "gf": 1,
-              "ga": 2,
-              "gd": -1,
+              "lost": 2,
+              "gf": 2,
+              "ga": 5,
+              "gd": -3,
               "points": 0
             },
             {
@@ -787,28 +787,28 @@
             },
             {
               "pos": 3,
-              "team": "Murugappa Youth Football Academy",
-              "logo": "https://aiff.b-cdn.net/logos/sm_19040-logo_small-1750832501.png",
-              "played": 2,
-              "won": 0,
+              "team": "Dream Big Soccer School India, Karur",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_6179069582631876666120_1698129099.jpg",
+              "played": 1,
+              "won": 1,
               "drawn": 0,
-              "lost": 2,
-              "gf": 1,
-              "ga": 14,
-              "gd": -13,
-              "points": 0
+              "lost": 0,
+              "gf": 5,
+              "ga": 0,
+              "gd": 5,
+              "points": 3
             },
             {
               "pos": 4,
-              "team": "Dream Big Soccer School India, Karur",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_6179069582631876666120_1698129099.jpg",
-              "played": 0,
+              "team": "Murugappa Youth Football Academy",
+              "logo": "https://aiff.b-cdn.net/logos/sm_19040-logo_small-1750832501.png",
+              "played": 3,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
-              "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "lost": 3,
+              "gf": 1,
+              "ga": 19,
+              "gd": -18,
               "points": 0
             }
           ]
@@ -833,26 +833,26 @@
               "pos": 2,
               "team": "Chennai Strikers Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20260927WA0014_1791205743.jpg",
-              "played": 2,
-              "won": 1,
+              "played": 3,
+              "won": 2,
               "drawn": 0,
               "lost": 1,
-              "gf": 21,
-              "ga": 6,
-              "gd": 15,
-              "points": 3
+              "gf": 27,
+              "ga": 9,
+              "gd": 18,
+              "points": 6
             },
             {
               "pos": 3,
               "team": "Thadam FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_TFC_1737099591.jpg",
-              "played": 1,
+              "played": 2,
               "won": 0,
               "drawn": 1,
-              "lost": 0,
-              "gf": 4,
-              "ga": 4,
-              "gd": 0,
+              "lost": 1,
+              "gf": 7,
+              "ga": 10,
+              "gd": -3,
               "points": 1
             },
             {
@@ -1967,24 +1967,30 @@
       "kickoff": "2026-12-27T10:00:00.000Z",
       "home": "Murugappa Youth Football Academy",
       "away": "Dream Big Soccer School India, Karur",
-      "status": "scheduled",
-      "venue": "Murugappa Sports Centre, Avadi"
+      "status": "ft",
+      "venue": "Murugappa Sports Centre, Avadi",
+      "homeScore": 0,
+      "awayScore": 5
     },
     {
       "id": "aiff-79263",
       "kickoff": "2026-12-28T03:00:00.000Z",
       "home": "Chennai Strikers Football Club",
       "away": "Thadam FC",
-      "status": "scheduled",
-      "venue": "Chennai Intercity Football Academy, Pothur, Chennai"
+      "status": "ft",
+      "venue": "Chennai Intercity Football Academy, Pothur, Chennai",
+      "homeScore": 6,
+      "awayScore": 3
     },
     {
       "id": "aiff-79439",
       "kickoff": "2026-12-28T04:30:00.000Z",
       "home": "FC Marina Academy, Chennai",
       "away": "First Kick School of Soccer Academy",
-      "status": "scheduled",
-      "venue": "FCMC Ground"
+      "status": "ft",
+      "venue": "FCMC Ground",
+      "homeScore": 1,
+      "awayScore": 3
     },
     {
       "id": "aiff-79299",
@@ -2004,7 +2010,7 @@
     },
     {
       "id": "aiff-79820",
-      "kickoff": "2026-12-29T03:00:00.000Z",
+      "kickoff": "2026-12-29T04:00:00.000Z",
       "home": "MINERVA ACADEMY FC BENGALURU",
       "away": "Reeds FC",
       "status": "scheduled",
@@ -2095,6 +2101,11 @@
       "goals": 10
     },
     {
+      "player": "M J RAKSHAN",
+      "team": "Chennai Strikers Football Club",
+      "goals": 10
+    },
+    {
       "player": "Moirangthem Yaiphaba Meetei",
       "team": "Kickstart FC Karnataka",
       "goals": 9
@@ -2103,12 +2114,7 @@
       "player": "S MONISH",
       "team": "Chennai Strikers Football Club",
       "goals": 9
-    },
-    {
-      "player": "Naman Advani",
-      "team": "The Sports School",
-      "goals": 8
     }
   ],
-  "updatedAt": "2026-12-27T07:02:21.173Z"
+  "updatedAt": "2026-12-28T07:58:19.090Z"
 }
