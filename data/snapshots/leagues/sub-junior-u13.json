@@ -11,8 +11,8 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Namdhari Sports Academy",
-              "logo": "https://aiff.b-cdn.net/logos/lr_12488-logo-1655547091.png",
+              "team": "Real Kashmir FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 1,
               "won": 0,
               "drawn": 1,
@@ -24,8 +24,8 @@
             },
             {
               "pos": 2,
-              "team": "Real Kashmir FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
+              "team": "Namdhari Sports Academy",
+              "logo": "https://aiff.b-cdn.net/logos/lr_12488-logo-1655547091.png",
               "played": 1,
               "won": 0,
               "drawn": 1,
@@ -591,6 +591,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "MINERVA ACADEMY FC BENGALURU",
+              "logo": "https://aiff.b-cdn.net/logos/sm_17994-logo_small-1700809128.png",
+              "played": 2,
+              "won": 2,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 20,
+              "ga": 1,
+              "gd": 19,
+              "points": 6
+            },
+            {
+              "pos": 2,
               "team": "Petra Sports Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_PetraRegisteredLogoTransparentBackground1_1761956556.png",
               "played": 3,
@@ -601,19 +614,6 @@
               "ga": 12,
               "gd": -5,
               "points": 4
-            },
-            {
-              "pos": 2,
-              "team": "MINERVA ACADEMY FC BENGALURU",
-              "logo": "https://aiff.b-cdn.net/logos/sm_17994-logo_small-1700809128.png",
-              "played": 1,
-              "won": 1,
-              "drawn": 0,
-              "lost": 0,
-              "gf": 7,
-              "ga": 1,
-              "gd": 6,
-              "points": 3
             },
             {
               "pos": 3,
@@ -631,13 +631,13 @@
               "pos": 4,
               "team": "Reeds FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_16526-logo_small-1766558565.png",
-              "played": 2,
+              "played": 3,
               "won": 0,
               "drawn": 1,
-              "lost": 1,
+              "lost": 2,
               "gf": 5,
-              "ga": 7,
-              "gd": -2,
+              "ga": 20,
+              "gd": -15,
               "points": 1
             }
           ]
@@ -921,26 +921,26 @@
               "pos": 1,
               "team": "ODM FOOTBALL SCHOOLS",
               "logo": "https://aiff.b-cdn.net/uploads/sm_ODMFootballSchoolsLogo_1785305626.jpeg",
-              "played": 2,
-              "won": 2,
+              "played": 3,
+              "won": 3,
               "drawn": 0,
               "lost": 0,
-              "gf": 8,
-              "ga": 1,
-              "gd": 7,
-              "points": 6
+              "gf": 10,
+              "ga": 2,
+              "gd": 8,
+              "points": 9
             },
             {
               "pos": 2,
               "team": "SKM SPORTS FOUNDATION (KALNA)",
               "logo": "https://aiff.b-cdn.net/uploads/sm_SKMSFlogo_1720508654.jpeg",
-              "played": 1,
+              "played": 2,
               "won": 1,
               "drawn": 0,
-              "lost": 0,
-              "gf": 4,
-              "ga": 3,
-              "gd": 1,
+              "lost": 1,
+              "gf": 5,
+              "ga": 5,
+              "gd": 0,
               "points": 3
             },
             {
@@ -2005,16 +2005,20 @@
       "kickoff": "2026-12-28T10:30:00.000Z",
       "home": "ODM FOOTBALL SCHOOLS",
       "away": "SKM SPORTS FOUNDATION (KALNA)",
-      "status": "scheduled",
-      "venue": "Unit 1, Bhubaneswar Football Academy"
+      "status": "ft",
+      "venue": "Unit 1, Bhubaneswar Football Academy",
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "id": "aiff-79820",
       "kickoff": "2026-12-29T04:00:00.000Z",
       "home": "MINERVA ACADEMY FC BENGALURU",
       "away": "Reeds FC",
-      "status": "scheduled",
-      "venue": "Amrita International School, Sarjapur"
+      "status": "ft",
+      "venue": "Amrita International School, Sarjapur",
+      "homeScore": 13,
+      "awayScore": 0
     },
     {
       "id": "aiff-79196",
@@ -2106,15 +2110,15 @@
       "goals": 10
     },
     {
-      "player": "Moirangthem Yaiphaba Meetei",
-      "team": "Kickstart FC Karnataka",
-      "goals": 9
-    },
-    {
       "player": "S MONISH",
       "team": "Chennai Strikers Football Club",
       "goals": 9
+    },
+    {
+      "player": "Moirangthem Yaiphaba Meetei",
+      "team": "Kickstart FC Karnataka",
+      "goals": 9
     }
   ],
-  "updatedAt": "2026-12-28T07:58:19.090Z"
+  "updatedAt": "2026-12-29T08:09:20.308Z"
 }
