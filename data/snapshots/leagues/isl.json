@@ -1037,7 +1037,7 @@
       "homeShort": "EBFC",
       "awayShort": "OFC",
       "status": "scheduled",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "venue": "Kishore Bharati Krirangan, Kolkata",
       "round": "Match 64"
     },
     {
@@ -1493,7 +1493,7 @@
     },
     {
       "id": "isl-194815",
-      "kickoff": "2027-02-21T17:00+05:30",
+      "kickoff": "2027-02-21T19:30+05:30",
       "home": "Chennaiyin FC",
       "away": "Bengaluru FC",
       "homeShort": "CFC",
@@ -1501,17 +1501,6 @@
       "status": "scheduled",
       "venue": "Jawaharlal Nehru Stadium, Chennai",
       "round": "Match 106"
-    },
-    {
-      "id": "isl-194816",
-      "kickoff": "2027-02-21T19:30+05:30",
-      "home": "FC Goa",
-      "away": "Churchill Brothers SC",
-      "homeShort": "FCG",
-      "awayShort": "CBSC",
-      "status": "scheduled",
-      "venue": "Atal Stadium, Bambolim",
-      "round": "Match 107"
     },
     {
       "id": "isl-194817",
@@ -1536,6 +1525,17 @@
       "round": "Match 109"
     },
     {
+      "id": "isl-194816",
+      "kickoff": "2027-02-26T19:30+05:30",
+      "home": "FC Goa",
+      "away": "Churchill Brothers SC",
+      "homeShort": "FCG",
+      "awayShort": "CBSC",
+      "status": "scheduled",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa",
+      "round": "Match 107"
+    },
+    {
       "id": "isl-194819",
       "kickoff": "2027-02-27T17:00+05:30",
       "home": "Odisha FC",
@@ -1547,15 +1547,15 @@
       "round": "Match 110"
     },
     {
-      "id": "isl-194820",
+      "id": "isl-194822",
       "kickoff": "2027-02-27T19:30+05:30",
-      "home": "Bengaluru FC",
-      "away": "FC Goa",
-      "homeShort": "BFC",
-      "awayShort": "FCG",
+      "home": "Mohun Bagan Super Giant",
+      "away": "East Bengal FC",
+      "homeShort": "MBSG",
+      "awayShort": "EBFC",
       "status": "scheduled",
-      "venue": "Sree Kanteerava Stadium, Bengaluru",
-      "round": "Match 111"
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "round": "Match 113"
     },
     {
       "id": "isl-194821",
@@ -1569,15 +1569,15 @@
       "round": "Match 112"
     },
     {
-      "id": "isl-194822",
+      "id": "isl-194820",
       "kickoff": "2027-02-28T19:30+05:30",
-      "home": "Mohun Bagan Super Giant",
-      "away": "East Bengal FC",
-      "homeShort": "MBSG",
-      "awayShort": "EBFC",
+      "home": "Bengaluru FC",
+      "away": "FC Goa",
+      "homeShort": "BFC",
+      "awayShort": "FCG",
       "status": "scheduled",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "round": "Match 113"
+      "venue": "Sree Kanteerava Stadium, Bengaluru",
+      "round": "Match 111"
     },
     {
       "id": "isl-194823",
@@ -2547,5 +2547,5 @@
       "goals": 1
     }
   ],
-  "updatedAt": "2026-12-22T23:29:38.488Z"
+  "updatedAt": "2026-12-29T23:54:00.131Z"
 }

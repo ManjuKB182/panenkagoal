@@ -52,27 +52,27 @@
               "pos": 4,
               "team": "Gokulam Kerala FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11821-logo_small-1795593246.png",
-              "played": 8,
+              "played": 9,
               "won": 4,
-              "drawn": 2,
+              "drawn": 3,
               "lost": 2,
-              "gf": 15,
-              "ga": 8,
+              "gf": 17,
+              "ga": 10,
               "gd": 7,
-              "points": 14
+              "points": 15
             },
             {
               "pos": 5,
               "team": "BBFS Garhwal United Football Club",
               "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20240329WA0003_1711692243.jpg",
-              "played": 9,
+              "played": 10,
               "won": 4,
-              "drawn": 1,
+              "drawn": 2,
               "lost": 4,
-              "gf": 23,
-              "ga": 11,
+              "gf": 25,
+              "ga": 13,
               "gd": 12,
-              "points": 13
+              "points": 14
             },
             {
               "pos": 6,
@@ -490,8 +490,10 @@
       "away": "Gokulam Kerala FC",
       "home": "BBFS Garhwal United Football Club",
       "venue": "JRD Tata Sports Complex",
-      "status": "scheduled",
-      "kickoff": "2026-12-29T13:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-29T13:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 2
     },
     {
       "id": "aiff-75632",
@@ -686,6 +688,14 @@
       "away": "Gokulam Kerala FC",
       "status": "scheduled",
       "venue": "Kalyani Stadium"
+    },
+    {
+      "id": "aiff-80400",
+      "kickoff": "2027-01-19T09:30:00.000Z",
+      "home": "SETHU, MADURAI",
+      "away": "HOPS Football Club",
+      "status": "scheduled",
+      "venue": "Kalyani Stadium"
     }
   ],
   "scorers": [
@@ -693,6 +703,11 @@
       "player": "Fazila Ikwaput",
       "team": "East Bengal FC",
       "goals": 9
+    },
+    {
+      "player": "VANESSA MBINHO CHIKUPILA",
+      "team": "Gokulam Kerala FC",
+      "goals": 7
     },
     {
       "player": "Monisha Singha",
@@ -705,15 +720,10 @@
       "goals": 6
     },
     {
-      "player": "VANESSA MBINHO CHIKUPILA",
-      "team": "Gokulam Kerala FC",
-      "goals": 6
-    },
-    {
       "player": "Resty Nanziri",
       "team": "East Bengal FC",
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-29T02:04:03.664Z"
+  "updatedAt": "2026-12-29T23:54:06.612Z"
 }
