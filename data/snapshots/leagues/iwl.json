@@ -13,14 +13,14 @@
               "pos": 1,
               "team": "East Bengal FC",
               "logo": "https://aiff.b-cdn.net/uploads/sm_EastBengalFClogowebp1_1680264050.png",
-              "played": 8,
+              "played": 9,
               "won": 7,
-              "drawn": 1,
+              "drawn": 2,
               "lost": 0,
               "gf": 22,
               "ga": 3,
               "gd": 19,
-              "points": 22
+              "points": 23
             },
             {
               "pos": 2,
@@ -78,14 +78,14 @@
               "pos": 6,
               "team": "Kickstart FC Karnataka",
               "logo": "https://aiff.b-cdn.net/logos/sm_12772-logo_small-1683175136.png",
-              "played": 8,
+              "played": 9,
               "won": 2,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 6,
               "gf": 11,
               "ga": 16,
               "gd": -5,
-              "points": 6
+              "points": 7
             },
             {
               "pos": 7,
@@ -480,8 +480,10 @@
       "away": "Kickstart FC Karnataka",
       "home": "East Bengal FC",
       "venue": "JRD Tata Sports Complex",
-      "status": "scheduled",
-      "kickoff": "2026-12-28T13:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2026-12-28T13:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 0
     },
     {
       "id": "aiff-75631",
@@ -676,6 +678,14 @@
       "away": "Gokulam Kerala FC",
       "status": "scheduled",
       "venue": "Kalyani Stadium"
+    },
+    {
+      "id": "aiff-80391",
+      "kickoff": "2027-01-18T13:30:00.000Z",
+      "home": "Juba Sangha FC",
+      "away": "Gokulam Kerala FC",
+      "status": "scheduled",
+      "venue": "Kalyani Stadium"
     }
   ],
   "scorers": [
@@ -705,5 +715,5 @@
       "goals": 4
     }
   ],
-  "updatedAt": "2026-12-27T22:36:51.168Z"
+  "updatedAt": "2026-12-29T02:04:03.664Z"
 }
