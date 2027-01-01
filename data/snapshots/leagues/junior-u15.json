@@ -2365,8 +2365,10 @@
       "kickoff": "2027-01-01T07:30:00.000Z",
       "home": "Snigmay Pune Football Club",
       "away": "Pune Pioneers F.C.",
-      "status": "scheduled",
-      "venue": "Hotfut, Bavdhan"
+      "status": "ft",
+      "venue": "Hotfut, Bavdhan",
+      "homeScore": 3,
+      "awayScore": 3
     },
     {
       "id": "aiff-80118",
@@ -2492,5 +2494,5 @@
       "goals": 7
     }
   ],
-  "updatedAt": "2027-01-01T10:01:37.227Z"
+  "updatedAt": "2027-01-01T10:16:10.198Z"
 }
