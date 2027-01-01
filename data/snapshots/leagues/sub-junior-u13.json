@@ -11,8 +11,8 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Real Kashmir FC",
-              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
+              "team": "Namdhari Sports Academy",
+              "logo": "https://aiff.b-cdn.net/logos/lr_12488-logo-1655547091.png",
               "played": 1,
               "won": 0,
               "drawn": 1,
@@ -24,8 +24,8 @@
             },
             {
               "pos": 2,
-              "team": "Namdhari Sports Academy",
-              "logo": "https://aiff.b-cdn.net/logos/lr_12488-logo-1655547091.png",
+              "team": "Real Kashmir FC",
+              "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 1,
               "won": 0,
               "drawn": 1,
@@ -1110,55 +1110,88 @@
               "pos": 1,
               "team": "TYDA",
               "logo": "https://aiff.b-cdn.net/logos/12628-logo-1565619016.png",
-              "played": 2,
+              "played": 3,
               "won": 2,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 0,
-              "gf": 8,
-              "ga": 0,
+              "gf": 9,
+              "ga": 1,
               "gd": 8,
-              "points": 6
+              "points": 7
             },
             {
               "pos": 2,
               "team": "IMA FOOTBALL ACADEMY",
               "logo": "https://aiff.b-cdn.net/uploads/sm_IMAFOOTBALLACADEMYLOGO_1714804075.png",
-              "played": 2,
-              "won": 1,
+              "played": 3,
+              "won": 2,
               "drawn": 0,
               "lost": 1,
-              "gf": 5,
-              "ga": 4,
-              "gd": 1,
-              "points": 3
+              "gf": 10,
+              "ga": 5,
+              "gd": 5,
+              "points": 6
             },
             {
               "pos": 3,
               "team": "TLT SPORTS ACADEMY",
               "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1749804598.jpg",
-              "played": 2,
+              "played": 3,
               "won": 1,
               "drawn": 0,
-              "lost": 1,
-              "gf": 3,
-              "ga": 5,
-              "gd": -2,
+              "lost": 2,
+              "gf": 4,
+              "ga": 10,
+              "gd": -6,
               "points": 3
             },
             {
               "pos": 4,
               "team": "REGULAR FOOTBALL COACHING CENTER",
               "logo": "https://aiff.b-cdn.net/uploads/sm_IMG20221002WA0011removebgpreview_1695996910.png",
-              "played": 2,
+              "played": 3,
               "won": 0,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 2,
-              "gf": 1,
-              "ga": 8,
+              "gf": 2,
+              "ga": 9,
               "gd": -7,
-              "points": 0
+              "points": 1
             }
           ]
+        }
+      ]
+    },
+    {
+      "name": "Zonal Round",
+      "groups": [
+        {
+          "name": "A",
+          "rows": []
+        },
+        {
+          "name": "C",
+          "rows": []
+        },
+        {
+          "name": "D",
+          "rows": []
+        },
+        {
+          "name": "E",
+          "rows": []
+        },
+        {
+          "name": "F",
+          "rows": []
+        },
+        {
+          "name": "H",
+          "rows": []
+        },
+        {
+          "name": "I",
+          "rows": []
         }
       ]
     }
@@ -2085,16 +2118,20 @@
       "kickoff": "2026-12-31T07:30:00.000Z",
       "home": "TYDA",
       "away": "REGULAR FOOTBALL COACHING CENTER",
-      "status": "scheduled",
-      "venue": "TYDA Home Ground, Toubul"
+      "status": "ft",
+      "venue": "TYDA Home Ground, Toubul",
+      "homeScore": 1,
+      "awayScore": 1
     },
     {
       "id": "aiff-79809",
       "kickoff": "2026-12-31T07:30:00.000Z",
       "home": "IMA FOOTBALL ACADEMY",
       "away": "TLT SPORTS ACADEMY",
-      "status": "scheduled",
-      "venue": "AMFA Turf Ground"
+      "status": "ft",
+      "venue": "AMFA Turf Ground",
+      "homeScore": 5,
+      "awayScore": 1
     },
     {
       "id": "aiff-79636",
@@ -2132,5 +2169,5 @@
       "goals": 9
     }
   ],
-  "updatedAt": "2026-12-31T07:54:14.849Z"
+  "updatedAt": "2027-01-01T08:04:47.865Z"
 }

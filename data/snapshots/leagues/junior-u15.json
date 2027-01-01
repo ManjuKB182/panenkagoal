@@ -895,6 +895,19 @@
             },
             {
               "pos": 2,
+              "team": "SKM SPORTS FOUNDATION (KALNA)",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_SKMSFlogo_1720508654.jpeg",
+              "played": 3,
+              "won": 1,
+              "drawn": 1,
+              "lost": 1,
+              "gf": 10,
+              "ga": 8,
+              "gd": 2,
+              "points": 4
+            },
+            {
+              "pos": 3,
               "team": "BENGAL FOOTBALL ACADEMY",
               "logo": "https://aiff.b-cdn.net/logos/sm_11777-logo_small-1784522354.png",
               "played": 3,
@@ -907,29 +920,16 @@
               "points": 4
             },
             {
-              "pos": 3,
-              "team": "SKM SPORTS FOUNDATION (KALNA)",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_SKMSFlogo_1720508654.jpeg",
-              "played": 2,
-              "won": 0,
-              "drawn": 1,
-              "lost": 1,
-              "gf": 3,
-              "ga": 8,
-              "gd": -5,
-              "points": 1
-            },
-            {
               "pos": 4,
               "team": "Infocus Sports Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_logoISA_1769058970.png",
-              "played": 2,
+              "played": 3,
               "won": 0,
               "drawn": 0,
-              "lost": 2,
+              "lost": 3,
               "gf": 0,
-              "ga": 5,
-              "gd": -5,
+              "ga": 12,
+              "gd": -12,
               "points": 0
             }
           ]
@@ -2345,8 +2345,10 @@
       "kickoff": "2026-12-31T08:30:00.000Z",
       "home": "SKM SPORTS FOUNDATION (KALNA)",
       "away": "Infocus Sports Academy",
-      "status": "scheduled",
-      "venue": "Kalna Stadium"
+      "status": "ft",
+      "venue": "Kalna Stadium",
+      "homeScore": 7,
+      "awayScore": 0
     },
     {
       "id": "aiff-80378",
@@ -2451,6 +2453,14 @@
       "away": "Inter Awadh Football Club",
       "status": "scheduled",
       "venue": "Awadh Sports Arena, Akbarpur"
+    },
+    {
+      "id": "aiff-79289",
+      "kickoff": "2027-01-12T08:30:00.000Z",
+      "home": "Techtro Swades United FC",
+      "away": "Techtro Lucknow FC",
+      "status": "scheduled",
+      "venue": "Awadh Sports Arena, Akbarpur"
     }
   ],
   "scorers": [
@@ -2458,11 +2468,6 @@
       "player": "RIDVAN",
       "team": "Muthoot Football Academy",
       "goals": 8
-    },
-    {
-      "player": "AYAN KARAN",
-      "team": "BIDHANNAGAR MUNICIPAL SPORTS ACADEMY",
-      "goals": 7
     },
     {
       "player": "Aaron  Joseph Jimmy",
@@ -2475,10 +2480,15 @@
       "goals": 7
     },
     {
+      "player": "AYAN KARAN",
+      "team": "BIDHANNAGAR MUNICIPAL SPORTS ACADEMY",
+      "goals": 7
+    },
+    {
       "player": "Ansari Hanzala Farhan Ahmed",
       "team": "Project Mahadeva F.C.",
       "goals": 7
     }
   ],
-  "updatedAt": "2026-12-31T07:54:14.424Z"
+  "updatedAt": "2027-01-01T08:04:46.217Z"
 }

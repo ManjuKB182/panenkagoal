@@ -1649,26 +1649,26 @@
               "pos": 3,
               "team": "Pune Krida Prabhodhini Academy",
               "logo": "https://aiff.b-cdn.net/logos/sm_13798-logo_small-1689603467.png",
-              "played": 7,
-              "won": 6,
+              "played": 8,
+              "won": 7,
               "drawn": 0,
               "lost": 1,
-              "gf": 29,
+              "gf": 36,
               "ga": 7,
-              "gd": 22,
-              "points": 18
+              "gd": 29,
+              "points": 21
             },
             {
               "pos": 4,
               "team": "Sports Mania",
               "logo": "https://aiff.b-cdn.net/uploads/sm_PHOTO20241026161637_1734967428.jpg",
-              "played": 9,
+              "played": 10,
               "won": 2,
               "drawn": 1,
-              "lost": 6,
+              "lost": 7,
               "gf": 18,
-              "ga": 45,
-              "gd": -27,
+              "ga": 52,
+              "gd": -34,
               "points": 7
             },
             {
@@ -3210,7 +3210,7 @@
       "home": "Pune Krida Prabhodhini Academy",
       "venue": "Balewadi Stadium, Balewadi",
       "status": "scheduled",
-      "kickoff": "2026-12-15T09:30:00.000Z"
+      "kickoff": "2027-01-02T03:30:00.000Z"
     },
     {
       "id": "aiff-76387",
@@ -3866,11 +3866,11 @@
     },
     {
       "id": "aiff-76573",
-      "kickoff": "2027-01-01T18:30:00.000Z",
+      "kickoff": "2027-01-02T09:30:00.000Z",
       "home": "Vels Football Club",
       "away": "Dream Big Soccer School India, Karur",
       "status": "scheduled",
-      "venue": "Home Game Sports Arena"
+      "venue": "Col.Dr.Jeppiaar Football Stadium, Jeppiaar Nagar, Chennai"
     },
     {
       "id": "aiff-77888",
@@ -3893,8 +3893,10 @@
       "kickoff": "2026-12-31T10:00:00.000Z",
       "home": "Pune Krida Prabhodhini Academy",
       "away": "Sports Mania",
-      "status": "scheduled",
-      "venue": "Balewadi Stadium, Balewadi"
+      "status": "ft",
+      "venue": "Balewadi Stadium, Balewadi",
+      "homeScore": 7,
+      "awayScore": 0
     },
     {
       "id": "aiff-77855",
@@ -3967,18 +3969,34 @@
       "away": "Sreenidi Deccan Football Club",
       "status": "scheduled",
       "venue": "KICKSTART FC, KANNURU"
+    },
+    {
+      "id": "aiff-77920",
+      "kickoff": "2027-01-03T08:00:00.000Z",
+      "home": "CLASSIC FOOTBALL ACADEMY",
+      "away": "IMA FOOTBALL ACADEMY",
+      "status": "scheduled",
+      "venue": "LOITANG FOOTBALL ARENA"
+    },
+    {
+      "id": "aiff-78222",
+      "kickoff": "2027-01-03T09:00:00.000Z",
+      "home": "Minerva Academy FC",
+      "away": "Sri Dashmesh Martial Sports Academy",
+      "status": "scheduled",
+      "venue": "MINERVA FOOTBALL ACADEMY GROUND, MOHALI"
     }
   ],
   "scorers": [
     {
-      "player": "Aryan Khan Khutheibam",
-      "team": "Juba Sangha FC",
+      "player": "Rajveer Sujit Gurav",
+      "team": "Pune Krida Prabhodhini Academy",
       "goals": 17
     },
     {
-      "player": "Gunleiba Wangkheirakpam",
-      "team": "North East United FC",
-      "goals": 14
+      "player": "Aryan Khan Khutheibam",
+      "team": "Juba Sangha FC",
+      "goals": 17
     },
     {
       "player": "Aryanandh Babu",
@@ -3986,15 +4004,15 @@
       "goals": 14
     },
     {
-      "player": "Rajveer Sujit Gurav",
-      "team": "Pune Krida Prabhodhini Academy",
-      "goals": 13
+      "player": "Gunleiba Wangkheirakpam",
+      "team": "North East United FC",
+      "goals": 14
     },
     {
-      "player": "Dallalmuon Gangte",
-      "team": "North East United FC",
+      "player": "Piyush Bhattarai",
+      "team": "The Sports School",
       "goals": 13
     }
   ],
-  "updatedAt": "2026-12-31T07:54:13.848Z"
+  "updatedAt": "2027-01-01T08:04:45.583Z"
 }
