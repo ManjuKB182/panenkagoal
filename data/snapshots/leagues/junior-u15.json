@@ -2385,8 +2385,10 @@
       "kickoff": "2027-01-02T08:30:00.000Z",
       "home": "Inter Awadh Football Club",
       "away": "Inter Kashi",
-      "status": "scheduled",
-      "venue": "Awadh Football Schools, Bareilly"
+      "status": "ft",
+      "venue": "Awadh Football Schools, Bareilly",
+      "homeScore": 0,
+      "awayScore": 4
     },
     {
       "id": "aiff-80115",
@@ -2489,6 +2491,11 @@
       "goals": 7
     },
     {
+      "player": "Virat Ganesh Musale",
+      "team": "Bravo Football",
+      "goals": 7
+    },
+    {
       "player": "AYAN KARAN",
       "team": "BIDHANNAGAR MUNICIPAL SPORTS ACADEMY",
       "goals": 7
@@ -2497,12 +2504,7 @@
       "player": "Aaron  Joseph Jimmy",
       "team": "Kickstart FC Karnataka",
       "goals": 7
-    },
-    {
-      "player": "Virat Ganesh Musale",
-      "team": "Bravo Football",
-      "goals": 7
     }
   ],
-  "updatedAt": "2027-01-02T10:52:06.453Z"
+  "updatedAt": "2027-01-02T11:01:25.538Z"
 }
