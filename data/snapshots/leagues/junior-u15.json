@@ -554,6 +554,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "ORO FC",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_LogoOROFA500px_1783439939.png",
+              "played": 1,
+              "won": 1,
+              "drawn": 0,
+              "lost": 0,
+              "gf": 5,
+              "ga": 0,
+              "gd": 5,
+              "points": 3
+            },
+            {
+              "pos": 2,
               "team": "Petra Sports Academy",
               "logo": "https://aiff.b-cdn.net/uploads/sm_PetraRegisteredLogoTransparentBackground1_1761956556.png",
               "played": 1,
@@ -566,28 +579,15 @@
               "points": 3
             },
             {
-              "pos": 2,
-              "team": "Sreenidhi Sports Academy",
-              "played": 1,
-              "won": 0,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 0,
-              "ga": 3,
-              "gd": -3,
-              "points": 0
-            },
-            {
               "pos": 3,
-              "team": "ORO FC",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_LogoOROFA500px_1783439939.png",
-              "played": 0,
+              "team": "Sreenidhi Sports Academy",
+              "played": 2,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
+              "lost": 2,
               "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 8,
+              "gd": -8,
               "points": 0
             },
             {
@@ -2482,6 +2482,11 @@
       "goals": 8
     },
     {
+      "player": "Ansari Hanzala Farhan Ahmed",
+      "team": "Project Mahadeva F.C.",
+      "goals": 7
+    },
+    {
       "player": "AYAN KARAN",
       "team": "BIDHANNAGAR MUNICIPAL SPORTS ACADEMY",
       "goals": 7
@@ -2495,12 +2500,7 @@
       "player": "Virat Ganesh Musale",
       "team": "Bravo Football",
       "goals": 7
-    },
-    {
-      "player": "Ansari Hanzala Farhan Ahmed",
-      "team": "Project Mahadeva F.C.",
-      "goals": 7
     }
   ],
-  "updatedAt": "2027-01-02T05:12:03.198Z"
+  "updatedAt": "2027-01-02T05:21:38.761Z"
 }
