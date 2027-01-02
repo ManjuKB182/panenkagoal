@@ -1979,6 +1979,19 @@
             },
             {
               "pos": 3,
+              "team": "Sri Dashmesh Martial Sports Academy",
+              "logo": "https://aiff.b-cdn.net/logos/9502-Slogo-1576385738.jpg",
+              "played": 4,
+              "won": 3,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 7,
+              "ga": 3,
+              "gd": 4,
+              "points": 9
+            },
+            {
+              "pos": 4,
               "team": "Doon City Football Club",
               "logo": "https://aiff.b-cdn.net/logos/sm_18187-logo_small-1786717998.png",
               "played": 5,
@@ -1991,33 +2004,7 @@
               "points": 7
             },
             {
-              "pos": 4,
-              "team": "Sri Dashmesh Martial Sports Academy",
-              "logo": "https://aiff.b-cdn.net/logos/9502-Slogo-1576385738.jpg",
-              "played": 3,
-              "won": 2,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 6,
-              "ga": 3,
-              "gd": 3,
-              "points": 6
-            },
-            {
               "pos": 5,
-              "team": "Downtown Heroes Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
-              "played": 6,
-              "won": 1,
-              "drawn": 0,
-              "lost": 5,
-              "gf": 3,
-              "ga": 18,
-              "gd": -15,
-              "points": 3
-            },
-            {
-              "pos": 6,
               "team": "Real Kashmir FC",
               "logo": "https://aiff.b-cdn.net/logos/sm_11497-logo_small-1795593454.png",
               "played": 7,
@@ -2027,6 +2014,19 @@
               "gf": 1,
               "ga": 16,
               "gd": -15,
+              "points": 3
+            },
+            {
+              "pos": 6,
+              "team": "Downtown Heroes Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_Logo_1674754228.jpg",
+              "played": 7,
+              "won": 1,
+              "drawn": 0,
+              "lost": 6,
+              "gf": 3,
+              "ga": 19,
+              "gd": -16,
               "points": 3
             }
           ]
@@ -3987,23 +3987,26 @@
       "away": "Sri Dashmesh Martial Sports Academy",
       "status": "scheduled",
       "venue": "MINERVA FOOTBALL ACADEMY GROUND, MOHALI"
+    },
+    {
+      "id": "aiff-77854",
+      "kickoff": "2027-01-03T05:00:00.000Z",
+      "home": "Mohun Bagan Super Giant",
+      "away": "FAO ACADEMY",
+      "status": "scheduled",
+      "venue": "MOHUN BAGAN CLUB GROUND, KOLKATA"
     }
   ],
   "scorers": [
-    {
-      "player": "Rajveer Sujit Gurav",
-      "team": "Pune Krida Prabhodhini Academy",
-      "goals": 17
-    },
     {
       "player": "Aryan Khan Khutheibam",
       "team": "Juba Sangha FC",
       "goals": 17
     },
     {
-      "player": "Aryanandh Babu",
-      "team": "Muthoot Football Academy",
-      "goals": 14
+      "player": "Rajveer Sujit Gurav",
+      "team": "Pune Krida Prabhodhini Academy",
+      "goals": 17
     },
     {
       "player": "Gunleiba Wangkheirakpam",
@@ -4011,10 +4014,15 @@
       "goals": 14
     },
     {
-      "player": "Piyush Bhattarai",
-      "team": "The Sports School",
+      "player": "Aryanandh Babu",
+      "team": "Muthoot Football Academy",
+      "goals": 14
+    },
+    {
+      "player": "Dallalmuon Gangte",
+      "team": "North East United FC",
       "goals": 13
     }
   ],
-  "updatedAt": "2027-01-01T12:21:50.473Z"
+  "updatedAt": "2027-01-02T03:16:10.965Z"
 }
