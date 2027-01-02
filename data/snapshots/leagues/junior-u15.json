@@ -2375,8 +2375,10 @@
       "kickoff": "2027-01-02T03:00:00.000Z",
       "home": "Sreenidhi Sports Academy",
       "away": "ORO FC",
-      "status": "scheduled",
-      "venue": "Deccan Arena"
+      "status": "ft",
+      "venue": "Deccan Arena",
+      "homeScore": 0,
+      "awayScore": 5
     },
     {
       "id": "aiff-79284",
@@ -2502,5 +2504,5 @@
       "goals": 7
     }
   ],
-  "updatedAt": "2027-01-02T05:31:40.211Z"
+  "updatedAt": "2027-01-02T05:41:08.461Z"
 }
