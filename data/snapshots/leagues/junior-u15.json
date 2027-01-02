@@ -68,28 +68,28 @@
           "rows": [
             {
               "pos": 1,
-              "team": "Inter Awadh Football Club",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_AWADHLogos1_1776619862.png",
-              "played": 0,
-              "won": 0,
+              "team": "Inter Kashi",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_PHOTO20231101180704_1698865826.jpg",
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "gf": 0,
+              "gf": 4,
               "ga": 0,
-              "gd": 0,
-              "points": 0
+              "gd": 4,
+              "points": 3
             },
             {
               "pos": 2,
-              "team": "Inter Kashi",
-              "logo": "https://aiff.b-cdn.net/uploads/sm_PHOTO20231101180704_1698865826.jpg",
-              "played": 0,
+              "team": "Inter Awadh Football Club",
+              "logo": "https://aiff.b-cdn.net/uploads/sm_AWADHLogos1_1776619862.png",
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
+              "lost": 1,
               "gf": 0,
-              "ga": 0,
-              "gd": 0,
+              "ga": 4,
+              "gd": -4,
               "points": 0
             },
             {
@@ -2506,5 +2506,5 @@
       "goals": 7
     }
   ],
-  "updatedAt": "2027-01-02T11:02:20.159Z"
+  "updatedAt": "2027-01-02T11:06:17.671Z"
 }
