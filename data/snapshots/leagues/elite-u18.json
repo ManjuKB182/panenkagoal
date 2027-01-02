@@ -3209,8 +3209,10 @@
       "away": "City FC Pune",
       "home": "Pune Krida Prabhodhini Academy",
       "venue": "Balewadi Stadium, Balewadi",
-      "status": "scheduled",
-      "kickoff": "2027-01-02T03:30:00.000Z"
+      "status": "ft",
+      "kickoff": "2027-01-02T03:30:00.000Z",
+      "homeScore": 7,
+      "awayScore": 1
     },
     {
       "id": "aiff-76387",
@@ -4024,5 +4026,5 @@
       "goals": 13
     }
   ],
-  "updatedAt": "2027-01-02T06:11:56.629Z"
+  "updatedAt": "2027-01-02T06:16:14.483Z"
 }
