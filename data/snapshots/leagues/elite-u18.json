@@ -1621,6 +1621,19 @@
           "rows": [
             {
               "pos": 1,
+              "team": "Pune Krida Prabhodhini Academy",
+              "logo": "https://aiff.b-cdn.net/logos/sm_13798-logo_small-1689603467.png",
+              "played": 9,
+              "won": 8,
+              "drawn": 0,
+              "lost": 1,
+              "gf": 43,
+              "ga": 8,
+              "gd": 35,
+              "points": 24
+            },
+            {
+              "pos": 2,
               "team": "FC Goa",
               "logo": "https://aiff.b-cdn.net/logos/11041-logo-1516860996.png",
               "played": 10,
@@ -1633,7 +1646,7 @@
               "points": 22
             },
             {
-              "pos": 2,
+              "pos": 3,
               "team": "Football Club Mangalore",
               "logo": "https://aiff.b-cdn.net/logos/sm_12360-logo_small-1767855249.png",
               "played": 9,
@@ -1644,19 +1657,6 @@
               "ga": 13,
               "gd": 22,
               "points": 22
-            },
-            {
-              "pos": 3,
-              "team": "Pune Krida Prabhodhini Academy",
-              "logo": "https://aiff.b-cdn.net/logos/sm_13798-logo_small-1689603467.png",
-              "played": 8,
-              "won": 7,
-              "drawn": 0,
-              "lost": 1,
-              "gf": 36,
-              "ga": 7,
-              "gd": 29,
-              "points": 21
             },
             {
               "pos": 4,
@@ -1688,13 +1688,13 @@
               "pos": 6,
               "team": "City FC Pune",
               "logo": "https://aiff.b-cdn.net/uploads/sm_CITYFCLOGO2021_1658769379.png",
-              "played": 8,
+              "played": 9,
               "won": 1,
               "drawn": 0,
-              "lost": 7,
-              "gf": 17,
-              "ga": 40,
-              "gd": -23,
+              "lost": 8,
+              "gf": 18,
+              "ga": 47,
+              "gd": -29,
               "points": 3
             }
           ]
@@ -4001,7 +4001,7 @@
     {
       "player": "Rajveer Sujit Gurav",
       "team": "Pune Krida Prabhodhini Academy",
-      "goals": 19
+      "goals": 20
     },
     {
       "player": "Aryan Khan Khutheibam",
@@ -4024,5 +4024,5 @@
       "goals": 13
     }
   ],
-  "updatedAt": "2027-01-02T05:27:01.354Z"
+  "updatedAt": "2027-01-02T05:36:09.211Z"
 }
